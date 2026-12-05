@@ -1,0 +1,11 @@
+FICTIONAL TEST DATA. This is not a real government scheme.
+
+Demo Scheme (fictional) is used only to check that the software works.
+
+Eligibility: the imaginary applicant must be between 18 and 30 years old and live in the made-up village of Testpur.
+
+Benefit: 100 demo points per month.
+
+Documents required: demo identity card and demo residence slip.
+
+How to apply: submit the form at the imaginary Testpur help desk.

@@ -1,0 +1,71 @@
+import re
+
+from app import llm, prompts, retrieval
+from app.schemas import ChatRequest, ChatResponse, Source
+
+HISTORY_TURNS = 6
+CITATION = re.compile(r"\[(\d+(?:\s*,\s*\d+)*)\]")
+
+
+def retrieval_query(question: str, history: list) -> str:
+    """Follow-ups like "what documents are needed?" need the previous question for context.
+
+    A cheap heuristic that avoids spending an extra LLM request on query rewriting.
+    """
+    previous = next((m.content for m in reversed(history) if m.role == "user"), None)
+    if previous and len(question.split()) <= 10:
+        return f"{previous[:300]} {question}"
+    return question
+
+
+def to_source(number: int, chunk) -> Source:
+    return Source(
+        id=number,
+        scheme_name=chunk.scheme_name,
+        title=chunk.title,
+        url=chunk.source_url,
+        page=chunk.page,
+        verified_on=str(chunk.verified_on) if chunk.verified_on else None,
+        snippet=chunk.content[:300],
+    )
+
+
+def apply_citations(answer: str, chunks: list) -> tuple[str, list[Source]]:
+    """Keep only sources the answer cites, renumbered 1..n. Drop made-up numbers."""
+    order: list[int] = []
+
+    def renumber(match: re.Match) -> str:
+        out = ""
+        for part in match.group(1).split(","):
+            n = int(part)
+            if 1 <= n <= len(chunks):
+                if n not in order:
+                    order.append(n)
+                out += f"[{order.index(n) + 1}]"
+        return out
+
+    text = CITATION.sub(renumber, answer)
+    return text, [to_source(i, chunks[n - 1]) for i, n in enumerate(order, start=1)]
+
+
+def _not_found() -> ChatResponse:
+    return ChatResponse(answer=prompts.NOT_FOUND, sources=[], grounded=False)
+
+
+def answer(request: ChatRequest) -> ChatResponse:
+    chunks = retrieval.search(
+        retrieval_query(request.question, request.history), scheme_name=request.scheme_name
+    )
+    if not chunks:
+        return _not_found()
+
+    history = [m.model_dump() for m in request.history[-HISTORY_TURNS:]]
+    raw = llm.complete(prompts.build_messages(request.question, history, chunks))
+    if raw.strip(" .`*").upper() == "NOT_FOUND":
+        return _not_found()
+
+    text, sources = apply_citations(raw, chunks)
+    # An answer with no valid citation cannot be trusted as sourced.
+    if not sources:
+        return _not_found()
+    return ChatResponse(answer=text, sources=sources, grounded=True)
