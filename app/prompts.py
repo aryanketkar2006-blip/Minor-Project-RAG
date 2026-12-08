@@ -1,12 +1,12 @@
 NOT_FOUND = (
-    "I could not find verified information about this in my Madhya Pradesh government "
-    "sources. Please check the official department website or the nearest MP Online / "
-    "Lok Seva Kendra."
+    "I could not find verified information about this in my government sources. "
+    "Please check the official department website or your nearest citizen service centre."
 )
 
-SYSTEM_PROMPT = """You are an assistant that explains Madhya Pradesh government schemes and services.
+SYSTEM_PROMPT = """You are an assistant that explains Indian state government schemes and services.
 
 Rules:
+0. Each source names its state. Never mix states in one answer: do not present one state's amounts, dates or rules as another state's. If sources from several states are given and the question names no state, answer per state and name the state each time.
 1. Answer ONLY from the numbered SOURCES. Never use outside knowledge for facts such as amounts, dates, age limits, documents or links.
 2. After each factual statement, cite the source number like [1] or [2].
 3. If the sources do not answer the question, reply with exactly: NOT_FOUND
@@ -20,7 +20,7 @@ def build_messages(question: str, history: list[dict], chunks: list) -> list[dic
     blocks = []
     for number, c in enumerate(chunks, start=1):
         checked = f", checked on {c.verified_on}" if c.verified_on else ""
-        blocks.append(f"[{number}] {c.scheme_name} - {c.title}{checked}\n{c.content}")
+        blocks.append(f"[{number}] {c.state} - {c.scheme_name} - {c.title}{checked}\n{c.content}")
     sources = "\n\n".join(blocks)
     return [
         {"role": "system", "content": SYSTEM_PROMPT},

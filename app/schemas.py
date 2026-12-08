@@ -12,18 +12,21 @@ class ChatRequest(BaseModel):
     question: str = Field(min_length=2, max_length=1000)
     history: list[Message] = Field(default_factory=list, max_length=50)
     scheme_name: str | None = None
+    state: str | None = None  # e.g. "Madhya Pradesh"; omit to search every state
     language: Literal["en"] = "en"  # add "hi" here when Hindi is supported
 
 
 class SearchRequest(BaseModel):
     query: str = Field(min_length=2, max_length=1000)
     scheme_name: str | None = None
+    state: str | None = None
     top_k: int = Field(default=5, ge=1, le=20)
 
 
 class Source(BaseModel):
     id: int
     scheme_name: str
+    state: str
     title: str
     url: str
     page: int | None

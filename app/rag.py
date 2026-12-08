@@ -22,6 +22,7 @@ def to_source(number: int, chunk) -> Source:
     return Source(
         id=number,
         scheme_name=chunk.scheme_name,
+        state=chunk.state,
         title=chunk.title,
         url=chunk.source_url,
         page=chunk.page,
@@ -54,7 +55,9 @@ def _not_found() -> ChatResponse:
 
 def answer(request: ChatRequest) -> ChatResponse:
     chunks = retrieval.search(
-        retrieval_query(request.question, request.history), scheme_name=request.scheme_name
+        retrieval_query(request.question, request.history),
+        scheme_name=request.scheme_name,
+        state=request.state,
     )
     if not chunks:
         return _not_found()

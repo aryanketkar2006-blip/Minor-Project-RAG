@@ -40,6 +40,7 @@ def ingest_one(row: dict, base_dir: Path, dry_run: bool) -> str:
     if not row["source_url"].startswith(("http://", "https://")):
         raise ValueError("source_url must be an http(s) link")
 
+    state = row.get("state") or "Madhya Pradesh"  # older CSV files have no state column
     file = row.get("file", "")
     chunks = build_chunks(extract.load(file, row["source_url"], base_dir))
     if not chunks:
@@ -50,7 +51,7 @@ def ingest_one(row: dict, base_dir: Path, dry_run: bool) -> str:
     model = get_settings().embed_model
     doc_key = file or row["source_url"]
     verified_on = row.get("verified_on") or None
-    meta = [row["scheme_name"], row["title"], row["source_url"], verified_on, model]
+    meta = [state, row["scheme_name"], row["title"], row["source_url"], verified_on, model]
     content_hash = hashlib.sha256(repr((meta, chunks)).encode()).hexdigest()
 
     with db.connect() as conn:
@@ -67,17 +68,17 @@ def ingest_one(row: dict, base_dir: Path, dry_run: bool) -> str:
         conn.execute("DELETE FROM rag.documents WHERE doc_key = %s", (doc_key,))
         doc_id = conn.execute(
             """INSERT INTO rag.documents
-               (doc_key, title, scheme_name, source_url, verified_on, content_hash, embed_model)
-               VALUES (%s, %s, %s, %s, %s, %s, %s) RETURNING id""",
-            (doc_key, row["title"], row["scheme_name"], row["source_url"],
+               (doc_key, title, scheme_name, state, source_url, verified_on, content_hash, embed_model)
+               VALUES (%s, %s, %s, %s, %s, %s, %s, %s) RETURNING id""",
+            (doc_key, row["title"], row["scheme_name"], state, row["source_url"],
              verified_on, content_hash, model),
         ).fetchone()[0]
         with conn.cursor() as cur:
             cur.executemany(
                 """INSERT INTO rag.chunks
-                   (document_id, chunk_index, page, scheme_name, content, embedding)
-                   VALUES (%s, %s, %s, %s, %s, %s)""",
-                [(doc_id, i, page, row["scheme_name"], text, vec)
+                   (document_id, chunk_index, page, scheme_name, state, content, embedding)
+                   VALUES (%s, %s, %s, %s, %s, %s, %s)""",
+                [(doc_id, i, page, row["scheme_name"], state, text, vec)
                  for i, ((page, text), vec) in enumerate(zip(chunks, vectors, strict=True))],
             )
     return f"{len(chunks)} chunks stored"

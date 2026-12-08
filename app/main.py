@@ -49,7 +49,7 @@ def chat(request: ChatRequest):
 def search(request: SearchRequest):
     """Retrieval only: no LLM quota used. Good for debugging."""
     try:
-        chunks = retrieval.search(request.query, request.top_k, request.scheme_name)
+        chunks = retrieval.search(request.query, request.top_k, request.scheme_name, request.state)
     except psycopg.Error:
         log.exception("Database error")
         raise HTTPException(503, "Database unavailable")

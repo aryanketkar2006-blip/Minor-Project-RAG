@@ -10,10 +10,11 @@ from app.config import get_settings
 CANDIDATES = 20
 RRF_K = 60
 
-_COLUMNS = """c.id, c.content, c.page, c.scheme_name, d.title, d.source_url, d.verified_on,
+_COLUMNS = """c.id, c.content, c.page, c.scheme_name, c.state, d.title, d.source_url, d.verified_on,
               1 - (c.embedding <=> %(vec)s) AS similarity"""
 
 _FILTER = """d.embed_model = %(model)s
+             AND (%(state)s::text IS NULL OR lower(c.state) = lower(%(state)s::text))
              AND (%(scheme)s::text IS NULL OR lower(c.scheme_name) = lower(%(scheme)s::text))"""
 
 VECTOR_SQL = f"""
@@ -37,6 +38,7 @@ class Chunk:
     content: str
     page: int | None
     scheme_name: str
+    state: str
     title: str
     source_url: str
     verified_on: object
@@ -54,7 +56,12 @@ def fuse(rankings: list[list[Chunk]], top_k: int) -> list[Chunk]:
     return [by_id[i] for i in best]
 
 
-def search(query: str, top_k: int | None = None, scheme_name: str | None = None) -> list[Chunk]:
+def search(
+    query: str,
+    top_k: int | None = None,
+    scheme_name: str | None = None,
+    state: str | None = None,
+) -> list[Chunk]:
     """Return the best chunks, or [] when nothing is similar enough to the query."""
     s = get_settings()
     params = {
@@ -62,6 +69,7 @@ def search(query: str, top_k: int | None = None, scheme_name: str | None = None)
         "text": query,
         "model": s.embed_model,
         "scheme": scheme_name,
+        "state": state,
         "n": CANDIDATES,
     }
     with db.connect() as conn:

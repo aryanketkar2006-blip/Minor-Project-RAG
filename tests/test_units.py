@@ -9,7 +9,7 @@ from ingestion.clean import clean, mostly_english
 
 
 def make_chunk(i):
-    return retrieval.Chunk(i, f"text {i}", 1, "S", "T", "https://example.com", None, 0.9)
+    return retrieval.Chunk(i, f"text {i}", 1, "S", "Madhya Pradesh", "T", "https://example.com", None, 0.9)
 
 
 def test_chunk_respects_size_and_keeps_every_word():
@@ -59,3 +59,17 @@ def test_api_key_and_language(monkeypatch):
     assert client.post("/v1/chat", json=body).status_code == 401
     assert client.post("/v1/chat", json=body, headers=ok).status_code == 200
     assert client.post("/v1/chat", json={**body, "language": "hi"}, headers=ok).status_code == 422
+
+
+def test_state_is_passed_to_search_and_returned_in_sources(monkeypatch):
+    seen = {}
+
+    def fake_search(query, **kwargs):
+        seen.update(kwargs)
+        return [make_chunk(1)]
+
+    monkeypatch.setattr(retrieval, "search", fake_search)
+    monkeypatch.setattr(llm, "complete", lambda m: "Answer [1].")
+    result = rag.answer(ChatRequest(question="anything", state="Gujarat"))
+    assert seen["state"] == "Gujarat"
+    assert result.sources[0].state == "Madhya Pradesh"
