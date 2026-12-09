@@ -1,0 +1,103 @@
+# Rajasthan Social Security Pension Scheme (Old Age, Widow/Single Woman and Disability pension categories)
+
+
+## DOCUMENT METADATA
+
+State: Rajasthan, India
+Scheme: Rajasthan Social Security Pension Scheme (Old Age, Widow/Single Woman and Disability pension categories)
+Category: Pension
+Department: Department of Social Justice and Empowerment, Government of Rajasthan.
+Document type: RAG knowledge-base reference
+Language: English
+Verification status: DESK-RESEARCH DRAFT — NOT LIVE-VERIFIED
+Prepared on: 2026-12-08
+
+
+## 1. SCHEME OVERVIEW
+
+Provides recurring social assistance to eligible vulnerable residents, including older persons, widows/single women and persons with disabilities, through category-specific pension rules. Rajasthan operates multiple pension categories and the exact scheme name matters for eligibility.
+
+Scheme benefit summary: Monthly pension amounts are determined by beneficiary category, age, disability status and current state policy. Rates have been revised over time. This pack intentionally does not state one universal monthly amount. The current rate table and effective date must be taken from the latest state notification or official pension portal.
+
+
+## 2. DEPARTMENT AND IMPLEMENTATION
+
+Department of Social Justice and Empowerment, Government of Rajasthan.
+Implementation may involve district offices, local bodies, schools, Anganwadi/health workers, banks, hospitals or e-Mitra centres as applicable. The exact current authority must be confirmed from the operative guideline.
+
+
+## 3. ELIGIBILITY
+
+Each pension category has distinct age, marital-status, disability-percentage, income, residence and exclusion conditions. Old-age pension age thresholds may differ by sex/category; widow/single-woman eligibility may depend on age and status; disability pension requires the prescribed disability certification. Income ceilings, other-pension exclusions and family-income definitions must be checked in the current rules. Do not transfer criteria from one pension category to another.
+
+
+## 4. BENEFITS AND FINANCIAL ASSISTANCE
+
+Monthly pension amounts are determined by beneficiary category, age, disability status and current state policy. Rates have been revised over time. This pack intentionally does not state one universal monthly amount. The current rate table and effective date must be taken from the latest state notification or official pension portal.
+
+RAG instruction: distinguish an announced ceiling, sanctioned amount, eligible amount and amount actually credited. Never infer that an applicant will receive the maximum. If a user asks for a current amount and the live order is unavailable, answer that the current amount is NOT CONFIRMED and direct the user to the official source.
+
+
+## 5. REQUIRED DOCUMENTS
+
+Potential documents include Jan Aadhaar, Aadhaar, age proof, Rajasthan residence details, bank account, photograph, income certificate/declaration, death certificate or marital-status evidence for widow category, and disability certificate/UDID where applicable. The portal may retrieve some records electronically.
+
+Important: this section is a preparation list, not a guaranteed exhaustive mandatory checklist. The current portal/form and district authority determine mandatory documents.
+
+
+## 6. HOW TO APPLY
+
+1) Identify the correct pension category. 2) Check current age, income, residence and exclusion rules. 3) Prepare category-specific supporting documents. 4) Apply through the authorised Rajasthan social security pension/SSO/e-Mitra channel as directed by the current portal. 5) Complete local verification by the designated authority. 6) Track application and monthly payment status. 7) Complete any life/beneficiary verification required by current instructions.
+
+
+## 7. OFFICIAL PORTALS AND CONTACT
+
+Social Justice and Empowerment Department: https://sje.rajasthan.gov.in/ ; Rajasthan SSO: https://sso.rajasthan.gov.in/ ; state portal: https://rajasthan.gov.in/ . Confirm the current pension application/status link from the department site.
+
+Helpline/contact number: NOT CONFIRMED in this document. Do not invent a phone number. Use the department's official contact page or the current scheme notification.
+
+
+## 8. PAYMENT, APPROVAL AND TRACKING
+
+Approval and payment depend on eligibility verification, available budget, completeness of records and the scheme's current workflow. Where the scheme uses DBT, bank-account validation and any required Aadhaar/DBT seeding can affect payment. Do not assume that application submission equals approval. Current tracking steps and payment calendar: NOT CONFIRMED unless stated elsewhere in this document.
+
+
+## 9. REJECTION, DELAY AND GRIEVANCE HANDLING
+
+Common issues include incorrect age or marital-status records, income verification failure, missing disability certificate, bank account closure, failed DBT, duplicate pension, annual/life verification pending and Jan Aadhaar mismatch. Ask the local sanctioning authority or e-Mitra operator to identify the precise status code and correction path.
+
+Recommended user guidance: obtain the application/reference number; save the rejection or pending status; identify the department or record that owns the error; correct the source record; submit a grievance through the official channel; retain acknowledgement. Do not promise a resolution time unless an official service standard is available.
+
+
+## 10. FREQUENTLY ASKED QUESTIONS
+
+Q: Is there one pension amount for everyone? A: No; category and current government rates determine the amount.\nQ: Can a person receive two social security pensions? A: Do not assume that; overlap/exclusion rules apply.\nQ: Is a disability certificate needed? A: The disability category requires prescribed official disability proof.\nQ: Where can status be checked? A: Use the current official SJE/pension portal or authorised e-Mitra channel.
+
+
+## 11. SEARCH TERMS, ALIASES AND RETRIEVAL KEYWORDS
+
+Rajasthan Social Security Pension Scheme (Old Age, Widow/Single Woman and Disability pension categories); Rajasthan government scheme; Pension; Rajasthan benefits; eligibility; application; documents; financial assistance; DBT; Jan Aadhaar; Rajasthan SSO; scheme status; beneficiary status; grievance; official notification.
+
+
+## 12. SOURCE AND VERIFICATION NOTES
+
+Official starting sources:
+https://sje.rajasthan.gov.in/ ; https://sso.rajasthan.gov.in/
+
+Source-quality note: These are official government entry points, not proof that every detail above is current. The exact Government Order, scheme guideline, current portal form and notification should be retrieved before providing a definitive entitlement answer.
+
+Current category-wise rates, age thresholds, income limits, disability threshold, verification frequency and application link must be confirmed from the latest SJE rules. Do not answer category-specific eligibility without identifying the category first.
+
+Verification date: 2026-12-08 (document preparation date only; live verification was not available).
+
+
+## 13. RAG ANSWERING RULES
+
+1) Answer only from the scheme's operative rule or explicitly qualified information in this document.
+2) If amount, age, income, deadline, coverage, helpline or application status is marked NOT CONFIRMED, say so plainly.
+3) Ask which category/component the user means when one scheme has multiple categories.
+4) Distinguish Rajasthan state schemes from central schemes implemented in Rajasthan.
+5) Do not infer eligibility from residence alone.
+6) Do not treat a document-preparation checklist as a definitive mandatory list.
+7) For urgent medical needs, do not advise delaying emergency treatment to resolve scheme eligibility.
+8) Prefer the latest official Government Order over news reports, blogs or old PDFs.

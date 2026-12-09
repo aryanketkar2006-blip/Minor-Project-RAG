@@ -1,0 +1,77 @@
+# Mukhyamantri Kanya Vivah Yojana
+
+## Document control
+- State: Chhattisgarh, India
+- Scheme category: women_girls
+- Verification date: 2026-12-08
+- Research status: DESK-RESEARCH DRAFT; current government orders and live portals were not independently verified in this generation.
+- Reliability rule: Any item marked NOT CONFIRMED must not be presented as a current fact. Prefer the latest official notification over this document.
+
+## Scheme name and aliases
+- Official/common name: Mukhyamantri Kanya Vivah Yojana
+- Aliases and search terms: मुख्यमंत्री कन्या विवाह योजना; Kanya Vivah Yojana; mass marriage assistance scheme
+
+## Responsible department
+Women and Child Development Department, Government of Chhattisgarh
+
+## Purpose
+Support marriage-related expenses for eligible economically weaker families and encourage lawful, documented marriages through an organised assistance process.
+
+## Benefits and amount
+The scheme has provided assistance in kind and/or financial support through organised marriage events in past programme descriptions. CURRENT TOTAL VALUE, cash/in-kind split, event-specific benefits and current year allocation: NOT CONFIRMED.
+
+## Eligibility
+Typically intended for eligible brides from economically weaker families resident in Chhattisgarh, with legal minimum marriage age and programme conditions. Current income ceiling, age proof, family eligibility, number of beneficiaries per family and permitted marriage categories: NOT CONFIRMED.
+
+## Required documents
+Likely records include bride and groom identity/age proof, residence proof, family/income or ration-card evidence, photographs and bank details where payment is applicable. Exact checklist and whether originals/certified copies are required: NOT CONFIRMED.
+
+## How to apply
+Contact the local Integrated Child Development Project (ICDS) office, Women and Child Development office or the district authority named in the current notification. Confirm the next group-marriage event and registration deadline before applying.
+
+## Official portal / application channel
+Department starting point: https://cgstate.gov.in/ ; scheme-specific live application URL: NOT CONFIRMED.
+
+## Approval, selection and payment
+Local scrutiny and inclusion in an approved marriage-event/beneficiary list may apply. Exact selection criteria, event schedule, verification process and delivery method: NOT CONFIRMED.
+
+## Renewal, continuation and deadlines
+One-time assistance; no routine annual renewal is expected for an individual marriage, but event registration and document verification deadlines apply. Current rules: NOT CONFIRMED.
+
+## Common rejection or delay reasons
+Possible issues: bride/groom age not established, residence/income criteria not met, incomplete application, duplicate benefit, marriage not within approved event/process or registration after deadline. Confirm official rejection grounds.
+
+## Grievance, helpdesk and helpline
+Contact the district Women and Child Development office / ICDS project office. Current state helpline and formal appeal route: NOT CONFIRMED.
+
+## Frequently asked questions
+Q: Is this scheme a loan?
+A: It is described as marriage assistance, not a repayable loan; current benefit structure must be checked in the latest notification.
+
+Q: Can applicants choose any wedding date?
+A: Do not assume so. The programme may be linked to district or group-marriage events; verify the current district schedule.
+
+Q: What is the current assistance amount?
+A: NOT CONFIRMED in this pack. Use the latest government order or district notification.
+
+## Official references
+Government of Chhattisgarh portal: https://cgstate.gov.in/ ; Women and Child Development Department directory/notifications (navigate from state portal). Scheme-specific current order URL: NOT CONFIRMED.
+
+## Retrieval keywords and synonyms
+kanya vivah, group marriage, marriage assistance, कन्या विवाह योजना, bride support, women child development
+
+## RAG answer instructions
+1. Answer only from this document and current official sources available to the system.
+2. If the user asks for an amount, age limit, income ceiling, date, deadline, active status, helpline, document checklist or eligibility detail marked NOT CONFIRMED, explicitly say it is NOT CONFIRMED here.
+3. Do not convert an old announcement into a claim that the scheme is currently open or active.
+4. Do not infer eligibility from residence, caste, gender, age or ration-card possession alone.
+5. Distinguish a grant, loan, reimbursement, insurance cover and monthly allowance.
+6. Ask for the applicant's category/course/district/age only when that detail is necessary to decide eligibility.
+7. Direct the user to the official portal or competent district office for final confirmation. Never invent a URL, phone number, payment date or application window.
+8. State that portal pages and scheme rules can change by financial year or academic year.
+
+## Uncertainty register
+- Current operational status and latest amendment: NOT CONFIRMED unless expressly stated otherwise above.
+- Current application window/deadline: NOT CONFIRMED.
+- Current helpline/contact number: NOT CONFIRMED.
+- Exact current document checklist and local workflow: NOT CONFIRMED.

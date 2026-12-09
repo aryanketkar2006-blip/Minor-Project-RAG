@@ -1,0 +1,47 @@
+SCHEME: Uttar Pradesh Post-Matric Scholarship and Fee Reimbursement — Scheduled Caste Students
+STATE: Uttar Pradesh
+IMPLEMENTING DEPARTMENT: Social Welfare Department, Government of Uttar Pradesh
+SCHEME TYPE: Post-matric scholarship / fee reimbursement
+
+1. OBJECTIVE
+The scheme supports eligible Scheduled Caste students studying after Class 10 by providing scholarship assistance and, where applicable, reimbursement of eligible course fees.
+
+2. BENEFIT
+The amount is not one fixed statewide sum. Scholarship and fee reimbursement depend on course group, institution, hosteller/day-scholar status, eligible fee and the applicable annual rules. The UP Scholarship and Fee Reimbursement Portal processes applications and payments through the verification workflow. The exact 2026–27 rates were not confirmed in the official sources reviewed for this note; students should use the amount displayed for their course and category in the current portal/guidelines.
+
+3. ELIGIBILITY
+- Applicant must meet the Scheduled Caste category requirement.
+- Applicant must be studying in an eligible post-matric course/institution in Uttar Pradesh.
+- Income ceiling and other conditions depend on the applicable post-matric category and current Government Order.
+- Fresh and renewal applicants must meet academic progression, attendance, institution verification and other portal rules.
+The current official income ceiling for the 2026–27 SC category was NOT CONFIRMED in the sources reviewed. Do not reuse an older income limit without checking the current guideline.
+
+4. DOCUMENTS / REGISTRATION
+From session 2025–26, One Time Registration (OTR) is mandatory on the UP Scholarship Portal. The official OTR instructions require an active mobile number and Aadhaar number and describe mobile authentication, Aadhaar e-KYC and OTR number generation.
+Applicants should prepare:
+- OTR number and active registered mobile.
+- Aadhaar details/e-KYC.
+- SC caste certificate.
+- Income certificate for the applicable category.
+- Uttar Pradesh residence/domicile proof where required.
+- Previous examination marksheets.
+- Current admission/bonafide and fee details.
+- Bank account details.
+- Hostel certificate if applicable.
+The portal may require additional documents based on course and applicant status.
+
+5. HOW TO APPLY
+Register for OTR on https://scholarship.up.gov.in/. After generating OTR, log in and select the relevant Post-Matric SC scholarship application, complete personal, academic, institution and bank details, upload documents and submit. The institution and district authorities verify the form. Monitor the portal for defects, verification and payment status. Renewal applicants must follow the current renewal process.
+
+6. OFFICIAL PORTAL
+UP Scholarship and Fee Reimbursement Portal: https://scholarship.up.gov.in/
+
+7. CURRENT STATUS AND DATA QUALITY
+An NIC publication states that the 2026–27 scholarship portal opened on 22 July 2026 and that applications/verification/payment are handled through the integrated portal. OTR has been mandatory since 2025–26. Exact 2026–27 income ceiling, course-wise rates, deadlines and current application status should be checked on the live portal. This note intentionally does not invent an income limit or scholarship amount.
+
+8. OFFICIAL SOURCES
+- UP Scholarship Portal: https://scholarship.up.gov.in/
+- Official NIC OTR instructions (2025–26 onward): https://kmclu.ac.in/public/uploads/2025/08/%E0%A4%AA%E0%A4%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%95%E0%A4%83-356-%E0%A4%9B%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%B5%E0%A4%BF%E0%A0%AD%E0%A0%BF0-2025.pdf
+- NIC publication on 2026–27 scholarship portal opening: https://cdnbbsr.s3waas.gov.in/s3296472c9542ad4d4788d543508116cbc/uploads/2026/10/2026102837.pdf
+
+LAST RESEARCH CHECKED: 2026-12-08

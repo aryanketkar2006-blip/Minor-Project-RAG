@@ -1,0 +1,77 @@
+# Chhattisgarh Berojgari Bhatta Yojana
+
+## Document control
+- State: Chhattisgarh, India
+- Scheme category: jobs_skills
+- Verification date: 2026-12-08
+- Research status: DESK-RESEARCH DRAFT; current government orders and live portals were not independently verified in this generation.
+- Reliability rule: Any item marked NOT CONFIRMED must not be presented as a current fact. Prefer the latest official notification over this document.
+
+## Scheme name and aliases
+- Official/common name: Chhattisgarh Berojgari Bhatta Yojana
+- Aliases and search terms: छत्तीसगढ़ बेरोजगारी भत्ता योजना; unemployment allowance; berojgari bhatta
+
+## Responsible department
+Department of Employment / Skill Development, Technical Education and Employment, Government of Chhattisgarh (current nodal structure to verify)
+
+## Purpose
+Provide temporary financial assistance to eligible educated unemployed youth registered with the state, subject to notified eligibility and verification conditions.
+
+## Benefits and amount
+The scheme was publicly announced with a monthly allowance of ₹2,500 for eligible applicants. CURRENT ACTIVE STATUS, amount, duration, budget availability and application window: NOT CONFIRMED for this pack. Verify current official notification before stating that applications are open or payments continue.
+
+## Eligibility
+Public descriptions have included Chhattisgarh residency, prescribed educational qualification, age band, unemployment and family-income conditions, and employment-exchange registration. Exact current age, qualification, income ceiling, family definition, exclusions and registration-period rules: NOT CONFIRMED.
+
+## Required documents
+Potential documents include domicile/residence certificate, educational certificates, age proof, income certificate, employment-exchange registration, Aadhaar, bank passbook and photograph. Current official checklist and acceptable document formats: NOT CONFIRMED.
+
+## How to apply
+Check the official state employment portal and current government notice to establish whether fresh applications are open. If open, use the designated online form and complete document/registration verification. Do not rely on old application links.
+
+## Official portal / application channel
+Chhattisgarh Employment Department starting point: https://erojgar.cg.gov.in/ ; availability and current application route: NOT CONFIRMED.
+
+## Approval, selection and payment
+Applications may undergo eligibility, income, education, employment-registration and bank verification. Current selection, interview/counselling, skill-training or work-readiness conditions: NOT CONFIRMED.
+
+## Renewal, continuation and deadlines
+Continuation may require periodic verification, attendance, counselling, skill training or reporting as per current rules. Exact renewal/continuation conditions: NOT CONFIRMED.
+
+## Common rejection or delay reasons
+Possible issues include income above threshold, age/education mismatch, invalid domicile, missing employment registration, incomplete documents, applicant employed or self-employed, or application window closed.
+
+## Grievance, helpdesk and helpline
+Use the official employment portal help/contact facility or district employment office. Current helpline and appeal process: NOT CONFIRMED.
+
+## Frequently asked questions
+Q: Is the unemployment allowance currently open for applications?
+A: NOT CONFIRMED. Check the live state employment portal and latest notification.
+
+Q: Does receiving the allowance guarantee a government job?
+A: No. An allowance is not a job appointment or recruitment guarantee.
+
+Q: Is ₹2,500 the current monthly amount?
+A: It was the publicly announced amount; current continuation and amount are NOT CONFIRMED in this pack.
+
+## Official references
+Chhattisgarh Employment portal: https://erojgar.cg.gov.in/ ; Government of Chhattisgarh portal: https://cgstate.gov.in/ ; latest scheme notification and live portal status required.
+
+## Retrieval keywords and synonyms
+berojgari bhatta, unemployment allowance, educated unemployed youth, employment exchange registration, बेरोजगारी भत्ता, job seeker support
+
+## RAG answer instructions
+1. Answer only from this document and current official sources available to the system.
+2. If the user asks for an amount, age limit, income ceiling, date, deadline, active status, helpline, document checklist or eligibility detail marked NOT CONFIRMED, explicitly say it is NOT CONFIRMED here.
+3. Do not convert an old announcement into a claim that the scheme is currently open or active.
+4. Do not infer eligibility from residence, caste, gender, age or ration-card possession alone.
+5. Distinguish a grant, loan, reimbursement, insurance cover and monthly allowance.
+6. Ask for the applicant's category/course/district/age only when that detail is necessary to decide eligibility.
+7. Direct the user to the official portal or competent district office for final confirmation. Never invent a URL, phone number, payment date or application window.
+8. State that portal pages and scheme rules can change by financial year or academic year.
+
+## Uncertainty register
+- Current operational status and latest amendment: NOT CONFIRMED unless expressly stated otherwise above.
+- Current application window/deadline: NOT CONFIRMED.
+- Current helpline/contact number: NOT CONFIRMED.
+- Exact current document checklist and local workflow: NOT CONFIRMED.

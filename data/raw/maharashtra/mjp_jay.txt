@@ -1,0 +1,45 @@
+SCHEME: Mahatma Jyotirao Phule Jan Arogya Yojana (MJPJAY), integrated with Ayushman Bharat–PM-JAY
+STATE: Maharashtra
+IMPLEMENTING AGENCY: State Health Assurance Society, Government of Maharashtra
+SCHEME TYPE: Cashless hospital treatment / health assurance
+
+1. OBJECTIVE
+The integrated MJPJAY and Ayushman Bharat–PM-JAY programme provides eligible Maharashtra residents access to cashless treatment for specified secondary and tertiary-care procedures through empanelled hospitals.
+
+2. BENEFIT
+The State Health Assurance Society Citizen Charter (January 2025) describes:
+- For beneficiary groups A to E (excluding group D): annual health cover of up to ₹5 lakh per family per year.
+- The charter lists 1,356 treatment packages across 34 specialities for these groups.
+- Group D relates to road-accident victims and has a separate limit of ₹1 lakh per person per year and 184 packages, as described in the charter.
+The benefit is package-based and available only for covered procedures at empanelled hospitals, subject to scheme rules, pre-authorisation and package limits. It is not unrestricted cash reimbursement.
+
+3. ELIGIBILITY / BENEFICIARY GROUPS
+The January 2025 Citizen Charter describes multiple beneficiary groups. These include eligible ration-card-holding families (yellow, orange, Antyodaya and Annapurna categories), specified white-ration-card families and defined institutional/special categories. PM-JAY-eligible households are also included under the integrated programme. Group D covers road-accident cases under separate conditions.
+The exact accepted identity/ration-card combinations and documents differ by beneficiary group. Do not claim every person in Maharashtra qualifies without checking the charter and hospital eligibility desk.
+
+4. DOCUMENTS / IDENTIFICATION
+Depending on the beneficiary group, the charter refers to:
+- Ayushman card, where applicable.
+- Valid ration card and/or other accepted government identity proof.
+- Maharashtra residence/domicile proof or Tehsildar certificate where specified.
+- For specified institutional/special groups, valid institutional or employment identity.
+- For road-accident cases, hospital geo-tagged photograph and police intimation/record plus an accepted photo identity document.
+The hospital Arogyamitra/insurance desk should confirm the precise document set before treatment.
+
+5. HOW TO ACCESS
+Visit an empanelled hospital and approach the MJPJAY/PM-JAY help desk or Arogyamitra. The hospital checks the patient’s eligibility, diagnosis and whether the required treatment is covered. For planned procedures, the hospital obtains the necessary pre-authorisation. Use the official website to find empanelled hospitals and package information.
+
+6. OFFICIAL CONTACT / PORTAL
+Official website: https://www.jeevandayee.gov.in/
+Citizen Charter / beneficiary details: https://www.jeevandayee.gov.in/MJPJAY/RGJAYDocuments/SHAS_Citizen%20Charter%202022.pdf
+Helpline: 155388 (verify current availability on the official website before relying on it).
+
+7. CURRENT STATUS AND DATA QUALITY
+The January 2025 Citizen Charter is the basis for the coverage figures and beneficiary-group summary in this note. Treatment availability depends on the current package master and empanelled hospital list. Do not promise that a specific treatment is free until the hospital confirms package coverage and pre-authorisation.
+
+8. SOURCE URLS
+- State Health Assurance Society official website: https://www.jeevandayee.gov.in/
+- January 2025 Citizen Charter (PDF): https://www.jeevandayee.gov.in/MJPJAY/RGJAYDocuments/SHAS_Citizen%20Charter%202022.pdf
+- Official 1,356 package master (PDF): https://www.jeevandayee.gov.in/MJPJAY/RGJAYDocuments/1356%20-%20Package%20Master.pdf
+
+LAST RESEARCH CHECKED: 2026-12-08

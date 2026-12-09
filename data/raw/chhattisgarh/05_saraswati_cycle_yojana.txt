@@ -1,0 +1,77 @@
+# Saraswati Cycle Yojana
+
+## Document control
+- State: Chhattisgarh, India
+- Scheme category: students_scholarships
+- Verification date: 2026-12-08
+- Research status: DESK-RESEARCH DRAFT; current government orders and live portals were not independently verified in this generation.
+- Reliability rule: Any item marked NOT CONFIRMED must not be presented as a current fact. Prefer the latest official notification over this document.
+
+## Scheme name and aliases
+- Official/common name: Saraswati Cycle Yojana
+- Aliases and search terms: सरस्वती साइकिल योजना; free bicycle scheme; girls cycle scheme Chhattisgarh
+
+## Responsible department
+School Education Department, Government of Chhattisgarh (implementation roles to be checked against current circular)
+
+## Purpose
+Improve access to secondary schooling and reduce travel barriers for eligible girl students, particularly at the transition to higher classes.
+
+## Benefits and amount
+Provision of a bicycle to eligible girl students under the scheme. Current class/grade coverage, school type, beneficiary category, procurement and distribution cycle: NOT CONFIRMED.
+
+## Eligibility
+Historically associated with eligible girl students entering Class 9 in specified government schools, with additional conditions potentially applying. Current class, school management, caste/category, distance, prior-cycle ownership and attendance conditions: NOT CONFIRMED.
+
+## Required documents
+School enrolment and student identity details, school records, parent/guardian details and any category/residence evidence requested by the school. Exact documents and whether student applies individually or through school: NOT CONFIRMED.
+
+## How to apply
+Ask the head teacher/principal or school nodal officer whether the student is included in the current year's beneficiary list. This may be school-mediated rather than an open individual online application; confirm current process.
+
+## Official portal / application channel
+School Education Department/state education portal starting point: https://eduportal.cg.nic.in/ ; current scheme-specific application page: NOT CONFIRMED.
+
+## Approval, selection and payment
+School-level eligibility compilation and departmental/district validation may precede procurement and distribution. Current beneficiary-list publication and delivery schedule: NOT CONFIRMED.
+
+## Renewal, continuation and deadlines
+Normally a one-time school-transition benefit rather than an annual scholarship. Current rules on repeat/duplicate claims: NOT CONFIRMED.
+
+## Common rejection or delay reasons
+Possible issues: student not in covered class/school, enrolment not verified, school data mismatch, duplicate benefit or failure to meet current circular criteria. Official rejection rules: NOT CONFIRMED.
+
+## Grievance, helpdesk and helpline
+Raise the issue with the school head and block/district education office. Current designated scheme grievance officer and helpline: NOT CONFIRMED.
+
+## Frequently asked questions
+Q: Is the bicycle given to every girl student?
+A: No. Eligibility is restricted by the current scheme guidelines; the exact current coverage must be checked.
+
+Q: Where should a student apply?
+A: Start with the school head/principal. Confirm whether the current year uses school-based beneficiary identification.
+
+Q: Is there an online application form?
+A: A current individual online form is NOT CONFIRMED in this pack.
+
+## Official references
+School Education Department portal starting point: https://eduportal.cg.nic.in/ ; Government of Chhattisgarh portal: https://cgstate.gov.in/ ; latest academic-year circular required.
+
+## Retrieval keywords and synonyms
+Saraswati cycle, free bicycle, class 9 girls, school travel support, सरस्वती साइकिल योजना
+
+## RAG answer instructions
+1. Answer only from this document and current official sources available to the system.
+2. If the user asks for an amount, age limit, income ceiling, date, deadline, active status, helpline, document checklist or eligibility detail marked NOT CONFIRMED, explicitly say it is NOT CONFIRMED here.
+3. Do not convert an old announcement into a claim that the scheme is currently open or active.
+4. Do not infer eligibility from residence, caste, gender, age or ration-card possession alone.
+5. Distinguish a grant, loan, reimbursement, insurance cover and monthly allowance.
+6. Ask for the applicant's category/course/district/age only when that detail is necessary to decide eligibility.
+7. Direct the user to the official portal or competent district office for final confirmation. Never invent a URL, phone number, payment date or application window.
+8. State that portal pages and scheme rules can change by financial year or academic year.
+
+## Uncertainty register
+- Current operational status and latest amendment: NOT CONFIRMED unless expressly stated otherwise above.
+- Current application window/deadline: NOT CONFIRMED.
+- Current helpline/contact number: NOT CONFIRMED.
+- Exact current document checklist and local workflow: NOT CONFIRMED.

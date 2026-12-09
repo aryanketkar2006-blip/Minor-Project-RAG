@@ -1,0 +1,57 @@
+SCHEME: Mukhyamantri Kanya Sumangala Yojana
+STATE: Uttar Pradesh
+IMPLEMENTING DEPARTMENT: Department of Women Welfare, Government of Uttar Pradesh
+SCHEME TYPE: Girl-child health and education assistance
+
+1. OBJECTIVE
+The scheme supports the birth, health, vaccination and education of girls. It aims to improve the sex ratio, discourage discrimination against girls and encourage families to continue girls’ education.
+
+2. BENEFIT
+The current revised benefit shown by the Saharanpur district-government scheme page is up to ₹25,000 in six stages:
+- Stage 1: ₹5,000 on the birth of an eligible girl child.
+- Stage 2: ₹2,000 after the girl completes the prescribed vaccination up to one year.
+- Stage 3: ₹3,000 on admission to Class 1.
+- Stage 4: ₹3,000 on admission to Class 6.
+- Stage 5: ₹5,000 on admission to Class 9.
+- Stage 6: ₹7,000 after passing Class 10/12 and taking admission in a graduation degree or diploma course of at least two years.
+The payment is conditional on the relevant stage and document verification. It is not a one-time ₹25,000 payment.
+
+3. ELIGIBILITY
+The Women Welfare Department and district-government pages state:
+- The beneficiary’s family must be a permanent resident of Uttar Pradesh.
+- Annual family income must not exceed ₹3 lakh.
+- Normally, no more than two girls in a family can receive the benefit.
+- The family normally must have no more than two children.
+- Exceptions are described for twin girls in the second delivery and certain legally adopted orphan-girl cases.
+- The scheme has stage-specific age, birth, vaccination, schooling and admission conditions.
+The exact exception wording should be checked against the latest Government Order before deciding an unusual family case.
+
+4. DOCUMENTS
+The portal/district information indicates documents such as:
+- Proof of Uttar Pradesh residence (accepted proof may include ration card, Aadhaar, voter ID or specified utility bill).
+- Income certificate. The Department of Women Welfare listed a direction dated 23 February 2026 concerning making the income certificate mandatory for applications; applicants should follow the current portal requirement.
+- Girl child’s birth certificate.
+- Aadhaar details of applicant/parents and girl child, as required by the current stage.
+- Recent photograph and joint photograph with applicant/guardian.
+- Immunisation card for the vaccination stage.
+- School admission/bonafide certificate for Class 1, 6 and 9 stages.
+- Class 10/12 marksheet, institution ID and admission-fee receipt for the higher-education stage.
+- Bank account details and any prescribed affidavit/declaration.
+The portal may request different documents for each stage.
+
+5. HOW TO APPLY
+Apply through the official Kanya Sumangala portal. The official district page links to the citizen/guest login. Create/login to the applicant account, select the applicable stage, complete the form, upload documents and submit. Track application status and respond to portal defects. Applicants may seek help from the District Probation Officer / Women Welfare office or an authorised Common Service Centre.
+
+6. OFFICIAL PORTAL
+https://mksy.up.gov.in/
+Citizen application: https://mksy.up.gov.in/women_welfare/citizen/guest_login.php
+
+7. CURRENT STATUS AND DATA QUALITY
+The scheme is operating and the official district page shows the revised ₹25,000 six-stage structure. The Women Welfare Department website lists 2026 directions, including a February 2026 instruction about income certificates. Exact current document rules and any application correction window must be checked on the live portal.
+
+8. OFFICIAL SOURCES
+- UP Women Welfare Department: https://mahilakalyan.up.nic.in/en/Citizen2.aspx
+- Saharanpur District Government scheme page (revised six-stage amounts): https://saharanpur.nic.in/scheme/mukhyamantri-kanya-sumangala-scheme/
+- Women Welfare Department Government Orders list (includes 23 February 2026 direction): https://mahilakalyan.up.nic.in/Go_Women.aspx
+
+LAST RESEARCH CHECKED: 2026-12-08

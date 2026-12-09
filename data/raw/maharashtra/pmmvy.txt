@@ -1,0 +1,44 @@
+SCHEME: Pradhan Mantri Matru Vandana Yojana (PMMVY)
+STATE: Maharashtra (Central Government scheme implemented in Maharashtra)
+IMPLEMENTING DEPARTMENT: Ministry of Women and Child Development, Government of India; implemented locally through Maharashtra’s Women and Child Development / health and Anganwadi network
+SCHEME TYPE: Maternity benefit
+
+1. OBJECTIVE
+PMMVY provides maternity cash assistance to eligible pregnant and lactating women to partly compensate for wage loss and encourage health-seeking behaviour, including antenatal care and child immunisation.
+
+2. BENEFIT
+As described by the Maharashtra Zilla Parishad Thane government page:
+- First child: total ₹5,000 in two instalments. The first instalment is ₹3,000 after pregnancy registration and at least one antenatal check-up within the prescribed period. The second instalment is ₹2,000 after birth registration and completion of the specified primary immunisation.
+- Second child, if the child is a girl: ₹6,000 in one instalment, subject to the scheme’s birth-registration and immunisation conditions.
+- For multiple births in the second pregnancy, the page describes eligibility for one girl child where one or more girls are born.
+Payment is subject to the central scheme guidelines and verification.
+
+3. ELIGIBILITY
+PMMVY is not a universal payment to every pregnant woman. Maharashtra’s official PMMVY guidance identifies eligible categories, which include specified economically or socially disadvantaged groups. Examples in the state guidance include families below the prescribed income ceiling, SC/ST women, women with at least 40% disability, BPL households, PM-JAY beneficiaries, e-Shram card holders, PM-KISAN beneficiary women farmers and MGNREGA job-card holders. The exact category list and exclusions must be checked against the latest PMMVY guidelines.
+The first-child and second-girl-child rules are different. Do not assume a woman qualifies solely because she is pregnant.
+
+4. DOCUMENTS / INFORMATION
+The official local application process requires identity and bank/payment details and pregnancy/child records. Depending on category, applicants may need:
+- Aadhaar and Aadhaar-linked bank account details.
+- MCP/RCH card or pregnancy registration details.
+- Antenatal check-up record.
+- Child birth registration certificate.
+- Immunisation record.
+- Proof of the eligible category (for example, relevant ration card, caste certificate, disability certificate, e-Shram card, MGNREGA job card or other accepted evidence).
+The complete current document checklist should be confirmed with the Anganwadi Worker/ASHA/health worker; do not treat this indicative list as exhaustive.
+
+5. HOW TO APPLY
+The Zilla Parishad Thane page says applications are facilitated by health workers, ASHA volunteers and other designated field staff at health institutions. Citizen Login is also available through the official PMMVY portal. Applicants should register and submit claims within the current scheme timelines; the exact time limits should be checked in the latest central/state instructions because older pages may show superseded limits.
+
+6. OFFICIAL CONTACT / PORTAL
+PMMVY portal: https://pmmvy.wcd.gov.in/
+Local assistance: Anganwadi Worker, ASHA worker or designated health institution.
+
+7. CURRENT STATUS AND DATA QUALITY
+This is a Central Government scheme, not an exclusively Maharashtra state scheme. Benefit amounts above are supported by Maharashtra government district guidance. Current application timelines, detailed category rules and any exclusions should be verified from the live PMMVY portal/current guidelines.
+
+8. SOURCE URLS
+- Zilla Parishad Thane official PMMVY page: https://zpthane.maharashtra.gov.in/en/scheme/pradhan-mantri-matru-vandana-yojana/
+- Official PMMVY portal: https://pmmvy.wcd.gov.in/
+
+LAST RESEARCH CHECKED: 2026-12-08

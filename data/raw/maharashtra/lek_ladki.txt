@@ -1,0 +1,56 @@
+SCHEME: Lek Ladki Yojana
+STATE: Maharashtra
+IMPLEMENTING DEPARTMENT: Women and Child Development Department, Government of Maharashtra
+SCHEME TYPE: Girl-child financial assistance
+
+1. OBJECTIVE
+Lek Ladki is intended to encourage the birth, education and empowerment of girls from eligible low-income families. It replaced the earlier Majhi Kanya Bhagyashree scheme.
+
+2. BENEFIT
+The official Maharashtra cabinet announcement gives a staged benefit totalling ₹1,01,000:
+- ₹5,000 after the girl’s birth.
+- ₹6,000 when she enters Standard 1.
+- ₹7,000 when she enters Standard 6.
+- ₹8,000 when she enters Standard 11.
+- ₹75,000 after she completes 18 years of age.
+The instalments are conditional; the total should not be presented as an unconditional lump-sum payment.
+
+3. ELIGIBILITY
+Official district-government information describes the following conditions:
+- The family must be resident in Maharashtra.
+- The family must hold a yellow or orange ration card.
+- Annual family income must not exceed ₹1 lakh.
+- The scheme generally applies to one or two girls born on or after 1 April 2023. Where a family has one boy and one girl, the girl may be eligible.
+- The family’s bank account must be in Maharashtra.
+- Family-planning conditions/certificates apply at specified instalments and in certain multiple-birth or second-child cases.
+- The final instalment at age 18 has additional conditions, including the girl remaining unmarried, as described by district-government guidance.
+Check the current Government Resolution for exceptions and exact family-planning conditions.
+
+4. DOCUMENTS
+The Zilla Parishad Gadchiroli government page lists:
+- Girl child’s birth certificate.
+- Family income certificate from the Tehsildar/competent authority showing annual income not above ₹1 lakh.
+- Aadhaar card of the girl (relaxation may apply for the first instalment) and Aadhaar of guardian.
+- First page of bank passbook.
+- Attested yellow/orange ration-card copy.
+- School bonafide/study certificate for education-linked instalments.
+- Family-planning surgery certificate where required.
+- For the final instalment: proof/conditions relating to age and an unmarried self-declaration; district instructions also mention voter-list evidence.
+Documents can vary by instalment. Ask the local Anganwadi centre for the applicable checklist.
+
+5. HOW TO APPLY
+Contact the local Anganwadi Worker / Anganwadi Supervisor / Child Development Project Officer (CDPO). The Anganwadi functionary verifies eligibility and helps process the application through the Women and Child Development Department. The exact online workflow and submission deadlines are NOT CONFIRMED in the sources listed here.
+
+6. OFFICIAL CONTACT / PORTAL
+Department information: https://womenchild.maharashtra.gov.in/
+District implementation details: https://zpgadchiroli.maharashtra.gov.in/en/scheme/department-of-women-and-child-welfare/
+
+7. CURRENT STATUS AND DATA QUALITY
+The scheme and staged amounts are confirmed by Maharashtra government sources. A single statewide public application portal and current application window were not confirmed. Do not invent a deadline or claim applications are currently open.
+
+8. SOURCE URLS
+- Maharashtra Cabinet decision announcing the staged amounts: https://maharashtra.gov.in/Upload/PDF/10_10_2023_Cabinet_Decisions_Meeting_No_49.pdf
+- Zilla Parishad Gadchiroli scheme details and document list: https://zpgadchiroli.maharashtra.gov.in/en/scheme/department-of-women-and-child-welfare/
+- Zilla Parishad Wardha eligibility conditions: https://zpwardha.maharashtra.gov.in/en/women-and-child-development-department/
+
+LAST RESEARCH CHECKED: 2026-12-08

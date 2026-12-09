@@ -1,0 +1,45 @@
+SCHEME: Sub-Mission on Agricultural Mechanization / Agricultural Mechanization and Crop-Residue Management Assistance
+STATE: Uttar Pradesh
+IMPLEMENTING DEPARTMENT: Department of Agriculture, Government of Uttar Pradesh
+SCHEME TYPE: Agricultural machinery subsidy / farm mechanisation
+
+1. OBJECTIVE
+The Agriculture Department supports farmers’ access to agricultural machinery and equipment to improve farm operations, promote mechanisation and, under the crop-residue component, support machinery used for in-situ crop-residue management.
+
+2. BENEFIT
+Subsidy is available for selected, eligible machinery under the applicable component and annual guidelines. The subsidy percentage and maximum amount vary by equipment, beneficiary category and scheme component. There is no single universal subsidy amount. Current component-wise rates for the 2026–27 year were NOT CONFIRMED in the reviewed source material.
+
+3. ELIGIBILITY / CONDITIONS
+- Applicant must be a farmer meeting the current Agriculture Department registration and component conditions.
+- The machinery must be included in the approved list for the relevant financial year.
+- The department’s September 2025 order says only machinery from the empanelled manufacturer/firm list is eligible for subsidy under the referenced 2025–26 crop-residue mechanisation component.
+- Machinery and dealer details must be entered on the prescribed UP Yantra Tracking portal.
+- Additional conditions may apply to farmer category, landholding, group/FPO/custom hiring centre and prior subsidy history.
+Do not purchase equipment before checking the current booking, approval and empanelled list conditions.
+
+4. DOCUMENTS
+The complete current document checklist was not confirmed in the source reviewed. Applicants should prepare the documents requested by the official portal, which may include:
+- Farmer registration and identity/Aadhaar details.
+- Bank account details.
+- Land/cultivation records, where required.
+- Category certificate if applying under a reserved-category benefit.
+- Machinery quotation and dealer/manufacturer details.
+- Application/booking acknowledgement and pre-approval.
+- Group/FPO/custom hiring centre registration, if applying in that category.
+This is an indicative list, not a definitive checklist.
+
+5. HOW TO APPLY
+Start at the UP Agriculture Department portal. Check the active scheme/component, current annual guidelines, booking/lottery or selection process and empanelled machinery list. Register/login, submit the equipment application and follow the approval instructions. For the 2025–26 crop-residue component, the department required machine/dealer details to be entered on https://upyantratracking.in/. Do not assume the same booking window or list applies to 2026–27.
+
+6. OFFICIAL PORTALS
+UP Agriculture Department: https://agridarshan.up.gov.in/
+UP Yantra Tracking: https://upyantratracking.in/
+
+7. CURRENT STATUS AND DATA QUALITY
+The Agriculture Department portal lists state and centrally sponsored schemes and recent 2025–26 mechanisation notices. The September 2025 order confirms empanelled machinery requirements for that financial year. Current 2026–27 subsidy rates, booking dates, selection method and component availability are NOT CONFIRMED. Check the latest portal notices before applying.
+
+8. OFFICIAL SOURCES
+- UP Agriculture Department: https://agridarshan.up.gov.in/
+- Department order on empanelled machinery and tracking (23 September 2025): https://agridarshan.up.gov.in/api/v2/downloadPublic/14d9d606-2426-4d38-9fed-2ac00fad6af2
+
+LAST RESEARCH CHECKED: 2026-12-08

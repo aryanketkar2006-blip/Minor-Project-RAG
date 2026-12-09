@@ -1,0 +1,52 @@
+SCHEME: Rajarshi Chhatrapati Shahu Maharaj Shikshan Shulkh Shishyavrutti Scheme (Directorate of Higher Education variant)
+STATE: Maharashtra
+IMPLEMENTING DEPARTMENT: Directorate of Higher Education, Government of Maharashtra
+SCHEME TYPE: Tuition-fee scholarship for eligible EBC/EWS students
+
+1. OBJECTIVE
+The scheme provides fee assistance to economically weaker students admitted to eligible higher-education courses under institutions covered by the Directorate of Higher Education (DHE).
+
+2. BENEFIT
+The MahaDBT DHE scheme page lists tuition-fee reimbursement percentages based on course type, student gender, college category and family-income slab. For professional courses, the portal lists 100% tuition-fee support for eligible female students across the listed institution categories. For male students, the percentage differs by institution category and income slab; some categories receive 50% rather than 100%.
+Do not simplify this into “everyone gets 100% fees.” Examination-fee coverage and exact amounts should be read from the current DHE portal entry and applicable Government Resolution.
+
+3. ELIGIBILITY
+The DHE portal describes the following broad conditions:
+- Applicant must be an Indian national and Maharashtra domicile.
+- Applicant must be a bonafide student of an eligible institution.
+- Family/guardian annual income must not exceed ₹8 lakh.
+- Admission must be to an eligible professional or non-professional course covered by DHE rules.
+- Admission through the Centralised Admission Process (CAP) is required where specified.
+- Private/deemed universities and self-financed private universities are excluded under the portal’s listed conditions.
+- Applicant should not be receiving another scholarship/stipend for the same purpose.
+- A maximum of two children from one family may receive the benefit in the academic year.
+- The portal lists minimum 50% attendance in the previous semester (with an exception for newly admitted students) and no course gap of two years.
+Eligibility is course- and department-specific. This note covers the DHE variant, not the similarly named DTE/DMER/MCAER variants.
+
+4. DOCUMENTS
+The MahaDBT page lists/indicates:
+- Maharashtra domicile certificate.
+- Family income certificate.
+- Previous academic marksheets (10th onward as applicable).
+- CAP allotment/admission document.
+- Current admission/bonafide details.
+- Aadhaar and bank account details.
+- Undertaking/declaration and attendance/course information, where requested.
+Use the portal-generated checklist for the exact course and academic year.
+
+5. HOW TO APPLY
+Apply through MahaDBT. Register/login, complete the student profile and course details, find the DHE version of Rajarshi Chhatrapati Shahu Maharaj Shikshan Shulkh Shishyavrutti Scheme, confirm that the department/course shown is Directorate of Higher Education, upload documents and submit. Track defects and verification through the portal and college.
+
+6. OFFICIAL CONTACT / PORTAL
+MahaDBT: https://mahadbt.maharashtra.gov.in/
+DHE scheme entry: https://www.mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51AA86467549C6E0CFFDFD61E992C8610ED352EC9DEF886C9CD
+MahaDBT helpline: 022-49150800.
+
+7. CURRENT STATUS AND DATA QUALITY
+The portal lists the scheme, but the current academic-year application window must be checked. This note deliberately distinguishes the DHE variant from similarly named schemes administered by other directorates, whose benefit tables can differ.
+
+8. SOURCE URLS
+- Official MahaDBT DHE scheme entry: https://www.mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51AA86467549C6E0CFFDFD61E992C8610ED352EC9DEF886C9CD
+- MahaDBT portal and scheme list: https://mahadbt.maharashtra.gov.in/
+
+LAST RESEARCH CHECKED: 2026-12-08

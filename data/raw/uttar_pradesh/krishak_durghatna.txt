@@ -1,0 +1,42 @@
+SCHEME: Mukhyamantri Krishak Durghatna Kalyan Yojana
+STATE: Uttar Pradesh
+IMPLEMENTING DEPARTMENT: Revenue Department, Government of Uttar Pradesh (district-level administration)
+SCHEME TYPE: Accident assistance for farmers and eligible dependants
+
+1. OBJECTIVE
+The scheme provides financial assistance to eligible farmers or their dependants when the farmer dies or suffers specified permanent disability due to an accident. It is a social-protection scheme and is not crop insurance.
+
+2. BENEFIT
+Government of Uttar Pradesh material describes assistance of up to ₹5 lakh for eligible death or disability cases. The payable amount depends on the type and severity of the accident-related loss and the scheme’s schedule. Do not assume every accident results in the maximum amount.
+
+3. ELIGIBILITY
+The official state material describes coverage for farmers whose age at the time of accident is between 18 and 70 years. The scheme can cover eligible dependants/heirs where the farmer dies and the farmer in cases of specified disability. Exact definitions of farmer, landless agricultural worker/dependant, accident, disability percentage, exclusions and claim timelines must be checked in the current Government Order.
+This is not a universal payment to every landowner.
+
+4. DOCUMENTS
+A complete current statewide checklist was not confirmed in the reviewed sources. Depending on the claim, documents may include:
+- Applicant/heir identity and residence proof.
+- Farmer identity and land/revenue or cultivation records as prescribed.
+- Death certificate and post-mortem/police report for fatal accidents, where required.
+- Medical records and disability certificate for disability claims.
+- Legal-heir/family relationship documents.
+- Bank account details.
+- Accident date, location and supporting evidence.
+Use the district revenue office’s current checklist; this list is indicative, not exhaustive.
+
+5. HOW TO APPLY
+Contact the Tehsil / Sub-Divisional Magistrate / District Magistrate revenue office and ask for the current Mukhyamantri Krishak Durghatna Kalyan Yojana claim process. Submit the claim with supporting documents within the applicable time limit. The claim is subject to field/revenue verification and district approval. A current single online application link and claim deadline were NOT CONFIRMED.
+
+6. OFFICIAL SOURCES / CONTACT
+UP Government information portal: https://information.up.gov.in/
+Local office: Tehsil revenue office / District Magistrate office.
+
+7. CURRENT STATUS AND DATA QUALITY
+The state government’s 2026–27 budget reports beneficiaries under this scheme and provides for continued funding. A 2026 government press release discusses the scheme. The ₹5 lakh maximum and 18–70 age range are supported by government material, but the exact claim schedule and latest process require the operative Government Order.
+
+8. OFFICIAL SOURCES
+- UP Government information release on the scheme and farmer accident protection: https://information.up.gov.in/admin/UploadDocument/CmPress/compressed_25022026010610PN-CM-Insurance%2C%20Krishak%20Durghatna%20Kalyan%20Yojana%20%26%20Aapda%20Mitra-%2021%20February%2C%202026.pdf
+- Invest UP government publication describing ₹5 lakh and age 18–70: https://invest.up.gov.in/wp-content/uploads/2023/09/Rising_130923.pdf
+- UP Budget 2026–27: https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_12022026010930Final%20English%20Budget%202026-27.pdf
+
+LAST RESEARCH CHECKED: 2026-12-08

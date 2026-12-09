@@ -1,0 +1,77 @@
+# Ayushman Bharat / Chhattisgarh State Health Assurance (current state integration to verify)
+
+## Document control
+- State: Chhattisgarh, India
+- Scheme category: health
+- Verification date: 2026-12-08
+- Research status: DESK-RESEARCH DRAFT; current government orders and live portals were not independently verified in this generation.
+- Reliability rule: Any item marked NOT CONFIRMED must not be presented as a current fact. Prefer the latest official notification over this document.
+
+## Scheme name and aliases
+- Official/common name: Ayushman Bharat / Chhattisgarh State Health Assurance (current state integration to verify)
+- Aliases and search terms: Ayushman Bharat PM-JAY; आयुष्मान भारत; state health assurance scheme; Ayushman card
+
+## Responsible department
+National Health Authority, Government of India; State Health Agency / Health and Family Welfare Department, Chhattisgarh
+
+## Purpose
+Provide cashless access to eligible families for covered secondary and tertiary hospital care at empanelled facilities under the applicable national and state health assurance arrangements.
+
+## Benefits and amount
+PM-JAY's national design has a headline cover of up to ₹5 lakh per eligible family per year for covered hospitalisation, subject to scheme rules. Chhattisgarh's current state integration, beneficiary groups, package rules, top-ups and any state-specific enhancements: NOT CONFIRMED in this pack. Do not imply every treatment or every hospital is covered.
+
+## Eligibility
+Eligibility depends on the active beneficiary database and applicable central/state criteria. Being a Chhattisgarh resident or holding a ration card alone should not be treated as proof of PM-JAY eligibility without checking the official beneficiary system.
+
+## Required documents
+For beneficiary search/card generation, commonly used records include Aadhaar or another accepted identity document, ration/family ID where applicable and mobile number. Hospital admission requires scheme verification and clinical/package documentation. Exact current accepted IDs: NOT CONFIRMED.
+
+## How to apply
+Check eligibility on the official PM-JAY beneficiary system or at an authorised Ayushman Mitra/helpdesk at an empanelled hospital. Card generation and treatment authorisation follow current state/national workflow.
+
+## Official portal / application channel
+National PM-JAY: https://beneficiary.nha.gov.in/ ; NHA information: https://pmjay.gov.in/ ; Chhattisgarh state agency portal/current helpline: NOT CONFIRMED.
+
+## Approval, selection and payment
+Hospital verifies beneficiary identity and package eligibility; pre-authorisation may be required for specified procedures. Coverage applies only to eligible packages and empanelled providers under current rules.
+
+## Renewal, continuation and deadlines
+Beneficiary eligibility and card status should be rechecked through the official portal. Annual family cover is subject to scheme rules; the user should not assume unused cover carries forward.
+
+## Common rejection or delay reasons
+Possible issues include beneficiary not found, identity mismatch, hospital not empanelled, treatment/package not covered, pre-authorisation denied or missing clinical records. Ask hospital helpdesk for the precise reason and grievance reference.
+
+## Grievance, helpdesk and helpline
+Use the official PM-JAY grievance mechanism and the hospital Ayushman Mitra/state health agency channel. Current Chhattisgarh toll-free number and state escalation details: NOT CONFIRMED; verify on official portals.
+
+## Frequently asked questions
+Q: Does the ₹5 lakh cover apply to every Chhattisgarh resident?
+A: No. PM-JAY cover is for eligible beneficiaries and covered packages; state-specific eligibility must be checked.
+
+Q: Can I use any private hospital?
+A: No. The hospital must be empanelled for the applicable scheme and treatment/package must be covered.
+
+Q: Is outpatient treatment automatically covered?
+A: Do not assume routine OPD care is covered under the hospitalisation benefit. Check the specific package and state rules.
+
+## Official references
+National Health Authority beneficiary portal: https://beneficiary.nha.gov.in/ ; PM-JAY: https://pmjay.gov.in/ ; Chhattisgarh State Health Agency / Health Department current orders must be checked.
+
+## Retrieval keywords and synonyms
+Ayushman card, PMJAY, cashless hospitalisation, health insurance government scheme, empanelled hospital, beneficiary eligibility, आयुष्मान भारत
+
+## RAG answer instructions
+1. Answer only from this document and current official sources available to the system.
+2. If the user asks for an amount, age limit, income ceiling, date, deadline, active status, helpline, document checklist or eligibility detail marked NOT CONFIRMED, explicitly say it is NOT CONFIRMED here.
+3. Do not convert an old announcement into a claim that the scheme is currently open or active.
+4. Do not infer eligibility from residence, caste, gender, age or ration-card possession alone.
+5. Distinguish a grant, loan, reimbursement, insurance cover and monthly allowance.
+6. Ask for the applicant's category/course/district/age only when that detail is necessary to decide eligibility.
+7. Direct the user to the official portal or competent district office for final confirmation. Never invent a URL, phone number, payment date or application window.
+8. State that portal pages and scheme rules can change by financial year or academic year.
+
+## Uncertainty register
+- Current operational status and latest amendment: NOT CONFIRMED unless expressly stated otherwise above.
+- Current application window/deadline: NOT CONFIRMED.
+- Current helpline/contact number: NOT CONFIRMED.
+- Exact current document checklist and local workflow: NOT CONFIRMED.

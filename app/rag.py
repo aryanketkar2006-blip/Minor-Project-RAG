@@ -64,7 +64,7 @@ def answer(request: ChatRequest) -> ChatResponse:
 
     history = [m.model_dump() for m in request.history[-HISTORY_TURNS:]]
     raw = llm.complete(prompts.build_messages(request.question, history, chunks))
-    if raw.strip(" .`*").upper() == "NOT_FOUND":
+    if "NOT_FOUND" in raw.upper().replace(" ", "_"):
         return _not_found()
 
     text, sources = apply_citations(raw, chunks)

@@ -1,0 +1,45 @@
+SCHEME: Mukhyamantri Majhi Ladki Bahin Yojana
+STATE: Maharashtra
+IMPLEMENTING DEPARTMENT: Women and Child Development Department, Government of Maharashtra
+SCHEME TYPE: State women’s financial assistance
+
+1. OBJECTIVE
+The scheme provides recurring financial assistance to eligible women residing in Maharashtra to support their financial independence, health and nutrition, and their role in family decision-making.
+
+2. BENEFIT
+The official scheme portal describes a benefit of ₹1,500 per month, transferred through Direct Benefit Transfer (DBT) to the beneficiary’s Aadhaar-linked bank account. Payment is subject to continued eligibility and government verification. Do not describe the payment as guaranteed for every applicant.
+
+3. ELIGIBILITY (as stated on the official portal)
+- The applicant must be a resident of Maharashtra.
+- The applicant must be a woman aged 21 to 65 years.
+- Eligible categories include married, widowed, divorced, abandoned/deserted and destitute women, and one unmarried woman in a family.
+- Annual family income must not exceed ₹2.5 lakh.
+- The applicant must have her own Aadhaar-linked bank account.
+- The scheme portal lists exclusions and other conditions; check the latest official rules before deciding eligibility.
+
+4. DOCUMENTS
+The official document page lists:
+- Aadhaar card; the application name should match Aadhaar.
+- Maharashtra domicile/residence proof. If unavailable, specified older residence documents may be accepted under the portal rules.
+- Income certificate where required. Yellow/orange ration-card holders are exempt from submitting a separate income certificate under the portal’s stated rules; other applicants may need income proof.
+- Bank passbook/account details for an Aadhaar-linked account.
+- Ration card and applicant photograph.
+- Undertaking/declaration required by the scheme.
+- Additional documents may apply to newly married applicants or applicants born outside Maharashtra; follow the portal checklist.
+
+5. HOW TO APPLY
+Use the official portal and follow its current application instructions. The government has also used Anganwadi workers, Setu Suvidha Kendras, Gram Panchayats and other local facilitation points for application support/verification. Do not assume fresh applications are open just because the portal remains online; check the current notice/dashboard.
+
+6. OFFICIAL CONTACT / PORTAL
+Portal: https://ladakibahin.maharashtra.gov.in/
+Helpline shown on the official document page: 181.
+
+7. CURRENT STATUS AND DATA QUALITY
+The portal confirms the ₹1,500 monthly benefit and core eligibility conditions. Whether new applications, corrections or e-KYC are currently open must be checked on the portal at the time a user asks. No current closing date is confirmed in this note.
+
+8. SOURCE URLS
+- Official scheme dashboard and eligibility: https://ladakibahin.maharashtra.gov.in/dashboard
+- Official required documents: https://ladakibahin.maharashtra.gov.in/required_documents
+- Government Resolution (28 June 2024): https://ladakibahin.maharashtra.gov.in/MMLBY_GR_dt.28.06.2024.pdf
+
+LAST RESEARCH CHECKED: 2026-12-08

@@ -1,0 +1,50 @@
+SCHEME: Government of India Post-Matric Scholarship for SC and Neo-Buddhist Students
+STATE: Maharashtra (Central scheme with Maharashtra state implementation)
+IMPLEMENTING DEPARTMENT: Social Justice and Special Assistance Department, Government of Maharashtra
+SCHEME TYPE: Post-matric scholarship
+
+1. OBJECTIVE
+The scheme supports students from Scheduled Caste and Neo-Buddhist communities to continue education after matriculation and reduce dropout from higher and post-secondary education.
+
+2. BENEFIT
+The official Maharashtra Social Welfare Department page states that eligible students may receive:
+- Tuition fees, examination fees and other approved/eligible fees.
+- Monthly maintenance allowance. The department page gives a range of ₹250–₹700 for day scholars and ₹400–₹1,350 for hostellers.
+The actual allowance depends on the course/group and the applicable rules. Do not quote one fixed amount for every student. The MahaDBT scheme page may show more detailed course-group rates; applicants should check the rate shown for their course and academic year.
+
+3. ELIGIBILITY
+- Student must belong to Scheduled Caste or Neo-Buddhist category.
+- Student must be a resident of Maharashtra.
+- Student must be studying in a post-matric/post-secondary course.
+- Parents’ annual income must be ₹2.5 lakh or less.
+- The institution/course must meet the scheme’s recognition and other rules.
+Other conditions can apply for attendance, course progression, repeat years and renewal.
+
+4. DOCUMENTS
+Common documents include:
+- Caste certificate.
+- Maharashtra domicile/residence proof, where required by the portal.
+- Income certificate.
+- Previous examination marksheet.
+- Current admission/bonafide certificate and fee details.
+- Aadhaar and bank account details.
+- Hostel certificate, if claiming hosteller maintenance allowance.
+- Other course-specific or institution-specific documents requested by MahaDBT.
+The exact checklist is generated according to the student’s profile and scheme.
+
+5. HOW TO APPLY
+Apply online through the Maharashtra Aaple Sarkar DBT / MahaDBT portal. Create or sign in to the applicant account, complete the profile, select the relevant Post-Matric Scholarship, upload documents and submit. The college verifies the application; applicants should monitor the portal for defects, queries, approval and renewal requirements. Students can also contact their college principal or the district Assistant Commissioner of Social Welfare.
+
+6. OFFICIAL CONTACT / PORTAL
+MahaDBT: https://mahadbt.maharashtra.gov.in/
+Social Welfare Department scheme page: https://socialwelfare.maharashtra.gov.in/en/scheme/government-of-india-post-matric-scholarship/
+MahaDBT helpline shown on portal: 022-49150800.
+
+7. CURRENT STATUS AND DATA QUALITY
+The department page confirms the broad eligibility and benefit ranges. Application windows vary by academic year and portal notices. Do not assume that a particular year’s application window is open without checking MahaDBT.
+
+8. SOURCE URLS
+- Maharashtra Social Welfare Department: https://socialwelfare.maharashtra.gov.in/en/scheme/government-of-india-post-matric-scholarship/
+- MahaDBT scheme details: https://www.mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51ACE99921E698B1EE85995B38445F14746E1B0DD7E66FFF88B
+
+LAST RESEARCH CHECKED: 2026-12-08

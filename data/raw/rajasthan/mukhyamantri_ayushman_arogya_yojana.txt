@@ -1,0 +1,103 @@
+# Mukhyamantri Ayushman Arogya Yojana (MAA), Rajasthan
+
+
+## DOCUMENT METADATA
+
+State: Rajasthan, India
+Scheme: Mukhyamantri Ayushman Arogya Yojana (MAA), Rajasthan
+Category: Health
+Department: Medical, Health and Family Welfare Department, Government of Rajasthan; implementation through the state health assurance agency and empanelled hospitals.
+Document type: RAG knowledge-base reference
+Language: English
+Verification status: DESK-RESEARCH DRAFT — NOT LIVE-VERIFIED
+Prepared on: 2026-12-08
+
+
+## 1. SCHEME OVERVIEW
+
+Provides cashless access to specified secondary and tertiary hospital treatment packages for eligible enrolled families at participating public and private hospitals. The scheme is part of Rajasthan's health assurance architecture; package coverage, eligibility and integration with national schemes are governed by current state orders.
+
+Scheme benefit summary: Provides cashless treatment for covered procedures/packages up to the limit and subject to conditions notified by the state. Public descriptions have referenced coverage up to ₹25 lakh per family per year in some versions of the programme, but the current coverage ceiling, family eligibility, package list, co-payment/exclusions and portability rules must be verified before quoting as current. Not every treatment, medicine or outpatient service is necessarily covered.
+
+
+## 2. DEPARTMENT AND IMPLEMENTATION
+
+Medical, Health and Family Welfare Department, Government of Rajasthan; implementation through the state health assurance agency and empanelled hospitals.
+Implementation may involve district offices, local bodies, schools, Anganwadi/health workers, banks, hospitals or e-Mitra centres as applicable. The exact current authority must be confirmed from the operative guideline.
+
+
+## 3. ELIGIBILITY
+
+Eligibility may depend on state resident/family records, Jan Aadhaar, inclusion in notified beneficiary groups or enrolment rules, and current scheme integration. The exact treatment of NFSA, SECC, contractual-worker or other categories and whether a premium/contribution applies to any group must be checked in current instructions. Possession of an Aadhaar card alone does not establish coverage.
+
+
+## 4. BENEFITS AND FINANCIAL ASSISTANCE
+
+Provides cashless treatment for covered procedures/packages up to the limit and subject to conditions notified by the state. Public descriptions have referenced coverage up to ₹25 lakh per family per year in some versions of the programme, but the current coverage ceiling, family eligibility, package list, co-payment/exclusions and portability rules must be verified before quoting as current. Not every treatment, medicine or outpatient service is necessarily covered.
+
+RAG instruction: distinguish an announced ceiling, sanctioned amount, eligible amount and amount actually credited. Never infer that an applicant will receive the maximum. If a user asks for a current amount and the live order is unavailable, answer that the current amount is NOT CONFIRMED and direct the user to the official source.
+
+
+## 5. REQUIRED DOCUMENTS
+
+Jan Aadhaar/family ID, Aadhaar or another accepted identity document, mobile number and relevant medical records/referral papers are commonly useful. The hospital help desk checks beneficiary eligibility electronically. For emergency admission, ask the hospital help desk which identity and authorisation process applies.
+
+Important: this section is a preparation list, not a guaranteed exhaustive mandatory checklist. The current portal/form and district authority determine mandatory documents.
+
+
+## 6. HOW TO APPLY
+
+1) Check family eligibility using the official state scheme/Jan Aadhaar channel. 2) Choose an empanelled hospital that offers the required speciality/package. 3) Visit the scheme help desk before planned admission. 4) Hospital verifies beneficiary identity and package eligibility and requests pre-authorisation where required. 5) Receive treatment under the approved package. 6) For denial, ask for the written reason and grievance reference. 7) Use the official helpline/grievance channel for unresolved cases. Current package directory and helpline must be checked live.
+
+
+## 7. OFFICIAL PORTALS AND CONTACT
+
+Rajasthan Health Department: https://medicaleducation.rajasthan.gov.in/ (department directory); Rajasthan Government: https://rajasthan.gov.in/ . Scheme-specific portal and current empanelled-hospital list should be reached through the official Rajasthan health department/State Health Agency.
+
+Helpline/contact number: NOT CONFIRMED in this document. Do not invent a phone number. Use the department's official contact page or the current scheme notification.
+
+
+## 8. PAYMENT, APPROVAL AND TRACKING
+
+Approval and payment depend on eligibility verification, available budget, completeness of records and the scheme's current workflow. Where the scheme uses DBT, bank-account validation and any required Aadhaar/DBT seeding can affect payment. Do not assume that application submission equals approval. Current tracking steps and payment calendar: NOT CONFIRMED unless stated elsewhere in this document.
+
+
+## 9. REJECTION, DELAY AND GRIEVANCE HANDLING
+
+Common problems include family not found in the beneficiary database, Jan Aadhaar details mismatch, hospital not empanelled for the specialty, requested treatment not in package list, pre-authorisation rejection, exhausted/limited package entitlement or documentation gaps. Do not advise patients to delay emergency care while resolving scheme paperwork.
+
+Recommended user guidance: obtain the application/reference number; save the rejection or pending status; identify the department or record that owns the error; correct the source record; submit a grievance through the official channel; retain acknowledgement. Do not promise a resolution time unless an official service standard is available.
+
+
+## 10. FREQUENTLY ASKED QUESTIONS
+
+Q: Is every hospital included? A: No; treatment must generally be at an empanelled hospital for a covered package.\nQ: Does it cover every illness and outpatient visit? A: No; package and exclusion rules determine coverage.\nQ: Is Aadhaar alone enough? A: No; beneficiary eligibility must be verified in the scheme system.\nQ: What if a hospital refuses cashless treatment? A: Ask the scheme help desk for the exact eligibility/package denial reason and grievance number.
+
+
+## 11. SEARCH TERMS, ALIASES AND RETRIEVAL KEYWORDS
+
+Mukhyamantri Ayushman Arogya Yojana (MAA), Rajasthan; Rajasthan government scheme; Health; Rajasthan benefits; eligibility; application; documents; financial assistance; DBT; Jan Aadhaar; Rajasthan SSO; scheme status; beneficiary status; grievance; official notification.
+
+
+## 12. SOURCE AND VERIFICATION NOTES
+
+Official starting sources:
+https://rajasthan.gov.in/ ; https://medicaleducation.rajasthan.gov.in/
+
+Source-quality note: These are official government entry points, not proof that every detail above is current. The exact Government Order, scheme guideline, current portal form and notification should be retrieved before providing a definitive entitlement answer.
+
+Current coverage ceiling, beneficiary groups, contribution rules, package list, empanelled hospitals, scheme portal and helpline require current official confirmation. The commonly quoted ₹25 lakh figure is not certified here as the live December 2026 rule.
+
+Verification date: 2026-12-08 (document preparation date only; live verification was not available).
+
+
+## 13. RAG ANSWERING RULES
+
+1) Answer only from the scheme's operative rule or explicitly qualified information in this document.
+2) If amount, age, income, deadline, coverage, helpline or application status is marked NOT CONFIRMED, say so plainly.
+3) Ask which category/component the user means when one scheme has multiple categories.
+4) Distinguish Rajasthan state schemes from central schemes implemented in Rajasthan.
+5) Do not infer eligibility from residence alone.
+6) Do not treat a document-preparation checklist as a definitive mandatory list.
+7) For urgent medical needs, do not advise delaying emergency treatment to resolve scheme eligibility.
+8) Prefer the latest official Government Order over news reports, blogs or old PDFs.

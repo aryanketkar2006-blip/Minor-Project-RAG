@@ -1,0 +1,48 @@
+SCHEME: Uttar Pradesh Post-Matric Scholarship and Fee Reimbursement — Other Backward Classes (OBC) Students
+STATE: Uttar Pradesh
+IMPLEMENTING DEPARTMENT: Backward Classes Welfare Department, Government of Uttar Pradesh
+SCHEME TYPE: Post-matric scholarship / fee reimbursement
+
+1. OBJECTIVE
+The scheme provides financial support to eligible OBC students pursuing education after Class 10, helping with study expenses and eligible course fees.
+
+2. BENEFIT
+Scholarship amount and fee reimbursement vary according to course group, institution, hosteller/day-scholar status and the applicable academic-year rules. There is no single fixed amount for every OBC student. The current 2026–27 course-wise rates were NOT CONFIRMED in the official material reviewed. Students must check the live portal and current Government Order for the exact amount.
+
+3. ELIGIBILITY
+- Applicant must meet the OBC category requirement.
+- Applicant must be enrolled in an eligible post-matric course/institution.
+- Income ceiling, academic conditions and renewal rules are defined by the current Backward Classes Welfare Department guidelines.
+- Institution verification and district-level scrutiny are part of the online process.
+The current 2026–27 OBC income ceiling was NOT CONFIRMED in the sources reviewed. Do not substitute a limit from a different state or an earlier academic year.
+
+4. DOCUMENTS / REGISTRATION
+One Time Registration (OTR) is mandatory on the UP Scholarship Portal from session 2025–26. The OTR process requires an active mobile number and Aadhaar number and includes mobile authentication and Aadhaar e-KYC.
+Applicants should prepare:
+- OTR number and active registered mobile.
+- Aadhaar details/e-KYC.
+- OBC caste certificate.
+- Current income certificate.
+- Uttar Pradesh residence proof, where required.
+- Previous examination marksheets.
+- Current admission/bonafide and fee details.
+- Bank account details.
+- Hostel certificate, if applicable.
+The portal may request further documents depending on the course and applicant profile.
+
+5. HOW TO APPLY
+Visit https://scholarship.up.gov.in/ and complete OTR first. Log in with the OTR credentials, select the OBC Post-Matric scholarship, fill the application, upload supporting documents and submit. The institution and district authorities verify the application. Track portal status and correct any defects within the stated timeline.
+
+6. OFFICIAL PORTAL
+UP Scholarship and Fee Reimbursement Portal: https://scholarship.up.gov.in/
+Backward Classes Welfare Department: https://obc.up.gov.in/ (department website; scheme notices may redirect to the integrated scholarship portal).
+
+7. CURRENT STATUS AND DATA QUALITY
+The integrated portal covers scholarship schemes run by Social Welfare, Backward Classes Welfare, Tribal Welfare and Minority Welfare departments. NIC’s 2026 publication states that the 2026–27 portal opened on 22 July 2026. OTR is mandatory from 2025–26. Exact OBC income ceiling, fee limits, scholarship rates and last date are NOT CONFIRMED here and must be read from the current official portal.
+
+8. OFFICIAL SOURCES
+- UP Scholarship Portal: https://scholarship.up.gov.in/
+- Official NIC OTR instructions: https://kmclu.ac.in/public/uploads/2025/08/%E0%A4%AA%E0%A4%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%95%E0%A4%83-356-%E0%A4%9B%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%B5%E0%A4%BF%E0%A4%AD%E0%A0%BF0-2025.pdf
+- NIC publication on 2026–27 scholarship portal opening: https://cdnbbsr.s3waas.gov.in/s3296472c9542ad4d4788d543508116cbc/uploads/2026/10/2026102837.pdf
+
+LAST RESEARCH CHECKED: 2026-12-08

@@ -1,0 +1,39 @@
+SCHEME: Namo Shetkari Mahasanman Nidhi Yojana
+STATE: Maharashtra
+IMPLEMENTING DEPARTMENT: Government of Maharashtra (Agriculture Department / state DBT implementation)
+SCHEME TYPE: Farmer income support
+
+1. OBJECTIVE
+The scheme supplements the Pradhan Mantri Kisan Samman Nidhi (PM-KISAN) income-support programme for eligible farmer families in Maharashtra.
+
+2. BENEFIT
+Maharashtra government sources describe an additional ₹6,000 per eligible farmer family per year under Namo Shetkari Mahasanman Nidhi, in addition to the central PM-KISAN benefit. The payment is made in instalments through DBT according to government release and beneficiary validation. Do not state that every landholder automatically receives it.
+
+3. ELIGIBILITY
+The scheme is linked to PM-KISAN beneficiary eligibility. A farmer generally needs to be an eligible PM-KISAN beneficiary and satisfy the applicable state verification and exclusion rules. PM-KISAN exclusions (such as specified institutional landholders and certain higher-income/professional categories) may affect eligibility. The complete current Maharashtra-specific eligibility and exclusion list was not confirmed from the retrieved official page; check the current scheme dashboard/GR before answering individual eligibility questions.
+
+4. DOCUMENTS / RECORDS
+The following are commonly relevant to PM-KISAN-linked beneficiary verification, but the complete current Namo-specific document list is NOT CONFIRMED in the official source reviewed:
+- Aadhaar.
+- Bank account details suitable for DBT.
+- Landholding/revenue records.
+- PM-KISAN registration and beneficiary status.
+- e-KYC and other verification required by PM-KISAN/state portal.
+Do not represent this indicative list as a final scheme document checklist.
+
+5. HOW TO APPLY / CHECK STATUS
+First check PM-KISAN beneficiary status and complete any pending e-KYC or land-record verification. Check the Namo Shetkari section on the MahaDBT portal for the state-specific beneficiary/application workflow and payment status. A separate new application process for every PM-KISAN beneficiary is NOT CONFIRMED; do not tell users to submit a new application unless the official portal instructs them to do so.
+
+6. OFFICIAL CONTACT / PORTAL
+MahaDBT: https://mahadbt.maharashtra.gov.in/
+PM-KISAN: https://pmkisan.gov.in/
+
+7. CURRENT STATUS AND DATA QUALITY
+The additional ₹6,000 annual benefit is supported by Maharashtra government sources. Current instalment release dates, fresh registration status, exact state-level exclusions and Namo-specific document checklist are NOT CONFIRMED in this note. Ask users to verify beneficiary status on the official portal.
+
+8. SOURCE URLS
+- Official Maharashtra MahaDBT portal (lists Namo Shetkari Mahasanman Nidhi Yojana): https://mahadbt.maharashtra.gov.in/
+- Maharashtra Economic Survey (state supplement described in official survey): https://mahades.maharashtra.gov.in/
+- PM-KISAN official portal for linked beneficiary status: https://pmkisan.gov.in/
+
+LAST RESEARCH CHECKED: 2026-12-08

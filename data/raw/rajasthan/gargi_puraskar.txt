@@ -1,0 +1,103 @@
+# Gargi Puraskar
+
+
+## DOCUMENT METADATA
+
+State: Rajasthan, India
+Scheme: Gargi Puraskar
+Category: Students and scholarships
+Department: Department of College Education / Rajasthan Board and school education authorities; current administering authority and portal should be confirmed in the latest notification.
+Document type: RAG knowledge-base reference
+Language: English
+Verification status: DESK-RESEARCH DRAFT — NOT LIVE-VERIFIED
+Prepared on: 2026-12-08
+
+
+## 1. SCHEME OVERVIEW
+
+Recognises and encourages girls' continuation in education by providing an award to eligible girls who achieve the prescribed academic performance in the relevant board examination and continue studying at the next educational stage.
+
+Scheme benefit summary: Award amounts and instalment structure have varied across versions and academic years. Do not state a current amount without the relevant year's official notification. The award may be linked to achieving a specified percentage in the Class 10 examination and continuing in Class 11/12; exact threshold and payment stages require confirmation.
+
+
+## 2. DEPARTMENT AND IMPLEMENTATION
+
+Department of College Education / Rajasthan Board and school education authorities; current administering authority and portal should be confirmed in the latest notification.
+Implementation may involve district offices, local bodies, schools, Anganwadi/health workers, banks, hospitals or e-Mitra centres as applicable. The exact current authority must be confirmed from the operative guideline.
+
+
+## 3. ELIGIBILITY
+
+Typically intended for girl students who meet the notified marks threshold in the relevant Rajasthan Board examination and enrol in the required subsequent classes. School type, board, regular-study status, attendance, income ceiling (if any), and whether private/open-school candidates qualify must be checked in the current notification. Do not infer eligibility from marks alone.
+
+
+## 4. BENEFITS AND FINANCIAL ASSISTANCE
+
+Award amounts and instalment structure have varied across versions and academic years. Do not state a current amount without the relevant year's official notification. The award may be linked to achieving a specified percentage in the Class 10 examination and continuing in Class 11/12; exact threshold and payment stages require confirmation.
+
+RAG instruction: distinguish an announced ceiling, sanctioned amount, eligible amount and amount actually credited. Never infer that an applicant will receive the maximum. If a user asks for a current amount and the live order is unavailable, answer that the current amount is NOT CONFIRMED and direct the user to the official source.
+
+
+## 5. REQUIRED DOCUMENTS
+
+Likely records include Class 10 marksheet, school enrolment/bonafide certificate for the next class, student identity details, Jan Aadhaar, bank account details, photograph and school verification. The current application system may fetch some records directly; confirm which uploads are actually required.
+
+Important: this section is a preparation list, not a guaranteed exhaustive mandatory checklist. The current portal/form and district authority determine mandatory documents.
+
+
+## 6. HOW TO APPLY
+
+1) Check the current academic-year notification and marks threshold. 2) Confirm that the student has enrolled in the required class and institution. 3) Ask the school to verify board result and enrolment details in the authorised portal. 4) Complete student/bank/Jan Aadhaar validation if required. 5) Submit within the notified window. 6) Track school/department verification and payment. Current deadline and portal workflow are NOT CONFIRMED.
+
+
+## 7. OFFICIAL PORTALS AND CONTACT
+
+Rajasthan Shala Darpan: https://rajshaladarpan.nic.in/ ; Rajasthan Board: https://rajeduboard.rajasthan.gov.in/ ; state portal: https://rajasthan.gov.in/ . Use the current notification for the authorised application link.
+
+Helpline/contact number: NOT CONFIRMED in this document. Do not invent a phone number. Use the department's official contact page or the current scheme notification.
+
+
+## 8. PAYMENT, APPROVAL AND TRACKING
+
+Approval and payment depend on eligibility verification, available budget, completeness of records and the scheme's current workflow. Where the scheme uses DBT, bank-account validation and any required Aadhaar/DBT seeding can affect payment. Do not assume that application submission equals approval. Current tracking steps and payment calendar: NOT CONFIRMED unless stated elsewhere in this document.
+
+
+## 9. REJECTION, DELAY AND GRIEVANCE HANDLING
+
+Common issues include incorrect board-result data, name/date-of-birth mismatch, failure to verify next-class enrolment, inactive bank account, duplicate applications and missed deadlines. The school should identify whether the issue is student data, institutional verification or department approval.
+
+Recommended user guidance: obtain the application/reference number; save the rejection or pending status; identify the department or record that owns the error; correct the source record; submit a grievance through the official channel; retain acknowledgement. Do not promise a resolution time unless an official service standard is available.
+
+
+## 10. FREQUENTLY ASKED QUESTIONS
+
+Q: Does every student scoring highly qualify? A: No; the award is specifically for eligible girl students and has additional notification conditions.\nQ: Is Class 10 performance alone enough? A: Continuation/enrolment requirements may apply.\nQ: What is the current award amount? A: NOT CONFIRMED without the current academic-year order.\nQ: Can the school submit on the student's behalf? A: School verification/portal processing may be part of the workflow; confirm with the institution.
+
+
+## 11. SEARCH TERMS, ALIASES AND RETRIEVAL KEYWORDS
+
+Gargi Puraskar; Rajasthan government scheme; Students and scholarships; Rajasthan benefits; eligibility; application; documents; financial assistance; DBT; Jan Aadhaar; Rajasthan SSO; scheme status; beneficiary status; grievance; official notification.
+
+
+## 12. SOURCE AND VERIFICATION NOTES
+
+Official starting sources:
+https://rajshaladarpan.nic.in/ ; https://rajeduboard.rajasthan.gov.in/
+
+Source-quality note: These are official government entry points, not proof that every detail above is current. The exact Government Order, scheme guideline, current portal form and notification should be retrieved before providing a definitive entitlement answer.
+
+Scheme identity and broad purpose are included. Current academic year, percentage threshold, amount, class-continuation rule, deadline and portal route require latest official notification.
+
+Verification date: 2026-12-08 (document preparation date only; live verification was not available).
+
+
+## 13. RAG ANSWERING RULES
+
+1) Answer only from the scheme's operative rule or explicitly qualified information in this document.
+2) If amount, age, income, deadline, coverage, helpline or application status is marked NOT CONFIRMED, say so plainly.
+3) Ask which category/component the user means when one scheme has multiple categories.
+4) Distinguish Rajasthan state schemes from central schemes implemented in Rajasthan.
+5) Do not infer eligibility from residence alone.
+6) Do not treat a document-preparation checklist as a definitive mandatory list.
+7) For urgent medical needs, do not advise delaying emergency treatment to resolve scheme eligibility.
+8) Prefer the latest official Government Order over news reports, blogs or old PDFs.

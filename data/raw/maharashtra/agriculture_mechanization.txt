@@ -1,0 +1,50 @@
+SCHEME: State Agriculture Mechanization Scheme
+STATE: Maharashtra
+IMPLEMENTING DEPARTMENT: Agriculture Department, Government of Maharashtra
+SCHEME TYPE: Farmer subsidy / farm equipment support
+
+1. OBJECTIVE
+The scheme promotes farm mechanisation and aims to increase farm power availability per cultivable unit area. It supports farmers in purchasing eligible agricultural machinery and implements, subject to component-specific guidelines and available funds.
+
+2. BENEFIT
+Financial assistance/subsidy is available for eligible machinery or implements. There is no single fixed subsidy amount for every applicant. The percentage and maximum admissible amount depend on the selected equipment/component, farmer category and the applicable government rules. The MahaDBT Farmer Portal calculates or displays the applicable subsidy for the selected component; do not invent a generic percentage or rupee amount.
+
+3. ELIGIBILITY / CONDITIONS
+The official MahaDBT Farmer scheme page lists requirements including:
+- Applicant identity/Aadhaar details.
+- Land records (7/12 extract and 8-A extract).
+- Caste certificate where a category-specific benefit is claimed.
+- Only one component (tractor or equipment) may be selected under the stated scheme condition.
+- If a tractor is registered in the name of a parent or an unmarried family member, supporting proof may be required for certain equipment applications.
+- The same component cannot be claimed again within the stated 10-year period.
+- Selection from 2025–26 is described as first-come-first-served, with older submitted applications considered first under the portal notice.
+Additional technical and component conditions apply.
+
+4. DOCUMENTS
+The official portal lists or refers to:
+- Aadhaar.
+- 7/12 land extract.
+- 8-A land extract.
+- Equipment quotation.
+- Testing certificate from an approved testing centre for the relevant machinery.
+- Caste certificate, where applicable.
+- Self-declaration.
+- Pre-sanction letter before purchase.
+- Proof relating to tractor ownership where applicable.
+Do not purchase equipment before obtaining the required pre-sanction/approval; doing so may make the application ineligible.
+
+5. HOW TO APPLY
+Use the MahaDBT Farmer Portal. Register/login, select the State Agriculture Mechanization Scheme and the relevant equipment/component, complete the application and upload the required documents. Follow the portal’s selection/approval process. Purchase only after the required pre-sanction and follow the claim/inspection procedure shown by the portal.
+
+6. OFFICIAL CONTACT / PORTAL
+MahaDBT Farmer Portal: https://mahadbt.maharashtra.gov.in/Farmer/
+Helpline shown on the portal: 022-61316429 (Monday–Friday, 9:00 AM–7:00 PM).
+
+7. CURRENT STATUS AND DATA QUALITY
+The portal notice retrieved for this research says the Farmer Portal will be reopened for fresh registration and applications and describes first-come-first-served selection from 2025–26. That notice does not establish that applications are open today. Current opening status and component-wise subsidy rates must be checked on the live portal.
+
+8. SOURCE URLS
+- Official State Agriculture Mechanization Scheme page: https://mahadbt.maharashtra.gov.in/Farmer/SchemeData/SchemeData?str=E9DDFA703C38E51A147B39AD4D6A9082
+- Official MahaDBT Farmer Portal: https://mahadbt.maharashtra.gov.in/Farmer/
+
+LAST RESEARCH CHECKED: 2026-12-08

@@ -1,0 +1,50 @@
+SCHEME: Mahtari Vandan Yojana
+STATE: Chhattisgarh
+SCHEME TYPE: Monthly cash assistance for women (Direct Benefit Transfer)
+NOTE STATUS: Core facts confirmed from a Government of India (PIB) press release. Other details are marked as reported by news sites or NOT CONFIRMED.
+
+1. WHAT IT IS
+Mahtari Vandan Yojana is a Chhattisgarh government scheme that gives monthly financial help to eligible married women of the state. It aims to improve women's economic independence and financial security. The Prime Minister launched it on 10 March 2024 and released the first instalment of about Rs 655 crore. The government expected about 70 lakh women to benefit.
+
+2. BENEFIT (confirmed)
+- Rs 1,000 per month, paid by Direct Benefit Transfer (DBT) into the woman's bank account.
+- This is Rs 12,000 per year.
+- Payment depends on the woman staying eligible. It is not guaranteed for every applicant.
+
+3. WHO CAN GET IT (confirmed)
+- The woman must be a married woman of Chhattisgarh who is above 21 years of age as of 1 January 2024.
+- Widows, divorced women and deserted (abandoned) women are also eligible.
+
+4. OTHER ELIGIBILITY CONDITIONS (reported, NOT CONFIRMED on an official page)
+News sites disagree, so do not treat these as settled:
+- Some sites say the age range is 21 to 60 years. Others give only a minimum age of 21 and no upper limit. The upper age limit is NOT CONFIRMED.
+- One site says family income must not be above Rs 2.5 lakh a year. Other sites do not mention an income limit. NOT CONFIRMED.
+- Some sites say the bank account must be linked to Aadhaar.
+- Some sites list exclusions, for example families where a member is or has been the head or deputy head of a central or state government board or corporation. The full exclusion list is NOT CONFIRMED.
+
+5. DOCUMENTS (reported, NOT CONFIRMED on an official page)
+Commonly listed by news sites:
+- Aadhaar card of the applicant (some sites also list the husband's Aadhaar)
+- Proof of age
+- Proof of address in Chhattisgarh, such as ration card, voter ID or residence certificate
+- Bank account passbook details
+- Passport-size photograph
+- A signed self-declaration form (some sites say a self-declaration was part of the application)
+The official document list is NOT CONFIRMED. Check the official portal or the local Anganwadi or women and child development office before gathering documents.
+
+6. HOW TO APPLY (NOT CONFIRMED)
+- Some sites say applications were taken through the web portal, a mobile app and offline forms in early 2024.
+- Whether new applications are open today, and where to submit them, is NOT CONFIRMED. Do not tell users that applications are open.
+- Official portal listed for the scheme: https://mahtarivandan.cgstate.gov.in/
+
+7. PAYMENT DATES AND STATUS
+- The first instalment was paid on 10 March 2024 (confirmed).
+- The current monthly payment date and how to check payment status are NOT CONFIRMED. Users can check status on the official portal or contact their district women and child development office.
+
+8. HELPLINE
+Helpline number: NOT CONFIRMED.
+
+9. SOURCES
+- PIB press release, 10 March 2024: https://pib.gov.in/PressReleasePage.aspx?PRID=2013167
+- Prime Minister's Office page: https://www.pmindia.gov.in/?p=16402682
+- Official scheme portal: https://mahtarivandan.cgstate.gov.in/

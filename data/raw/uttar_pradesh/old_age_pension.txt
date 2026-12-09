@@ -1,0 +1,45 @@
+SCHEME: National Old Age Pension Scheme (Uttar Pradesh implementation)
+STATE: Uttar Pradesh
+IMPLEMENTING DEPARTMENT: Social Welfare Department, Government of Uttar Pradesh; part of the National Social Assistance Programme
+SCHEME TYPE: Monthly old-age pension
+
+1. OBJECTIVE
+The scheme provides monthly income support to eligible senior citizens from low-income households.
+
+2. BENEFIT
+A Government of Uttar Pradesh press release dated 5 November 2026 confirms that eligible beneficiaries in all 75 districts receive ₹1,000 per month. A district-level NHM government document describes this as ₹500 central contribution and ₹500 state contribution, paid quarterly through an online DBT process. The total monthly entitlement is ₹1,000.
+
+3. ELIGIBILITY
+The district-level government document describes:
+- Age 60 years or above.
+- Annual income ceiling: ₹46,080 for rural residents and ₹56,460 for urban residents.
+- Beneficiary must meet the applicable poverty/income and scheme verification rules.
+The exact current portal rules and any Family ID-based automatic identification/consent procedure should be checked before applying. A November 2025 cabinet decision approved a proposal to identify eligible BPL senior citizens through the Family ID system, with consent and verification before pension approval.
+
+4. DOCUMENTS
+The current online portal controls the final checklist. Common supporting information includes:
+- Proof of age/date of birth.
+- Aadhaar and identity details.
+- Uttar Pradesh residence details.
+- Income/BPL/family information.
+- Bank account details for Aadhaar-based DBT.
+- Family ID details where applicable.
+- Photograph and mobile number.
+The exact list may vary according to the portal’s current verification workflow.
+
+5. HOW TO APPLY
+Use the integrated Social Security Pension portal https://sspy-up.gov.in/ or seek assistance through a Common Service Centre / local Social Welfare office. Complete the application and provide the requested documents. The district authorities verify eligibility; payment is transferred through PFMS/DBT. Eligible persons may also be identified through the Family ID process, but this does not remove the need for consent and verification described in the cabinet decision.
+
+6. OFFICIAL PORTAL / CONTACT
+Integrated pension portal: https://sspy-up.gov.in/
+Social Welfare Department: https://socialwelfare.up.gov.in/
+
+7. CURRENT STATUS AND DATA QUALITY
+The ₹1,000 monthly amount is confirmed by a November 2026 UP Government press release. The rural/urban income limits in this note come from a 2025–26 district-level government document and should be checked against the current portal before final eligibility decisions. Family ID-based identification is an approved process, but the cabinet decision describes consent and departmental verification.
+
+8. OFFICIAL SOURCES
+- UP Government press release, 5 November 2026: https://www.information.up.gov.in/admin/UploadDocument/OtherPress/compressed_a20b5e60-4af7-42c6-995f-671f64b921e7.pdf
+- District-level government document describing age/income criteria and quarterly payment: https://nhm.up.gov.in/Uploads/Bahraich/2025-26/Jul/2025-Jul-15-dlvmc-Bahraich.pdf
+- Cabinet decision on Family ID identification, 14 November 2025: https://information.up.gov.in/admin/UploadDocument/CmPress/compressed_15112025082151PN-CM-Cabinet%20Decisions-14%20November%2C%202025.pdf
+
+LAST RESEARCH CHECKED: 2026-12-08

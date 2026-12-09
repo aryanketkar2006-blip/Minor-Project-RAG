@@ -1,0 +1,103 @@
+# Mukhyamantri Nari Shakti Udyam Protsahan Yojana
+
+
+## DOCUMENT METADATA
+
+State: Rajasthan, India
+Scheme: Mukhyamantri Nari Shakti Udyam Protsahan Yojana
+Category: Women and girls
+Department: Department of Women and Child Development / Rajasthan State Women Development institutions; confirm the current nodal agency and district-level implementing office from the latest scheme guidelines.
+Document type: RAG knowledge-base reference
+Language: English
+Verification status: DESK-RESEARCH DRAFT — NOT LIVE-VERIFIED
+Prepared on: 2026-12-08
+
+
+## 1. SCHEME OVERVIEW
+
+Promotes income-generating enterprises by women, women self-help groups and eligible women-led collectives. The scheme is intended to improve access to institutional finance and support women in starting or expanding micro and small enterprises.
+
+Scheme benefit summary: The scheme has been associated with bank-linked financial assistance and subsidy/margin-money support subject to project type, beneficiary category, bank appraisal and scheme ceilings. No single universal grant amount should be quoted. Current subsidy percentage, maximum project cost, own-contribution requirement, interest treatment and eligible activities are NOT CONFIRMED and must be read from the current guidelines.
+
+
+## 2. DEPARTMENT AND IMPLEMENTATION
+
+Department of Women and Child Development / Rajasthan State Women Development institutions; confirm the current nodal agency and district-level implementing office from the latest scheme guidelines.
+Implementation may involve district offices, local bodies, schools, Anganwadi/health workers, banks, hospitals or e-Mitra centres as applicable. The exact current authority must be confirmed from the operative guideline.
+
+
+## 3. ELIGIBILITY
+
+Applicant must meet the current definition of an eligible woman entrepreneur or eligible women group/SHG. Rajasthan residence, age, group registration, enterprise viability, bankability, prior-loan/default status and project activity may be relevant. The exact age range, income ceiling, group-size rule and exclusions must be confirmed from the operative guideline. Approval is not automatic merely because an applicant is a woman.
+
+
+## 4. BENEFITS AND FINANCIAL ASSISTANCE
+
+The scheme has been associated with bank-linked financial assistance and subsidy/margin-money support subject to project type, beneficiary category, bank appraisal and scheme ceilings. No single universal grant amount should be quoted. Current subsidy percentage, maximum project cost, own-contribution requirement, interest treatment and eligible activities are NOT CONFIRMED and must be read from the current guidelines.
+
+RAG instruction: distinguish an announced ceiling, sanctioned amount, eligible amount and amount actually credited. Never infer that an applicant will receive the maximum. If a user asks for a current amount and the live order is unavailable, answer that the current amount is NOT CONFIRMED and direct the user to the official source.
+
+
+## 5. REQUIRED DOCUMENTS
+
+Commonly requested records may include Jan Aadhaar, identity/address proof, bank passbook, photograph, project report, cost quotations, enterprise/activity details, SHG registration and resolution (for groups), caste/category certificate if claiming a category benefit, training certificate if required, and bank loan documents. The bank or implementing agency may request additional records.
+
+Important: this section is a preparation list, not a guaranteed exhaustive mandatory checklist. The current portal/form and district authority determine mandatory documents.
+
+
+## 6. HOW TO APPLY
+
+1) Contact the district Women and Child Development/Women Development office or designated implementing agency to confirm that applications are open. 2) Obtain the current application form and guideline. 3) Prepare a realistic project report and cost estimates. 4) Submit identity, group and enterprise documents. 5) Complete bank appraisal and any required verification/training. 6) Obtain written sanction showing loan, subsidy and beneficiary contribution separately. 7) Use funds only for the sanctioned purpose and retain invoices. 8) Follow any utilisation or repayment conditions.
+
+
+## 7. OFFICIAL PORTALS AND CONTACT
+
+Rajasthan Government: https://rajasthan.gov.in/ ; Women and Child Development: https://wcd.rajasthan.gov.in/ . Confirm the currently designated application portal or district office before applying; a live application link is NOT CONFIRMED.
+
+Helpline/contact number: NOT CONFIRMED in this document. Do not invent a phone number. Use the department's official contact page or the current scheme notification.
+
+
+## 8. PAYMENT, APPROVAL AND TRACKING
+
+Approval and payment depend on eligibility verification, available budget, completeness of records and the scheme's current workflow. Where the scheme uses DBT, bank-account validation and any required Aadhaar/DBT seeding can affect payment. Do not assume that application submission equals approval. Current tracking steps and payment calendar: NOT CONFIRMED unless stated elsewhere in this document.
+
+
+## 9. REJECTION, DELAY AND GRIEVANCE HANDLING
+
+Frequent barriers include an incomplete project report, unrealistic project cost, unclear ownership, missing SHG resolution, prior loan default, bank rejection, mismatch in identity/bank records and confusion between loan amount and subsidy. Applicants should request a written reason for rejection and the applicable review channel.
+
+Recommended user guidance: obtain the application/reference number; save the rejection or pending status; identify the department or record that owns the error; correct the source record; submit a grievance through the official channel; retain acknowledgement. Do not promise a resolution time unless an official service standard is available.
+
+
+## 10. FREQUENTLY ASKED QUESTIONS
+
+Q: Is this a cash grant for every woman? A: No. It is an enterprise/credit-linked support programme and depends on eligibility, project appraisal and sanction.\nQ: Is the subsidy fixed for all projects? A: No universal amount is confirmed; it may vary by current guideline and beneficiary/project category.\nQ: Can an SHG apply? A: Eligible women groups/SHGs have been within the scheme's intended beneficiary base, subject to current rules.\nQ: Does submission guarantee a bank loan? A: No; bank appraisal and formal sanction may apply.
+
+
+## 11. SEARCH TERMS, ALIASES AND RETRIEVAL KEYWORDS
+
+Mukhyamantri Nari Shakti Udyam Protsahan Yojana; Rajasthan government scheme; Women and girls; Rajasthan benefits; eligibility; application; documents; financial assistance; DBT; Jan Aadhaar; Rajasthan SSO; scheme status; beneficiary status; grievance; official notification.
+
+
+## 12. SOURCE AND VERIFICATION NOTES
+
+Official starting sources:
+https://wcd.rajasthan.gov.in/ ; https://rajasthan.gov.in/
+
+Source-quality note: These are official government entry points, not proof that every detail above is current. The exact Government Order, scheme guideline, current portal form and notification should be retrieved before providing a definitive entitlement answer.
+
+Current operational status, subsidy rate, project ceilings, contribution, eligible activities, nodal agency and application window require confirmation from the latest official guideline.
+
+Verification date: 2026-12-08 (document preparation date only; live verification was not available).
+
+
+## 13. RAG ANSWERING RULES
+
+1) Answer only from the scheme's operative rule or explicitly qualified information in this document.
+2) If amount, age, income, deadline, coverage, helpline or application status is marked NOT CONFIRMED, say so plainly.
+3) Ask which category/component the user means when one scheme has multiple categories.
+4) Distinguish Rajasthan state schemes from central schemes implemented in Rajasthan.
+5) Do not infer eligibility from residence alone.
+6) Do not treat a document-preparation checklist as a definitive mandatory list.
+7) For urgent medical needs, do not advise delaying emergency treatment to resolve scheme eligibility.
+8) Prefer the latest official Government Order over news reports, blogs or old PDFs.

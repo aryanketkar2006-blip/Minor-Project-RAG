@@ -1,0 +1,43 @@
+SCHEME: Ayushman Bharat – Pradhan Mantri Jan Arogya Yojana (PM-JAY), Uttar Pradesh implementation
+STATE: Uttar Pradesh (Central scheme implemented through the State Health Agency)
+IMPLEMENTING AGENCY: State Agency for Comprehensive Health and Integrated Services (SACHIS), Government of Uttar Pradesh, with the National Health Authority
+SCHEME TYPE: Cashless hospitalisation health assurance
+
+1. OBJECTIVE
+The scheme provides cashless secondary and tertiary hospitalisation to eligible families at empanelled public and private hospitals, reducing out-of-pocket expenditure for covered treatment.
+
+2. BENEFIT
+The official Uttar Pradesh SACHIS portal states coverage of up to ₹5 lakh per eligible family per year. The benefit is for covered treatment packages at empanelled hospitals and is subject to beneficiary verification, package rules and pre-authorisation. It is not an unrestricted cash payment or reimbursement for every medical expense.
+
+3. ELIGIBILITY
+Eligibility is based on the PM-JAY beneficiary database and applicable state expansion/category rules. The scheme is not automatically available to every resident of Uttar Pradesh. A person should check their family/member eligibility through the official beneficiary services or at an empanelled hospital help desk. The exact eligibility group depends on the official beneficiary database and current government directions.
+
+4. DOCUMENTS / IDENTIFICATION
+Depending on the beneficiary record and verification status, applicants/patients may need:
+- Ayushman card, if already issued.
+- Aadhaar or another accepted government photo ID.
+- Ration card/family details or other scheme-defined identity document.
+- Mobile number for OTP/authentication.
+The hospital Ayushman Mitra/help desk checks eligibility and confirms the required documents. Emergency cases may follow special identification procedures.
+
+5. HOW TO ACCESS
+- Check eligibility and locate an empanelled hospital through the official SACHIS portal.
+- Visit the hospital’s Ayushman help desk/Ayushman Mitra.
+- Complete beneficiary verification and authentication.
+- The hospital checks whether the required procedure is covered and obtains pre-authorisation where required.
+- Keep the treatment and discharge documents.
+Do not promise that a particular treatment is covered until the hospital confirms the current package and authorisation.
+
+6. OFFICIAL PORTAL / HELPLINE
+SACHIS / Ayushman UP: https://ayushmanup.in/
+Toll-free call centre listed on the portal: 1800 1800 4444.
+The portal provides Find Hospitals, Ayushman Card and other beneficiary links.
+
+7. CURRENT STATUS AND DATA QUALITY
+The official SACHIS portal was updated on 1 October 2026 and lists ₹5 lakh annual cover, current beneficiary and empanelled-hospital dashboards, and the 1800 1800 4444 call centre. Eligibility remains beneficiary-database based. Verify a person’s status and treatment package on the portal or at the hospital.
+
+8. OFFICIAL SOURCES
+- Official SACHIS / Ayushman UP portal: https://ayushmanup.in/
+- National Health Authority PM-JAY information: https://pmjay.gov.in/
+
+LAST RESEARCH CHECKED: 2026-12-08

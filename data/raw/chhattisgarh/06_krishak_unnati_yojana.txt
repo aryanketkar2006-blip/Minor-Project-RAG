@@ -1,0 +1,77 @@
+# Krishak Unnati Yojana
+
+## Document control
+- State: Chhattisgarh, India
+- Scheme category: farmers
+- Verification date: 2026-12-08
+- Research status: DESK-RESEARCH DRAFT; current government orders and live portals were not independently verified in this generation.
+- Reliability rule: Any item marked NOT CONFIRMED must not be presented as a current fact. Prefer the latest official notification over this document.
+
+## Scheme name and aliases
+- Official/common name: Krishak Unnati Yojana
+- Aliases and search terms: कृषक उन्नति योजना; Krishak Unnati; paddy procurement input assistance Chhattisgarh
+
+## Responsible department
+Agriculture Development and Farmers Welfare Department, Government of Chhattisgarh
+
+## Purpose
+Provide input/production-linked financial support to eligible farmers in the context of the state's agricultural policy and notified crop procurement arrangements.
+
+## Benefits and amount
+The scheme has been publicly associated with support linked to paddy procurement and/or notified crop production. Current per-acre or per-quintal calculation, eligible crop, procurement quantity ceiling, payment cap and financial-year amount: NOT CONFIRMED. Do not conflate it with the discontinued/earlier Rajiv Gandhi Kisan Nyay Yojana.
+
+## Eligibility
+Eligibility is linked to farmer registration, land/crop records and the notified procurement or cultivation conditions for the relevant season. Current eligible farmer types (owner, tenant, sharecropper), crop and land ceiling rules: NOT CONFIRMED.
+
+## Required documents
+Potential records include farmer registration, Aadhaar, bank passbook, land records, crop sowing details and procurement registration/receipt. Exact current list and whether digital land records suffice: NOT CONFIRMED.
+
+## How to apply
+Follow the current agriculture/procurement-season registration instructions issued by the state and local procurement authorities. Confirm whether a separate application is required or payment is calculated from procurement/registration data.
+
+## Official portal / application channel
+Agriculture Department starting point: https://agriportal.cg.nic.in/ ; procurement/marketing information: https://markfed.cg.nic.in/ ; current scheme-specific application URL: NOT CONFIRMED.
+
+## Approval, selection and payment
+Verification may rely on registered farmer, crop, land and procurement data, followed by departmental calculation and bank transfer. Current calculation formula, reconciliation and release schedule: NOT CONFIRMED.
+
+## Renewal, continuation and deadlines
+Seasonal/annual registration or updated crop/land details may be required. Current registration period and correction window: NOT CONFIRMED.
+
+## Common rejection or delay reasons
+Possible issues include farmer registration mismatch, land/crop data discrepancy, procurement record mismatch, bank account error, duplicate record or crop not covered by the current notification.
+
+## Grievance, helpdesk and helpline
+Contact the local agriculture extension office, cooperative society/procurement centre or district agriculture office. Current scheme-specific helpline and appeal deadline: NOT CONFIRMED.
+
+## Frequently asked questions
+Q: Is Krishak Unnati the same as Rajiv Gandhi Kisan Nyay Yojana?
+A: Do not treat them as the same scheme. Krishak Unnati is a distinct scheme name; historical programme rules must not be carried forward.
+
+Q: What is the current per-acre benefit?
+A: NOT CONFIRMED in this pack. Verify the latest season's government order.
+
+Q: Do tenant farmers qualify?
+A: Current tenant/sharecropper eligibility is NOT CONFIRMED; check the season-specific rules.
+
+## Official references
+Agriculture Department: https://agriportal.cg.nic.in/ ; Chhattisgarh State Cooperative Marketing Federation: https://markfed.cg.nic.in/ ; latest state cabinet/department order for the relevant season is required.
+
+## Retrieval keywords and synonyms
+Krishak Unnati Yojana, paddy farmer assistance, dhan procurement, farmer input support, कृषक उन्नति योजना, crop payment
+
+## RAG answer instructions
+1. Answer only from this document and current official sources available to the system.
+2. If the user asks for an amount, age limit, income ceiling, date, deadline, active status, helpline, document checklist or eligibility detail marked NOT CONFIRMED, explicitly say it is NOT CONFIRMED here.
+3. Do not convert an old announcement into a claim that the scheme is currently open or active.
+4. Do not infer eligibility from residence, caste, gender, age or ration-card possession alone.
+5. Distinguish a grant, loan, reimbursement, insurance cover and monthly allowance.
+6. Ask for the applicant's category/course/district/age only when that detail is necessary to decide eligibility.
+7. Direct the user to the official portal or competent district office for final confirmation. Never invent a URL, phone number, payment date or application window.
+8. State that portal pages and scheme rules can change by financial year or academic year.
+
+## Uncertainty register
+- Current operational status and latest amendment: NOT CONFIRMED unless expressly stated otherwise above.
+- Current application window/deadline: NOT CONFIRMED.
+- Current helpline/contact number: NOT CONFIRMED.
+- Exact current document checklist and local workflow: NOT CONFIRMED.
