@@ -13,7 +13,7 @@ class ChatRequest(BaseModel):
     history: list[Message] = Field(default_factory=list, max_length=50)
     scheme_name: str | None = None
     state: str | None = None  # e.g. "Madhya Pradesh"; omit to search every state
-    language: Literal["en"] = "en"  # add "hi" here when Hindi is supported
+    language: Literal["auto", "en", "hi", "mr", "gu"] = "auto"  # auto = same language as the question
 
 
 class SearchRequest(BaseModel):

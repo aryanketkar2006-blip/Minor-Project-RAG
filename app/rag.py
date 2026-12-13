@@ -18,6 +18,34 @@ def retrieval_query(question: str, history: list) -> str:
     return question
 
 
+SCRIPTS = {  # first matching script decides the language when the caller sends "auto"
+    "hi": re.compile(r"[\u0900-\u097F]"),  # Devanagari (Hindi; Marathi users can send "mr")
+    "gu": re.compile(r"[\u0A80-\u0AFF]"),
+}
+NON_LATIN = re.compile(r"[^\x00-\u024F\u2000-\u206F\u20A0-\u20CF]")
+
+
+def detect_language(text: str, requested: str) -> str:
+    if requested != "auto":
+        return requested
+    for code, pattern in SCRIPTS.items():
+        if pattern.search(text):
+            return code
+    return "en"
+
+
+def to_english(text: str) -> str:
+    """Notes are English, so search with an English question. Falls back to the original on failure."""
+    try:
+        out = llm.complete([
+            {"role": "system", "content": "Translate the user's text into simple English. Keep scheme names. Reply with the translation only."},
+            {"role": "user", "content": text},
+        ])
+        return out.strip() or text
+    except llm.LLMError:
+        return text
+
+
 def to_source(number: int, chunk) -> Source:
     return Source(
         id=number,
@@ -49,26 +77,31 @@ def apply_citations(answer: str, chunks: list) -> tuple[str, list[Source]]:
     return text, [to_source(i, chunks[n - 1]) for i, n in enumerate(order, start=1)]
 
 
-def _not_found() -> ChatResponse:
-    return ChatResponse(answer=prompts.NOT_FOUND, sources=[], grounded=False)
+def _not_found(language: str = "en") -> ChatResponse:
+    text = prompts.NOT_FOUND_BY_LANGUAGE.get(language, prompts.NOT_FOUND)
+    return ChatResponse(answer=text, sources=[], grounded=False)
 
 
 def answer(request: ChatRequest) -> ChatResponse:
+    language = detect_language(request.question, request.language)
+    query = retrieval_query(request.question, request.history)
+    if NON_LATIN.search(query):
+        query = to_english(query)
     chunks = retrieval.search(
-        retrieval_query(request.question, request.history),
+        query,
         scheme_name=request.scheme_name,
         state=request.state,
     )
     if not chunks:
-        return _not_found()
+        return _not_found(language)
 
     history = [m.model_dump() for m in request.history[-HISTORY_TURNS:]]
-    raw = llm.complete(prompts.build_messages(request.question, history, chunks))
+    raw = llm.complete(prompts.build_messages(request.question, history, chunks, language))
     if "NOT_FOUND" in raw.upper().replace(" ", "_"):
-        return _not_found()
+        return _not_found(language)
 
     text, sources = apply_citations(raw, chunks)
     # An answer with no valid citation cannot be trusted as sourced.
     if not sources:
-        return _not_found()
+        return _not_found(language)
     return ChatResponse(answer=text, sources=sources, grounded=True)

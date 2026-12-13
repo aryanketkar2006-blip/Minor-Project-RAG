@@ -58,7 +58,7 @@ def test_api_key_and_language(monkeypatch):
     ok = {"X-API-Key": "secret"}
     assert client.post("/v1/chat", json=body).status_code == 401
     assert client.post("/v1/chat", json=body, headers=ok).status_code == 200
-    assert client.post("/v1/chat", json={**body, "language": "hi"}, headers=ok).status_code == 422
+    assert client.post("/v1/chat", json={**body, "language": "fr"}, headers=ok).status_code == 422
 
 
 def test_state_is_passed_to_search_and_returned_in_sources(monkeypatch):
@@ -73,3 +73,15 @@ def test_state_is_passed_to_search_and_returned_in_sources(monkeypatch):
     result = rag.answer(ChatRequest(question="anything", state="Gujarat"))
     assert seen["state"] == "Gujarat"
     assert result.sources[0].state == "Madhya Pradesh"
+
+
+def test_detect_language_and_not_found_text():
+    from app import prompts, rag
+
+    assert rag.detect_language("लाडकी बहीण योजना कितना देती है", "auto") == "hi"
+    assert rag.detect_language("વહાલી દીકરી યોજના", "auto") == "gu"
+    assert rag.detect_language("How much does it pay?", "auto") == "en"
+    assert rag.detect_language("How much?", "mr") == "mr"
+    assert rag._not_found("hi").answer == prompts.NOT_FOUND_BY_LANGUAGE["hi"]
+    assert rag._not_found("en").answer == prompts.NOT_FOUND
+    assert rag.NON_LATIN.search("योजना") and not rag.NON_LATIN.search("Ladki Bahin ₹1,500")
