@@ -59,19 +59,3 @@ Official PM-KISAN portal: https://pmkisan.gov.in/ ; scheme operational guideline
 
 ## Retrieval keywords and synonyms
 PM Kisan, ₹6000, two thousand instalment, farmer family, eKYC, beneficiary status, land record, PM-KISAN Chhattisgarh
-
-## RAG answer instructions
-1. Answer only from this document and current official sources available to the system.
-2. If the user asks for an amount, age limit, income ceiling, date, deadline, active status, helpline, document checklist or eligibility detail marked NOT CONFIRMED, explicitly say it is NOT CONFIRMED here.
-3. Do not convert an old announcement into a claim that the scheme is currently open or active.
-4. Do not infer eligibility from residence, caste, gender, age or ration-card possession alone.
-5. Distinguish a grant, loan, reimbursement, insurance cover and monthly allowance.
-6. Ask for the applicant's category/course/district/age only when that detail is necessary to decide eligibility.
-7. Direct the user to the official portal or competent district office for final confirmation. Never invent a URL, phone number, payment date or application window.
-8. State that portal pages and scheme rules can change by financial year or academic year.
-
-## Uncertainty register
-- Current operational status and latest amendment: NOT CONFIRMED unless expressly stated otherwise above.
-- Current application window/deadline: NOT CONFIRMED.
-- Current helpline/contact number: NOT CONFIRMED.
-- Exact current document checklist and local workflow: NOT CONFIRMED.

@@ -35,7 +35,6 @@ Applicant must be a girl student within the notified MBC communities and meet Ra
 
 The form of benefit can include a scooty and associated registration/insurance support, or a monetary incentive under the relevant scheme component. The number of awards, marks threshold, class/course conditions, monetary amount and whether both components operate in the current year are NOT CONFIRMED. Do not promise a scooty to every applicant.
 
-RAG instruction: distinguish an announced ceiling, sanctioned amount, eligible amount and amount actually credited. Never infer that an applicant will receive the maximum. If a user asks for a current amount and the live order is unavailable, answer that the current amount is NOT CONFIRMED and direct the user to the official source.
 
 
 ## 5. REQUIRED DOCUMENTS
@@ -89,15 +88,3 @@ Source-quality note: These are official government entry points, not proof that 
 Current-year eligibility, MBC list, marks threshold, income ceiling, award count, scooty/incentive amount, deadline and portal are NOT CONFIRMED pending latest notification.
 
 Verification date: 2026-12-08 (document preparation date only; live verification was not available).
-
-
-## 13. RAG ANSWERING RULES
-
-1) Answer only from the scheme's operative rule or explicitly qualified information in this document.
-2) If amount, age, income, deadline, coverage, helpline or application status is marked NOT CONFIRMED, say so plainly.
-3) Ask which category/component the user means when one scheme has multiple categories.
-4) Distinguish Rajasthan state schemes from central schemes implemented in Rajasthan.
-5) Do not infer eligibility from residence alone.
-6) Do not treat a document-preparation checklist as a definitive mandatory list.
-7) For urgent medical needs, do not advise delaying emergency treatment to resolve scheme eligibility.
-8) Prefer the latest official Government Order over news reports, blogs or old PDFs.

@@ -35,7 +35,6 @@ Eligibility is governed by the current state order. Likely controlling factors i
 
 Public announcements and summaries have described staged assistance with an aggregate benefit of up to ₹1,00,000 for an eligible girl, released at specified milestones. The exact instalment schedule, eligible birth-date range, beneficiary coverage, payment conditions and current operational rules MUST be checked against the latest Government Order. Do not calculate or promise an instalments schedule from the headline total alone.
 
-RAG instruction: distinguish an announced ceiling, sanctioned amount, eligible amount and amount actually credited. Never infer that an applicant will receive the maximum. If a user asks for a current amount and the live order is unavailable, answer that the current amount is NOT CONFIRMED and direct the user to the official source.
 
 
 ## 5. REQUIRED DOCUMENTS
@@ -89,15 +88,3 @@ Source-quality note: These are official government entry points, not proof that 
 Scheme identity and broad purpose included for RAG indexing. Current operative order, exact instalments, birth-date cut-off, income/family conditions, application route and helpline require live official verification.
 
 Verification date: 2026-12-08 (document preparation date only; live verification was not available).
-
-
-## 13. RAG ANSWERING RULES
-
-1) Answer only from the scheme's operative rule or explicitly qualified information in this document.
-2) If amount, age, income, deadline, coverage, helpline or application status is marked NOT CONFIRMED, say so plainly.
-3) Ask which category/component the user means when one scheme has multiple categories.
-4) Distinguish Rajasthan state schemes from central schemes implemented in Rajasthan.
-5) Do not infer eligibility from residence alone.
-6) Do not treat a document-preparation checklist as a definitive mandatory list.
-7) For urgent medical needs, do not advise delaying emergency treatment to resolve scheme eligibility.
-8) Prefer the latest official Government Order over news reports, blogs or old PDFs.
