@@ -1,90 +1,12 @@
-# Mukhyamantri Lado Protsahan Yojana
+Mukhyamantri Lado Protsahan Yojana (Rajasthan)
+These are English notes from news reports and scheme websites that describe the Rajasthan Lado Protsahan Yojana (also spelled Laado Protsahan). The official Women and Child Development (WCD) Department pages could not be opened for this check, so confirm the exact amounts and rules with the Anganwadi centre or the department. Not an official translation.
 
-
-## DOCUMENT METADATA
-
-State: Rajasthan, India
-Scheme: Mukhyamantri Lado Protsahan Yojana
-Category: Women and girls
-Department: Department of Women and Child Development, Government of Rajasthan (administrative ownership and current implementing instructions should be confirmed from the latest state order).
-Document type: RAG knowledge-base reference
-Language: English
-Verification status: DESK-RESEARCH DRAFT — NOT LIVE-VERIFIED
-Prepared on: 2026-12-08
-
-
-## 1. SCHEME OVERVIEW
-
-Supports the birth, health, education and continued development of eligible girls through staged financial assistance. The scheme is intended to reduce financial barriers across key stages of a girl's life and encourage institutional birth, immunisation and education.
-
-Scheme benefit summary: Public announcements and summaries have described staged assistance with an aggregate benefit of up to ₹1,00,000 for an eligible girl, released at specified milestones. The exact instalment schedule, eligible birth-date range, beneficiary coverage, payment conditions and current operational rules MUST be checked against the latest Government Order. Do not calculate or promise an instalments schedule from the headline total alone.
-
-
-## 2. DEPARTMENT AND IMPLEMENTATION
-
-Department of Women and Child Development, Government of Rajasthan (administrative ownership and current implementing instructions should be confirmed from the latest state order).
-Implementation may involve district offices, local bodies, schools, Anganwadi/health workers, banks, hospitals or e-Mitra centres as applicable. The exact current authority must be confirmed from the operative guideline.
-
-
-## 3. ELIGIBILITY
-
-Eligibility is governed by the current state order. Likely controlling factors include the girl's birth date, Rajasthan residence, institutional delivery or registration conditions, family/beneficiary identification and completion of prescribed health or education milestones. Whether there is an income ceiling, family-size restriction, or special rule for particular categories must be confirmed from the current order. Do not assume that every girl born in Rajasthan automatically qualifies.
-
-
-## 4. BENEFITS AND FINANCIAL ASSISTANCE
-
-Public announcements and summaries have described staged assistance with an aggregate benefit of up to ₹1,00,000 for an eligible girl, released at specified milestones. The exact instalment schedule, eligible birth-date range, beneficiary coverage, payment conditions and current operational rules MUST be checked against the latest Government Order. Do not calculate or promise an instalments schedule from the headline total alone.
-
-
-
-## 5. REQUIRED DOCUMENTS
-
-Potential records may include birth certificate, Jan Aadhaar/family ID, mother's/father's identity details, bank account details linked as required, institutional delivery record, immunisation/MCP card and school enrolment or progression certificates for later stages. Treat this as a preparation checklist only: the live application workflow and current order determine the mandatory documents.
-
-Important: this section is a preparation list, not a guaranteed exhaustive mandatory checklist. The current portal/form and district authority determine mandatory documents.
-
-
-## 6. HOW TO APPLY
-
-1) Confirm that the girl's date of birth falls within the scheme's operative period. 2) Ask the relevant Anganwadi/health facility or Women and Child Development office which registration channel is active. 3) Ensure birth and family records are correctly entered in the designated state database. 4) Complete each health/education milestone. 5) Submit or validate the milestone record through the authorised worker/portal. 6) Track approval and payment using the official beneficiary channel. Exact workflow and portal are NOT CONFIRMED here.
-
-
-## 7. OFFICIAL PORTALS AND CONTACT
-
-Rajasthan Government portal: https://rajasthan.gov.in/ ; Women and Child Development Department: https://wcd.rajasthan.gov.in/ . A dedicated live application URL and current registration instructions are NOT CONFIRMED.
-
-Helpline/contact number: NOT CONFIRMED in this document. Do not invent a phone number. Use the department's official contact page or the current scheme notification.
-
-
-## 8. PAYMENT, APPROVAL AND TRACKING
-
-Approval and payment depend on eligibility verification, available budget, completeness of records and the scheme's current workflow. Where the scheme uses DBT, bank-account validation and any required Aadhaar/DBT seeding can affect payment. Do not assume that application submission equals approval. Current tracking steps and payment calendar: NOT CONFIRMED unless stated elsewhere in this document.
-
-
-## 9. REJECTION, DELAY AND GRIEVANCE HANDLING
-
-Common data problems can include mismatched names or dates across birth and family records, an unlinked bank account, missing immunisation or school records, birth outside the covered period, duplicate beneficiary records and incomplete milestone verification. The exact appeal route and correction timeline are NOT CONFIRMED.
-
-Recommended user guidance: obtain the application/reference number; save the rejection or pending status; identify the department or record that owns the error; correct the source record; submit a grievance through the official channel; retain acknowledgement. Do not promise a resolution time unless an official service standard is available.
-
-
-## 10. FREQUENTLY ASKED QUESTIONS
-
-Q: Is ₹1 lakh paid at once? A: No. The scheme has been described as staged assistance; exact instalments must be checked in the current order.\nQ: Does every girl qualify? A: No automatic entitlement should be assumed; birth-date and other conditions apply.\nQ: What if a milestone is missing from the record? A: Contact the designated Anganwadi/department office and ask how to correct the official record before assuming payment is rejected.\nQ: Can an applicant rely on an old news article for the instalment schedule? A: No; use the current Government Order.
-
-
-## 11. SEARCH TERMS, ALIASES AND RETRIEVAL KEYWORDS
-
-Mukhyamantri Lado Protsahan Yojana; Rajasthan government scheme; Women and girls; Rajasthan benefits; eligibility; application; documents; financial assistance; DBT; Jan Aadhaar; Rajasthan SSO; scheme status; beneficiary status; grievance; official notification.
-
-
-## 12. SOURCE AND VERIFICATION NOTES
-
-Official starting sources:
-https://wcd.rajasthan.gov.in/ ; https://rajasthan.gov.in/
-
-Source-quality note: These are official government entry points, not proof that every detail above is current. The exact Government Order, scheme guideline, current portal form and notification should be retrieved before providing a definitive entitlement answer.
-
-Scheme identity and broad purpose included for RAG indexing. Current operative order, exact instalments, birth-date cut-off, income/family conditions, application route and helpline require live official verification.
-
-Verification date: 2026-12-08 (document preparation date only; live verification was not available).
+What it is: A Rajasthan government scheme for the girl child. It gives staged cash help from the birth of the girl up to graduation. It started on 1 August 2024. It also replaced the older Mukhyamantri Rajshri Yojana.
+Benefit: When launched, the total was Rs 1 lakh for each girl in 7 instalments. The first instalment is Rs 2,500 at birth, and the last (seventh) instalment of Rs 50,000 came on passing the graduation level exam at the launch rates. The total was later raised to Rs 1.5 lakh (reported as March 2025). The exact amount of each of the 7 instalments after the rise is NOT CONFIRMED in this note, so ask the WCD office for the current stage-wise table. The money goes by Direct Benefit Transfer (DBT) into the bank account, in stages linked to birth, vaccination, school admission and school and college milestones.
+Who can get it: A girl child born in Rajasthan on or after 1 August 2024. The mother must be a resident of Rajasthan and must have an Aadhaar card and a Jan Aadhaar card. The girl should be born in a government hospital or in a private hospital registered under the Janani Suraksha Yojana. Later instalments depend on conditions such as full vaccination and school enrolment (a news report of November 2025 says the scheme was extended to girls studying in private schools). The benefit is not for every girl; the department decides on the conditions.
+Girls born before 1 August 2024: Girls born from 1 June 2016 to 31 July 2024 were covered under Mukhyamantri Rajshri Yojana (up to Rs 50,000 in six instalments from birth to Class 12). Reports say Rajshri has been merged into Lado Protsahan, and those girls continue to receive their remaining instalments. Ask the Anganwadi centre which scheme a particular girl is under.
+Documents: Girl's birth certificate; Aadhaar card of the parents and of the girl; Jan Aadhaar card of the mother or family; Rajasthan domicile or residence proof; bank passbook or account details (Jan Aadhaar-linked); PCTS ID or registration (given by the health worker); vaccination or immunisation records; school admission or enrolment proof for the school-stage instalments; active mobile number. The official list is NOT CONFIRMED, so check with the Anganwadi centre.
+How to apply: Registration starts at the health and Anganwadi system. During pregnancy check-ups, give the Jan Aadhaar card and bank details to the Anganwadi worker, ASHA or ANM. They record the details in the RCH register and the PCTS software. If the family has no Jan Aadhaar card, get one at the nearest e-Mitra centre. After the birth, the details are checked and the first instalment is sent. For later instalments, give the documents asked at each stage (vaccination, school admission). To follow up, contact the Anganwadi worker, the ASHA, the District Women Empowerment Officer, or log in to the SSO portal (sso.rajasthan.gov.in).
+Payment and status: DBT into the bank account. Check status through the Anganwadi worker (PCTS data), the SSO portal, or the district WCD office. Keep the Aadhaar, Jan Aadhaar, bank account and school records matching, because a mismatch can delay payments.
+Last date: No closing date is confirmed. Registration is linked to birth and school stages.
+Helpline: NOT CONFIRMED.

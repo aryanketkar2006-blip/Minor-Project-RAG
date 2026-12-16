@@ -1,61 +1,10 @@
-# Saraswati Cycle Yojana
+Saraswati Cycle Yojana (Chhattisgarh)
+These are English notes from the Vikaspedia and myScheme listings and scheme websites. The official School Education Department pages could not be opened for this check, so confirm the details with your school or the District Education Officer (DEO). Not an official translation.
 
-## Document control
-- State: Chhattisgarh, India
-- Scheme category: students_scholarships
-- Verification date: 2026-12-08
-- Research status: DESK-RESEARCH DRAFT; current government orders and live portals were not independently verified in this generation.
-- Reliability rule: Any item marked NOT CONFIRMED must not be presented as a current fact. Prefer the latest official notification over this document.
-
-## Scheme name and aliases
-- Official/common name: Saraswati Cycle Yojana
-- Aliases and search terms: सरस्वती साइकिल योजना; free bicycle scheme; girls cycle scheme Chhattisgarh
-
-## Responsible department
-School Education Department, Government of Chhattisgarh (implementation roles to be checked against current circular)
-
-## Purpose
-Improve access to secondary schooling and reduce travel barriers for eligible girl students, particularly at the transition to higher classes.
-
-## Benefits and amount
-Provision of a bicycle to eligible girl students under the scheme. Current class/grade coverage, school type, beneficiary category, procurement and distribution cycle: NOT CONFIRMED.
-
-## Eligibility
-Historically associated with eligible girl students entering Class 9 in specified government schools, with additional conditions potentially applying. Current class, school management, caste/category, distance, prior-cycle ownership and attendance conditions: NOT CONFIRMED.
-
-## Required documents
-School enrolment and student identity details, school records, parent/guardian details and any category/residence evidence requested by the school. Exact documents and whether student applies individually or through school: NOT CONFIRMED.
-
-## How to apply
-Ask the head teacher/principal or school nodal officer whether the student is included in the current year's beneficiary list. This may be school-mediated rather than an open individual online application; confirm current process.
-
-## Official portal / application channel
-School Education Department/state education portal starting point: https://eduportal.cg.nic.in/ ; current scheme-specific application page: NOT CONFIRMED.
-
-## Approval, selection and payment
-School-level eligibility compilation and departmental/district validation may precede procurement and distribution. Current beneficiary-list publication and delivery schedule: NOT CONFIRMED.
-
-## Renewal, continuation and deadlines
-Normally a one-time school-transition benefit rather than an annual scholarship. Current rules on repeat/duplicate claims: NOT CONFIRMED.
-
-## Common rejection or delay reasons
-Possible issues: student not in covered class/school, enrolment not verified, school data mismatch, duplicate benefit or failure to meet current circular criteria. Official rejection rules: NOT CONFIRMED.
-
-## Grievance, helpdesk and helpline
-Raise the issue with the school head and block/district education office. Current designated scheme grievance officer and helpline: NOT CONFIRMED.
-
-## Frequently asked questions
-Q: Is the bicycle given to every girl student?
-A: No. Eligibility is restricted by the current scheme guidelines; the exact current coverage must be checked.
-
-Q: Where should a student apply?
-A: Start with the school head/principal. Confirm whether the current year uses school-based beneficiary identification.
-
-Q: Is there an online application form?
-A: A current individual online form is NOT CONFIRMED in this pack.
-
-## Official references
-School Education Department portal starting point: https://eduportal.cg.nic.in/ ; Government of Chhattisgarh portal: https://cgstate.gov.in/ ; latest academic-year circular required.
-
-## Retrieval keywords and synonyms
-Saraswati cycle, free bicycle, class 9 girls, school travel support, सरस्वती साइकिल योजना
+What it is: A Chhattisgarh government scheme of the School Education Department that gives a free bicycle to girl students of Class 9. It started in 2004 and was restarted in 2024 under Chief Minister Vishnu Deo Sai, according to one website. It helps girls from villages and remote areas reach school and stay in school after Class 8.
+Benefit: One free bicycle for each selected girl. The cycle is free, with no registration fee or other charge. It is given in kind, not as cash.
+Who can get it: Girl students studying in Class 9 in a government school or a government-aided school of Chhattisgarh. Girls in private schools are not covered. The girl should belong to one of the listed groups: Scheduled Caste (SC), Scheduled Tribe (ST) or a Below Poverty Line (BPL) family. Some sources also list Other Backward Classes (OBC); this is NOT CONFIRMED, so ask the school. The girl must be a permanent resident of Chhattisgarh.
+Documents: Caste certificate (for SC or ST girls), BPL card (for BPL girls), school admission proof for Class 9, Aadhaar card, and a parent or guardian's identity. The official list is NOT CONFIRMED.
+How to apply: There is usually no separate online application. The school principal selects the girls using the caste certificate and the BPL card, and the school sends the list to the education department. Contact the school nodal officer or the District Education Officer (DEO) if your daughter is not on the list. When the cycles arrive, the school tells the parents the date of the distribution event, and the girl is called with her parent to receive the cycle.
+Dates: The distribution runs after Class 9 admissions in the school year. A fixed date is NOT CONFIRMED.
+Helpline: NOT CONFIRMED.

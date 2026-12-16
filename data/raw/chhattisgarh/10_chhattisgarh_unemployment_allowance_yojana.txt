@@ -1,61 +1,11 @@
-# Chhattisgarh Berojgari Bhatta Yojana
+Chhattisgarh Berojgari Bhatta Yojana (Unemployment Allowance)
+These are English notes from the India.gov.in and myScheme listings and a scheme website that describes the rules. The official Employment Department portal could not be opened for this check, and whether the scheme is still accepting applications today is NOT CONFIRMED, so check the portal first. Not an official translation.
 
-## Document control
-- State: Chhattisgarh, India
-- Scheme category: jobs_skills
-- Verification date: 2026-12-08
-- Research status: DESK-RESEARCH DRAFT; current government orders and live portals were not independently verified in this generation.
-- Reliability rule: Any item marked NOT CONFIRMED must not be presented as a current fact. Prefer the latest official notification over this document.
-
-## Scheme name and aliases
-- Official/common name: Chhattisgarh Berojgari Bhatta Yojana
-- Aliases and search terms: छत्तीसगढ़ बेरोजगारी भत्ता योजना; unemployment allowance; berojgari bhatta
-
-## Responsible department
-Department of Employment / Skill Development, Technical Education and Employment, Government of Chhattisgarh (current nodal structure to verify)
-
-## Purpose
-Provide temporary financial assistance to eligible educated unemployed youth registered with the state, subject to notified eligibility and verification conditions.
-
-## Benefits and amount
-The scheme was publicly announced with a monthly allowance of ₹2,500 for eligible applicants. CURRENT ACTIVE STATUS, amount, duration, budget availability and application window: NOT CONFIRMED for this pack. Verify current official notification before stating that applications are open or payments continue.
-
-## Eligibility
-Public descriptions have included Chhattisgarh residency, prescribed educational qualification, age band, unemployment and family-income conditions, and employment-exchange registration. Exact current age, qualification, income ceiling, family definition, exclusions and registration-period rules: NOT CONFIRMED.
-
-## Required documents
-Potential documents include domicile/residence certificate, educational certificates, age proof, income certificate, employment-exchange registration, Aadhaar, bank passbook and photograph. Current official checklist and acceptable document formats: NOT CONFIRMED.
-
-## How to apply
-Check the official state employment portal and current government notice to establish whether fresh applications are open. If open, use the designated online form and complete document/registration verification. Do not rely on old application links.
-
-## Official portal / application channel
-Chhattisgarh Employment Department starting point: https://erojgar.cg.gov.in/ ; availability and current application route: NOT CONFIRMED.
-
-## Approval, selection and payment
-Applications may undergo eligibility, income, education, employment-registration and bank verification. Current selection, interview/counselling, skill-training or work-readiness conditions: NOT CONFIRMED.
-
-## Renewal, continuation and deadlines
-Continuation may require periodic verification, attendance, counselling, skill training or reporting as per current rules. Exact renewal/continuation conditions: NOT CONFIRMED.
-
-## Common rejection or delay reasons
-Possible issues include income above threshold, age/education mismatch, invalid domicile, missing employment registration, incomplete documents, applicant employed or self-employed, or application window closed.
-
-## Grievance, helpdesk and helpline
-Use the official employment portal help/contact facility or district employment office. Current helpline and appeal process: NOT CONFIRMED.
-
-## Frequently asked questions
-Q: Is the unemployment allowance currently open for applications?
-A: NOT CONFIRMED. Check the live state employment portal and latest notification.
-
-Q: Does receiving the allowance guarantee a government job?
-A: No. An allowance is not a job appointment or recruitment guarantee.
-
-Q: Is ₹2,500 the current monthly amount?
-A: It was the publicly announced amount; current continuation and amount are NOT CONFIRMED in this pack.
-
-## Official references
-Chhattisgarh Employment portal: https://erojgar.cg.gov.in/ ; Government of Chhattisgarh portal: https://cgstate.gov.in/ ; latest scheme notification and live portal status required.
-
-## Retrieval keywords and synonyms
-berojgari bhatta, unemployment allowance, educated unemployed youth, employment exchange registration, बेरोजगारी भत्ता, job seeker support
+What it is: A Chhattisgarh government scheme of the Employment Department that gives a monthly allowance to educated unemployed youth. The scheme was announced in the budget in March 2023 and is reported as effective from 1 April 2023. A scheme website says it still accepts online applications in 2026, but this is not confirmed from an official page.
+Benefit: Rs 2,500 per month, paid by Direct Benefit Transfer (DBT) into the bank account. It is paid until the person finds suitable work. The exact end date and how often eligibility is rechecked are NOT CONFIRMED.
+Eligibility: The applicant must be a native and permanent resident of Chhattisgarh. Age 18 to 35 years as on 1 April of the year of application. Passed Class 12 (Higher Secondary) from a recognised board. Registered at the district employment and self-employment guidance centre for at least two years as on 1 April of the year. No personal source of income. Total yearly family income of Rs 2,50,000 or less. Only one person per family gets the allowance.
+Who is not eligible (as listed by the website): a family member holding a government or local body post above Class IV (Group D); a family member in a high political office; a family that gets a monthly pension of Rs 10,000 or more; a family that paid income tax in the previous year; a family of registered professionals such as doctors, engineers or lawyers; an applicant who refuses a valid job or self-employment offer.
+Documents: Chhattisgarh residence certificate; Class 10 marksheet or certificate (date of birth proof); Class 12 marksheet or certificate; income certificate issued within the last year by a Tehsildar or a higher revenue officer; recent passport size colour photo; a live employment registration card (X-10); Aadhaar card; bank account details.
+How to apply: Online only at erojgar.cg.gov.in (the Chhattisgarh employment portal). Create an account with a mobile number, fill in the personal, education, employment, income and bank details, upload the documents, and keep the application number. Officers check the application and may do a physical check at the Gram Panchayat or ward office. After approval the allowance is sent to the bank account every month.
+Last date: No fixed closing date is confirmed. Check the portal for the current application window.
+Helpline: NOT CONFIRMED.
