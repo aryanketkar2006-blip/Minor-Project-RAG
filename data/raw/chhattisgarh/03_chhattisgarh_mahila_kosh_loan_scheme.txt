@@ -1,61 +1,11 @@
-# Chhattisgarh Mahila Kosh Loan Assistance
+Chhattisgarh Mahila Kosh Loan Scheme (Chhattisgarh)
+These are English notes from news reports. The Women and Child Development (WCD) Department pages could not be opened for this check, and the figures are old, so confirm the current loan limit, interest rate and rules with the district WCD office. Not an official translation.
 
-## Document control
-- State: Chhattisgarh, India
-- Scheme category: women_girls
-- Verification date: 2026-12-08
-- Research status: DESK-RESEARCH DRAFT; current government orders and live portals were not independently verified in this generation.
-- Reliability rule: Any item marked NOT CONFIRMED must not be presented as a current fact. Prefer the latest official notification over this document.
-
-## Scheme name and aliases
-- Official/common name: Chhattisgarh Mahila Kosh Loan Assistance
-- Aliases and search terms: छत्तीसगढ़ महिला कोष; Mahila Kosh loan; women self-help group loan assistance
-
-## Responsible department
-Chhattisgarh Mahila Kosh / Women and Child Development Department (current administrative structure to be verified)
-
-## Purpose
-Facilitate access to credit for women, women’s groups and eligible women-led livelihood or income-generating activities.
-
-## Benefits and amount
-Mahila Kosh has been associated with concessional loan support for eligible women and groups. Current loan ceiling, interest rate, subsidy, repayment period, group size and product-specific terms: NOT CONFIRMED. This is credit/loan assistance, not automatically a grant.
-
-## Eligibility
-Eligibility may vary by loan product and applicant type (individual woman, self-help group or collective). Current residence, age, income, group registration, activity and repayment-history requirements: NOT CONFIRMED.
-
-## Required documents
-Potential documents include identity/address proof, group registration or SHG records, bank account, project/activity proposal, quotations and repayment details. Product-specific official checklist: NOT CONFIRMED.
-
-## How to apply
-Approach the Mahila Kosh office or the district Women and Child Development office and request the current loan-product guidelines and application form. Obtain written terms before accepting a loan.
-
-## Official portal / application channel
-State portal starting point: https://cgstate.gov.in/ ; dedicated current Mahila Kosh application portal: NOT CONFIRMED.
-
-## Approval, selection and payment
-Credit appraisal, eligibility scrutiny, project assessment and sanction by the competent authority may apply. Current sanctioning authority, disbursal mode and processing timeline: NOT CONFIRMED.
-
-## Renewal, continuation and deadlines
-Loan renewal/top-up is product-specific and should not be assumed. Repayment schedule and default consequences must be obtained in writing.
-
-## Common rejection or delay reasons
-Possible reasons include incomplete group records, weak or unverified project proposal, applicant not meeting product criteria, existing overdue loan, bank/document mismatch or exhausted allocation. Official rejection list: NOT CONFIRMED.
-
-## Grievance, helpdesk and helpline
-Seek a written acknowledgement from the receiving office and escalate to the district Women and Child Development office / Mahila Kosh supervisory office. Current helpline: NOT CONFIRMED.
-
-## Frequently asked questions
-Q: Is Mahila Kosh assistance free money?
-A: No. The assistance described here is loan/credit support; repayment and interest terms must be confirmed for the specific product.
-
-Q: What is the interest rate?
-A: NOT CONFIRMED. Do not quote a rate without the current product circular.
-
-Q: Can a self-help group apply?
-A: Some Mahila Kosh products have been associated with women’s groups; current SHG eligibility and group conditions require official confirmation.
-
-## Official references
-Government of Chhattisgarh portal: https://cgstate.gov.in/ ; Women and Child Development Department / Chhattisgarh Mahila Kosh official notices. Dedicated current scheme URL and latest circular: NOT CONFIRMED.
-
-## Retrieval keywords and synonyms
-Mahila Kosh, women loan, SHG credit, महिला कोष ऋण, women enterprise finance, livelihood loan
+What it is: A loan scheme run by the Chhattisgarh Women and Child Development Department. It has been running since 2003-04. It gives business loans to women self-help groups (SHGs) on easy terms for small businesses.
+Benefit (older reports): First loan of Rs 50,000 to a self-help group at a low interest rate (reported as 3 percent a year). After the group repays it, the second loan was up to Rs 2 lakh. A 2023 news report says a group that repaid its first loan can now get up to Rs 6 lakh instead of Rs 4 lakh. Another report mentions a Saksham scheme loan rate cut from 6.5 percent to 5 percent. The current loan limit and interest rate are NOT CONFIRMED, so ask the district WCD office.
+Eligibility (as reported): Women's self-help groups and women entrepreneurs of Chhattisgarh. A 2023 report says eligibility is now decided by the woman's own yearly income and not the family income. The group must usually be registered and active, with a bank account, and repay the first loan before taking a larger loan. Other conditions are NOT CONFIRMED.
+Documents: Group registration or resolution papers; Aadhaar cards of the members; bank account details of the group; business plan or loan application form; income proof where asked; passport size photos. The official list is NOT CONFIRMED.
+How to apply: Apply through the District Women and Child Development Office or the Child Development Project Officer (CDPO) with the loan application form and documents. After checking, the loan is approved and paid to the group.
+Different scheme (do not mix): Mahtari Shakti Rin Yojana, started in 2024, gives collateral-free loans to women beneficiaries of Mahtari Vandan Yojana through the Chhattisgarh Rajya Gramin Bank, with a loan of up to Rs 25,000, repayment up to 48 months and about 7 percent interest (as reported). It is a separate scheme from Mahila Kosh.
+Last date: No closing date is confirmed.
+Helpline: NOT CONFIRMED.

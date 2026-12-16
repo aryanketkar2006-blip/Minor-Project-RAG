@@ -1,61 +1,11 @@
-# Chhattisgarh Social Security Pension Schemes
+Chhattisgarh Social Security Pension Schemes (Chhattisgarh)
+These are English notes from a scheme website and the central National Social Assistance Programme (NSAP) note from PIB. The Chhattisgarh Social Welfare Department pages could not be opened for this check, and the figures below come from a third-party website, so confirm the current amounts with the Gram Panchayat, Jan Seva Kendra or the Social Welfare Department. Not an official translation.
 
-## Document control
-- State: Chhattisgarh, India
-- Scheme category: pension
-- Verification date: 2026-12-08
-- Research status: DESK-RESEARCH DRAFT; current government orders and live portals were not independently verified in this generation.
-- Reliability rule: Any item marked NOT CONFIRMED must not be presented as a current fact. Prefer the latest official notification over this document.
-
-## Scheme name and aliases
-- Official/common name: Chhattisgarh Social Security Pension Schemes
-- Aliases and search terms: सामाजिक सुरक्षा पेंशन; old age pension; widow pension; disability pension; social assistance pension
-
-## Responsible department
-Department of Social Welfare, Government of Chhattisgarh
-
-## Purpose
-Provide social assistance to eligible older persons, widows/deserted women and persons with disabilities through applicable state and centrally supported pension categories.
-
-## Benefits and amount
-Monthly pension assistance is provided under multiple categories. Amounts can differ by category, age, disability status and central/state contribution. CURRENT CATEGORY-WISE MONTHLY AMOUNTS: NOT CONFIRMED; never provide one universal amount for all pensioners.
-
-## Eligibility
-Separate rules apply to old-age, widow, disability and other notified pension categories. Age threshold, income/BPL criteria, disability percentage/certificate, residence and exclusion rules differ. Current category-wise eligibility: NOT CONFIRMED.
-
-## Required documents
-Common records may include Aadhaar, residence proof, age proof, bank/post-office account, photograph, income/BPL evidence and disability certificate or spouse/death-related records where relevant. Exact list depends on pension category.
-
-## How to apply
-Apply through the current Social Welfare Department process, e-District/official service portal if enabled, or the local urban body/gram panchayat and designated welfare office. Confirm the correct pension category before starting.
-
-## Official portal / application channel
-Chhattisgarh e-District: https://edistrict.cgstate.gov.in/ ; state portal: https://cgstate.gov.in/ ; current pension-specific online route: NOT CONFIRMED.
-
-## Approval, selection and payment
-Local verification and sanction by the designated authority are generally required before monthly DBT/payment. Current sanctioning authority, verification schedule and processing time: NOT CONFIRMED.
-
-## Renewal, continuation and deadlines
-Beneficiary verification, life status, bank-account validation or periodic review may apply. Current annual verification and revalidation requirements: NOT CONFIRMED.
-
-## Common rejection or delay reasons
-Possible causes include not meeting age/category/income criteria, missing certificate, invalid bank details, duplicate pension, residence mismatch or verification pending.
-
-## Grievance, helpdesk and helpline
-Contact the gram panchayat/urban local body and district Social Welfare office; use the current state grievance channel. Current toll-free number and appeal timeline: NOT CONFIRMED.
-
-## Frequently asked questions
-Q: Is there one pension amount for everyone?
-A: No. Chhattisgarh has multiple pension categories with different eligibility and benefit rules.
-
-Q: Can a widow apply under the old-age pension category?
-A: The correct category depends on the applicant's age and current rules; do not assume categories are interchangeable.
-
-Q: What if pension stops?
-A: Check beneficiary status, verification/life-status requirements and bank details, then raise a grievance with the local body or district Social Welfare office.
-
-## Official references
-Department of Social Welfare / Government of Chhattisgarh: https://cgstate.gov.in/ ; e-District: https://edistrict.cgstate.gov.in/ ; category-wise current pension rules and orders must be obtained from the department.
-
-## Retrieval keywords and synonyms
-social security pension, old age pension, widow pension, disability pension, वृद्धावस्था पेंशन, विधवा पेंशन, दिव्यांग पेंशन
+What it is: Monthly pensions for old age persons, widows and persons with disability, paid by the Chhattisgarh Social Welfare Department with the central pension schemes (Indira Gandhi National Old Age, Widow and Disability Pension) added together. The central old age pension itself is Rs 200 a month for ages 60 to 79 and Rs 500 a month from 80 years, and states add their own amount on top.
+Amounts reported (NOT CONFIRMED on an official page): Old age pension Rs 350 a month for ages 60 to 79 and Rs 500 a month for ages 80 and above. Widow pension Rs 350 a month. Disability pension Rs 500 a month for 40 percent or more disability. One website says SC and ST pensioners get an extra Rs 200 a month from the State. Other websites give the range Rs 350 to Rs 500. The current rate may be different, so ask the office before telling a user an exact amount.
+Eligibility (as reported): The person must be a resident (domicile) of Chhattisgarh with an Aadhaar-linked bank account. Old age pension: age 60 years or more, yearly family income up to Rs 1 lakh, and not a government pensioner. Widow pension: husband deceased, yearly income up to Rs 1 lakh, no upper age limit (one source says minimum age 18). Disability pension: a disability certificate of 40 percent or more and yearly income up to Rs 1 lakh. Some sources use BPL status instead of the income limit; this is NOT CONFIRMED.
+Documents: Aadhaar card; age proof for old age pension; husband's death certificate for widow pension; disability certificate from the Chief Medical Officer for disability pension; Chhattisgarh domicile certificate or ration card; income certificate; Aadhaar-linked bank passbook; passport size photo.
+How to apply: Go to the nearest Jan Seva Kendra (CSC) or the Gram Panchayat or ward office, or apply online on the Social Welfare Department portal (sw.cg.gov.in). Fill in the pension form, choose one pension category, and submit it with the documents. The application is checked from the Gram Panchayat up to the Sub-Divisional Officer. After approval, the pension is paid monthly by Direct Benefit Transfer (DBT).
+Who not to compare: A woman who gets the Mahtari Vandan Yojana (Rs 1,000 a month) and a pension below Rs 1,000 is given the balance to reach Rs 1,000, according to one report; check this with the office.
+Last date: No closing date is confirmed. Applications are generally accepted through the year.
+Helpline: NOT CONFIRMED.

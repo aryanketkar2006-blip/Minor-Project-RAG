@@ -1,61 +1,12 @@
-# Krishak Unnati Yojana
+Krishak Unnati Yojana (Chhattisgarh)
+These are English notes from the Chhattisgarh budget 2026 reports, Drishti IAS, Patrika and scheme websites. The official Agriculture Department and farmer portal pages could not be opened for this check, so confirm the exact rates and dates with the Agriculture Department or the cooperative society. Not an official translation.
 
-## Document control
-- State: Chhattisgarh, India
-- Scheme category: farmers
-- Verification date: 2026-12-08
-- Research status: DESK-RESEARCH DRAFT; current government orders and live portals were not independently verified in this generation.
-- Reliability rule: Any item marked NOT CONFIRMED must not be presented as a current fact. Prefer the latest official notification over this document.
-
-## Scheme name and aliases
-- Official/common name: Krishak Unnati Yojana
-- Aliases and search terms: कृषक उन्नति योजना; Krishak Unnati; paddy procurement input assistance Chhattisgarh
-
-## Responsible department
-Agriculture Development and Farmers Welfare Department, Government of Chhattisgarh
-
-## Purpose
-Provide input/production-linked financial support to eligible farmers in the context of the state's agricultural policy and notified crop procurement arrangements.
-
-## Benefits and amount
-The scheme has been publicly associated with support linked to paddy procurement and/or notified crop production. Current per-acre or per-quintal calculation, eligible crop, procurement quantity ceiling, payment cap and financial-year amount: NOT CONFIRMED. Do not conflate it with the discontinued/earlier Rajiv Gandhi Kisan Nyay Yojana.
-
-## Eligibility
-Eligibility is linked to farmer registration, land/crop records and the notified procurement or cultivation conditions for the relevant season. Current eligible farmer types (owner, tenant, sharecropper), crop and land ceiling rules: NOT CONFIRMED.
-
-## Required documents
-Potential records include farmer registration, Aadhaar, bank passbook, land records, crop sowing details and procurement registration/receipt. Exact current list and whether digital land records suffice: NOT CONFIRMED.
-
-## How to apply
-Follow the current agriculture/procurement-season registration instructions issued by the state and local procurement authorities. Confirm whether a separate application is required or payment is calculated from procurement/registration data.
-
-## Official portal / application channel
-Agriculture Department starting point: https://agriportal.cg.nic.in/ ; procurement/marketing information: https://markfed.cg.nic.in/ ; current scheme-specific application URL: NOT CONFIRMED.
-
-## Approval, selection and payment
-Verification may rely on registered farmer, crop, land and procurement data, followed by departmental calculation and bank transfer. Current calculation formula, reconciliation and release schedule: NOT CONFIRMED.
-
-## Renewal, continuation and deadlines
-Seasonal/annual registration or updated crop/land details may be required. Current registration period and correction window: NOT CONFIRMED.
-
-## Common rejection or delay reasons
-Possible issues include farmer registration mismatch, land/crop data discrepancy, procurement record mismatch, bank account error, duplicate record or crop not covered by the current notification.
-
-## Grievance, helpdesk and helpline
-Contact the local agriculture extension office, cooperative society/procurement centre or district agriculture office. Current scheme-specific helpline and appeal deadline: NOT CONFIRMED.
-
-## Frequently asked questions
-Q: Is Krishak Unnati the same as Rajiv Gandhi Kisan Nyay Yojana?
-A: Do not treat them as the same scheme. Krishak Unnati is a distinct scheme name; historical programme rules must not be carried forward.
-
-Q: What is the current per-acre benefit?
-A: NOT CONFIRMED in this pack. Verify the latest season's government order.
-
-Q: Do tenant farmers qualify?
-A: Current tenant/sharecropper eligibility is NOT CONFIRMED; check the season-specific rules.
-
-## Official references
-Agriculture Department: https://agriportal.cg.nic.in/ ; Chhattisgarh State Cooperative Marketing Federation: https://markfed.cg.nic.in/ ; latest state cabinet/department order for the relevant season is required.
-
-## Retrieval keywords and synonyms
-Krishak Unnati Yojana, paddy farmer assistance, dhan procurement, farmer input support, कृषक उन्नति योजना, crop payment
+What it is: A Chhattisgarh government scheme for farmers. It started in 2024 under Chief Minister Vishnu Deo Sai. It gives input assistance to paddy farmers who sell paddy to the government at a high rate, and from Kharif 2026 it also pays farmers who grow other crops instead of paddy.
+Benefit (paddy): Farmers can sell up to 21 quintals of paddy per acre to the government at Rs 3,100 per quintal. The scheme pays the difference between the State's effective rate and the central minimum support price (MSP) as input assistance. Reports at the launch mentioned input assistance of about Rs 19,257 per acre for paddy farmers, and another report mentions about Rs 15,351 per acre. The exact amount depends on the year, the variety and the quantity sold, so it is NOT CONFIRMED here.
+Benefit (other crops, from Kharif 2026): Farmers who grow pulses, oilseeds, maize, ragi, kodo-kutki or cotton instead of paddy get input assistance of Rs 15,000 per acre, according to the news about the new form of the scheme approved for Kharif 2026.
+Budget: Rs 10,000 crore was set aside for the scheme in the State Budget 2026-27. More than 24 lakh farmers are reported as beneficiaries.
+Who can get it: Farmers of Chhattisgarh who are registered on the State's farmer registration system and who sell paddy at the government procurement centre, or who grow the listed other crops from Kharif 2026. Registration of the farmer and the crop area is needed. Other conditions are NOT CONFIRMED.
+Documents: Farmer registration; land records (Rin Pustika or land ownership proof); Aadhaar card; Aadhaar-linked bank passbook; crop details and the sale record at the procurement centre. The official list is NOT CONFIRMED.
+How to apply: Register as a farmer and register the crop area through the Chhattisgarh agriculture farmer portal or the cooperative society before the season. For paddy, sell at the government procurement centre (primary agriculture cooperative society). The money is sent by Direct Benefit Transfer (DBT) into the bank account, in instalments. Ask the cooperative society or the Agriculture Department for the registration dates.
+Dates: Registration and sale dates change every Kharif and Rabi season and are NOT CONFIRMED in this note.
+Helpline: NOT CONFIRMED.
