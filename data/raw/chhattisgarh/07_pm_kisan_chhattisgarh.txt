@@ -1,61 +1,11 @@
-# PM-KISAN (implemented in Chhattisgarh)
+PM-KISAN (implemented in Chhattisgarh)
+These are English notes from PIB releases and news reports on the central PM-KISAN scheme, which is also paid to eligible farmers of Chhattisgarh. The pmkisan.gov.in portal and the Chhattisgarh Agriculture Department pages could not be fully opened for this check, so confirm your status on the portal. Not an official translation.
 
-## Document control
-- State: Chhattisgarh, India
-- Scheme category: farmers
-- Verification date: 2026-12-08
-- Research status: DESK-RESEARCH DRAFT; current government orders and live portals were not independently verified in this generation.
-- Reliability rule: Any item marked NOT CONFIRMED must not be presented as a current fact. Prefer the latest official notification over this document.
-
-## Scheme name and aliases
-- Official/common name: PM-KISAN (implemented in Chhattisgarh)
-- Aliases and search terms: प्रधानमंत्री किसान सम्मान निधि; PM Kisan Samman Nidhi; PM-KISAN
-
-## Responsible department
-Department of Agriculture and Farmers Welfare, Government of India; implemented with state/UT verification
-
-## Purpose
-Provide income support to eligible landholding farmer families under the central scheme.
-
-## Benefits and amount
-The central scheme provides ₹6,000 per eligible farmer family per year in three equal instalments of ₹2,000, subject to scheme rules and successful validation. Check official portal for current operational status and any amendments.
-
-## Eligibility
-Eligible landholding farmer families are defined under central guidelines. Certain institutional landholders and specified higher-income/professional/public-office categories are excluded. Exact definition, exclusions and current land-record requirements must be checked on the official PM-KISAN portal.
-
-## Required documents
-Aadhaar, bank account details, landholding records and mobile number are commonly needed. e-KYC and land-record seeding/verification may be required under current instructions.
-
-## How to apply
-Use the official PM-KISAN portal's New Farmer Registration facility or the notified assisted channel. Verify the application status and e-KYC completion. Do not pay unofficial agents.
-
-## Official portal / application channel
-https://pmkisan.gov.in/
-
-## Approval, selection and payment
-State/UT authorities verify land and beneficiary data; payment is transferred to the validated bank account through DBT. A submitted registration is not approval.
-
-## Renewal, continuation and deadlines
-Not a conventional annual scholarship renewal, but beneficiaries must keep records accurate and complete any required e-KYC/verification. Follow current portal notices.
-
-## Common rejection or delay reasons
-Common causes include ineligible landholding/category, land record not verified, Aadhaar/name mismatch, invalid bank details, e-KYC incomplete, duplicate or deceased beneficiary record.
-
-## Grievance, helpdesk and helpline
-Use PM-KISAN portal status/helpdesk/grievance information and the district agriculture office. Current central helpdesk number should be checked on the portal rather than copied from stale sources.
-
-## Frequently asked questions
-Q: How much does PM-KISAN pay?
-A: ₹6,000 per eligible farmer family per year, normally in three ₹2,000 instalments, subject to current rules.
-
-Q: Is PM-KISAN paid per acre?
-A: No. The benefit is defined per eligible farmer family, not as a per-acre rate.
-
-Q: Does land ownership alone guarantee payment?
-A: No. Eligibility exclusions, state verification, e-KYC and valid bank details also matter.
-
-## Official references
-Official PM-KISAN portal: https://pmkisan.gov.in/ ; scheme operational guidelines and beneficiary status should be checked there.
-
-## Retrieval keywords and synonyms
-PM Kisan, ₹6000, two thousand instalment, farmer family, eKYC, beneficiary status, land record, PM-KISAN Chhattisgarh
+What it is: PM-KISAN (Pradhan Mantri Kisan Samman Nidhi) is a central government scheme. The Centre pays eligible farmer families directly, and the Chhattisgarh Agriculture Department helps with the records. It is different from the State's Krishak Unnati Yojana.
+Benefit: Rs 6,000 a year in three equal instalments of Rs 2,000, paid by Direct Benefit Transfer (DBT) into the bank account. The instalments come in the periods April to July, August to November and December to March. The 22nd instalment was released on 13 March 2026. The date of the next instalment is announced by the Government of India; do not promise a date.
+Who can get it: Farmer families who own cultivable land and whose land records are seeded on the PM-KISAN portal. Payment is made only after the bank account is linked with Aadhaar and e-KYC is completed. A Farmer ID is also reported as required. Not eligible: institutional landholders, income tax payers, and retirees who get a monthly pension of Rs 10,000 or more. Other exclusions such as government employees and professionals are NOT CONFIRMED in this note.
+Documents: Aadhaar card; land ownership records; Aadhaar-linked bank account details; mobile number linked with Aadhaar; Farmer ID where asked.
+How to register or fix problems: Register through the PM-KISAN portal (pmkisan.gov.in) under New Farmer Registration, or at a Common Service Centre (CSC), or through the Patwari or the Agriculture Department office. Do e-KYC by OTP on the portal or the PM-KISAN app, by biometric at a CSC, or by face authentication in the app. Make sure the land details and the bank account are correct.
+Check status: On pmkisan.gov.in use "Know Your Status" with the registration number or mobile number. It shows land seeding, Aadhaar, e-KYC and payment history. If an instalment is not paid, the common reasons are no e-KYC, no land seeding, an Aadhaar not linked to the bank account, or a mismatch in names. Fix the record and contact the Agriculture Department or the PM-KISAN helpdesk.
+Last date: No closing date; new farmers can register at any time, and instalments are paid after verification.
+Helpline: NOT CONFIRMED in this note; the portal lists the current helpline.

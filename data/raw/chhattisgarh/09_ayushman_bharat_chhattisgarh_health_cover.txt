@@ -1,61 +1,11 @@
-# Ayushman Bharat / Chhattisgarh State Health Assurance (current state integration to verify)
+Ayushman Bharat / Shaheed Veer Narayan Singh Ayushman Swasthya Yojana (Chhattisgarh)
+These are English notes from news reports and scheme websites on the Chhattisgarh health cover and on the central Ayushman Bharat PM-JAY. The official State Health Agency pages could not be opened for this check, so confirm the exact cover and your family's category with the State Health Agency or an Ayushman Mitra at a hospital. Not an official translation.
 
-## Document control
-- State: Chhattisgarh, India
-- Scheme category: health
-- Verification date: 2026-12-08
-- Research status: DESK-RESEARCH DRAFT; current government orders and live portals were not independently verified in this generation.
-- Reliability rule: Any item marked NOT CONFIRMED must not be presented as a current fact. Prefer the latest official notification over this document.
-
-## Scheme name and aliases
-- Official/common name: Ayushman Bharat / Chhattisgarh State Health Assurance (current state integration to verify)
-- Aliases and search terms: Ayushman Bharat PM-JAY; आयुष्मान भारत; state health assurance scheme; Ayushman card
-
-## Responsible department
-National Health Authority, Government of India; State Health Agency / Health and Family Welfare Department, Chhattisgarh
-
-## Purpose
-Provide cashless access to eligible families for covered secondary and tertiary hospital care at empanelled facilities under the applicable national and state health assurance arrangements.
-
-## Benefits and amount
-PM-JAY's national design has a headline cover of up to ₹5 lakh per eligible family per year for covered hospitalisation, subject to scheme rules. Chhattisgarh's current state integration, beneficiary groups, package rules, top-ups and any state-specific enhancements: NOT CONFIRMED in this pack. Do not imply every treatment or every hospital is covered.
-
-## Eligibility
-Eligibility depends on the active beneficiary database and applicable central/state criteria. Being a Chhattisgarh resident or holding a ration card alone should not be treated as proof of PM-JAY eligibility without checking the official beneficiary system.
-
-## Required documents
-For beneficiary search/card generation, commonly used records include Aadhaar or another accepted identity document, ration/family ID where applicable and mobile number. Hospital admission requires scheme verification and clinical/package documentation. Exact current accepted IDs: NOT CONFIRMED.
-
-## How to apply
-Check eligibility on the official PM-JAY beneficiary system or at an authorised Ayushman Mitra/helpdesk at an empanelled hospital. Card generation and treatment authorisation follow current state/national workflow.
-
-## Official portal / application channel
-National PM-JAY: https://beneficiary.nha.gov.in/ ; NHA information: https://pmjay.gov.in/ ; Chhattisgarh state agency portal/current helpline: NOT CONFIRMED.
-
-## Approval, selection and payment
-Hospital verifies beneficiary identity and package eligibility; pre-authorisation may be required for specified procedures. Coverage applies only to eligible packages and empanelled providers under current rules.
-
-## Renewal, continuation and deadlines
-Beneficiary eligibility and card status should be rechecked through the official portal. Annual family cover is subject to scheme rules; the user should not assume unused cover carries forward.
-
-## Common rejection or delay reasons
-Possible issues include beneficiary not found, identity mismatch, hospital not empanelled, treatment/package not covered, pre-authorisation denied or missing clinical records. Ask hospital helpdesk for the precise reason and grievance reference.
-
-## Grievance, helpdesk and helpline
-Use the official PM-JAY grievance mechanism and the hospital Ayushman Mitra/state health agency channel. Current Chhattisgarh toll-free number and state escalation details: NOT CONFIRMED; verify on official portals.
-
-## Frequently asked questions
-Q: Does the ₹5 lakh cover apply to every Chhattisgarh resident?
-A: No. PM-JAY cover is for eligible beneficiaries and covered packages; state-specific eligibility must be checked.
-
-Q: Can I use any private hospital?
-A: No. The hospital must be empanelled for the applicable scheme and treatment/package must be covered.
-
-Q: Is outpatient treatment automatically covered?
-A: Do not assume routine OPD care is covered under the hospitalisation benefit. Check the specific package and state rules.
-
-## Official references
-National Health Authority beneficiary portal: https://beneficiary.nha.gov.in/ ; PM-JAY: https://pmjay.gov.in/ ; Chhattisgarh State Health Agency / Health Department current orders must be checked.
-
-## Retrieval keywords and synonyms
-Ayushman card, PMJAY, cashless hospitalisation, health insurance government scheme, empanelled hospital, beneficiary eligibility, आयुष्मान भारत
+What it is: The health insurance scheme of Chhattisgarh, run by the State Health Agency with the central Ayushman Bharat PM-JAY. It was started on 1 January 2020 as the Dr Khoobchand Baghel Swasthya Sahayata Yojana. In June 2024 it was renamed Shaheed Veer Narayan Singh Ayushman Swasthya Yojana. Reports say only the name changed, and the benefits and rules stayed the same.
+Benefit: Cashless treatment in empanelled government and private hospitals, with a paperless claim system. Reported cover: up to Rs 5 lakh per family per year for BPL families (this is the PM-JAY cover), and up to Rs 50,000 per family per year for General (APL) ration card families under the State scheme. One website says up to Rs 25 lakh of help for notified serious and rare diseases; this is NOT CONFIRMED. Under the central PM-JAY, people aged 70 years or more get an extra Rs 5 lakh cover a year, separate from the family limit, from 11 September 2024; ask the State Health Agency how it applies in Chhattisgarh. The Ayushman e-card is needed for cashless treatment.
+Who can get it: Families with a valid Chhattisgarh ration card. The cover depends on the ration card category and on the family being found eligible in the beneficiary list (SECC data or the ration card list). Antyodaya and priority (BPL) card families get the Rs 5 lakh cover, and General card families the smaller State cover. No separate income test is reported. The final eligibility is decided by the State Health Agency.
+Documents: Ration card; Aadhaar card of the family members; a photo ID; mobile number. For the Ayushman card, the Ayushman Mitra at the hospital or the Common Service Centre checks the family in the Beneficiary Identification System (BIS) using the ration card number or SECC ID. The official list is NOT CONFIRMED.
+How to get the card: Go to an empanelled hospital's Ayushman Mitra desk, a Common Service Centre (CSC) or a Gram Panchayat help desk. Show the ration card and Aadhaar, get checked in the system, do the Aadhaar e-KYC, and the Ayushman card (e-card) is issued. The card is free. Use the card at an empanelled hospital to get cashless treatment.
+Cases to know: Some hospital claims were reported as pending in 2025, which can affect how smoothly a hospital admits patients. For an emergency, do not delay treatment while checking eligibility.
+Last date: No closing date; the card can be made at any time.
+Helpline: NOT CONFIRMED. The national Ayushman Bharat helpline is 14555 (confirm).

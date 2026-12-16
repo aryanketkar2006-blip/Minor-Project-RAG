@@ -1,61 +1,10 @@
-# Post-Matric Scholarship for SC, ST and OBC Students (Chhattisgarh)
+Post-Matric Scholarship for SC, ST and OBC Students (Chhattisgarh)
+These are English notes from the India.gov.in listing and scholarship websites (Buddy4Study, CollegeChalo and others). The official Chhattisgarh post-matric scholarship portal could not be opened for this check, so confirm the dates and amounts on the portal or with your college. Not an official translation.
 
-## Document control
-- State: Chhattisgarh, India
-- Scheme category: students_scholarships
-- Verification date: 2026-12-08
-- Research status: DESK-RESEARCH DRAFT; current government orders and live portals were not independently verified in this generation.
-- Reliability rule: Any item marked NOT CONFIRMED must not be presented as a current fact. Prefer the latest official notification over this document.
-
-## Scheme name and aliases
-- Official/common name: Post-Matric Scholarship for SC, ST and OBC Students (Chhattisgarh)
-- Aliases and search terms: छात्रवृत्ति; Post Matric Scholarship; SC ST OBC scholarship; post-matric scholarship Chhattisgarh
-
-## Responsible department
-Tribal and Scheduled Caste Development Department / relevant Backward Classes and Minority Welfare authority (departmental responsibility differs by category; verify current portal)
-
-## Purpose
-Support eligible students from notified social categories pursuing post-matric or higher education by providing scholarship assistance under applicable state/centrally sponsored rules.
-
-## Benefits and amount
-Scholarship components can include approved fees and maintenance allowance according to category, course group, hosteller/day-scholar status and applicable rules. Current rates, fee caps, income ceilings and payment schedule: NOT CONFIRMED; they differ by category and academic year.
-
-## Eligibility
-Applicant generally must belong to the relevant notified category, be a Chhattisgarh-eligible/resident student as required by rules, be enrolled in a recognised post-matric course and satisfy income and progression conditions. Exact category-wise domicile, income ceiling, course coverage, institution requirements and renewal rules: NOT CONFIRMED.
-
-## Required documents
-Common records: caste certificate, domicile/residence certificate if required, income certificate, Aadhaar, bank account, previous examination marksheet, admission/bonafide certificate, fee receipt and hostel certificate if applicable. Current portal checklist controls.
-
-## How to apply
-Apply through the state-designated scholarship portal during the academic-year window. Confirm category-specific portal, institute verification and final submission status. Do not rely on a previous year's deadline.
-
-## Official portal / application channel
-Chhattisgarh e-District / state scholarship information starting point: https://edistrict.cgstate.gov.in/ ; current scholarship application URL and category-wise portal route: NOT CONFIRMED.
-
-## Approval, selection and payment
-Usually involves student submission, institute verification, departmental scrutiny and payment through the notified payment mechanism. Exact stages, correction window and payment timelines: NOT CONFIRMED.
-
-## Renewal, continuation and deadlines
-Renewal may require passing the previous academic year, continued enrolment and fresh annual submission. Current renewal rules, permitted gaps and deadlines: NOT CONFIRMED.
-
-## Common rejection or delay reasons
-Common issues include invalid caste/income certificate, course/institute not eligible, income above threshold, bank/Aadhaar mismatch, duplicate application, institute verification pending or missed deadline. Check the portal's exact rejection code.
-
-## Grievance, helpdesk and helpline
-First contact the institution scholarship nodal officer; then the category-responsible district department or portal helpdesk. Current phone/email and escalation SLA: NOT CONFIRMED.
-
-## Frequently asked questions
-Q: Are SC, ST and OBC rules identical?
-A: No. Category-specific guidelines, income limits, rates and competent departments can differ.
-
-Q: Can a student apply after the deadline?
-A: Only if an official extension/reopening is announced. Do not assume late submission is allowed.
-
-Q: Does submission mean scholarship approval?
-A: No. Institute and department verification and eligibility scrutiny are required.
-
-## Official references
-Chhattisgarh e-District: https://edistrict.cgstate.gov.in/ ; Government of Chhattisgarh portal: https://cgstate.gov.in/ ; category-specific scholarship guidelines for the relevant academic year must be checked.
-
-## Retrieval keywords and synonyms
-post matric scholarship, SC scholarship, ST scholarship, OBC scholarship, college scholarship, छात्रवृत्ति, renewal, scholarship status
+What it is: A scholarship of the Department of Tribal and Scheduled Caste Development of Chhattisgarh for SC, ST and OBC students who study after Class 10 (post-matric), mainly from Class 11 or 12 upward, including degree and diploma courses. It is run online through the Chhattisgarh post-matric scholarship portal, and the application can also be made through the National Scholarship Portal (NSP).
+Benefit: A maintenance allowance, plus fee reimbursement for eligible courses. The amounts differ by course and by hosteller or non-hosteller. One source gives Rs 3,800 a year for SC/ST hostellers and Rs 2,250 for non-hostellers. Another gives Rs 2,300 to Rs 12,000 a year under the central guidelines. The exact amounts for OBC and for each course are NOT CONFIRMED, so ask the college or the department.
+Eligibility: The student must be a permanent resident of Chhattisgarh and belong to the SC, ST or OBC category. The student must be studying in a recognised institution after Class 10. Yearly family income must not be more than Rs 2.5 lakh for SC and ST students and Rs 1 lakh for OBC students. The student needs a valid caste certificate and income certificate. Other conditions such as minimum marks are NOT CONFIRMED.
+Documents: Chhattisgarh domicile certificate; caste certificate; income certificate (from the revenue authority, not plain paper self-declaration); birth certificate or Class 10 marksheet; Aadhaar card linked to the bank account; bank passbook; admission proof or fee receipt of the current course; marksheet of the last exam; passport size photo. Confirm the exact list on the portal.
+How to apply: Apply online on the Chhattisgarh Post-Matric Scholarship portal (postmatric-scholarship.cg.nic.in): register, fill in the student profile, choose the scheme (SC, ST or OBC), upload documents and submit. Then the college verifies the application, and the department approves it. The scholarship is paid by Direct Benefit Transfer (DBT) into the bank account. Students apply again every year to renew. There is no application fee.
+Dates: For 2025-26 the last date was extended to 15 January 2026. One source gives 20 June 2026 for renewals and 1 August 2026 for new applications for 2026-27. Dates change every year, so check the portal. These dates are NOT CONFIRMED.
+Helpline: NOT CONFIRMED. Ask your college scholarship in-charge.
