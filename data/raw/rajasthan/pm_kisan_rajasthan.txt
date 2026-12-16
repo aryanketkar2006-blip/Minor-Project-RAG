@@ -1,90 +1,10 @@
-# Pradhan Mantri Kisan Samman Nidhi (PM-KISAN) – Rajasthan implementation
+PM-KISAN in Rajasthan (Pradhan Mantri Kisan Samman Nidhi)
+Source note: compiled from PIB releases and news reports. Confirm on pmkisan.gov.in.
 
+Benefit: Rs 6,000 a year in three instalments of Rs 2,000, paid by DBT to the Aadhaar-linked bank account. The 23rd instalment was released on 20 June 2026. More than 66 lakh Rajasthan farmers received it. Rajasthan farmers also get Rs 3,000 a year from the state (see Mukhyamantri Kisan Samman Nidhi), so Rs 9,000 in total.
 
-## DOCUMENT METADATA
+Eligibility: Landholding farmer families. Income-tax payers, elected representatives and government employees are excluded under PM-KISAN rules. e-KYC (OTP, biometric or face authentication), Aadhaar-linked bank account and land seeding are needed or payment stops. In December 2026 Rajasthan ordered a fresh check of farmers earlier marked ineligible (Farmer ID, e-KYC, land seeding and Aadhaar-linked DBT bank account).
 
-State: Rajasthan, India
-Scheme: Pradhan Mantri Kisan Samman Nidhi (PM-KISAN) – Rajasthan implementation
-Category: Farmers
-Department: Department of Agriculture and Farmers Welfare, Government of India; implemented in Rajasthan with state agriculture and revenue authorities.
-Document type: RAG knowledge-base reference
-Language: English
-Verification status: DESK-RESEARCH DRAFT — NOT LIVE-VERIFIED
-Prepared on: 2026-12-08
+How to apply and check: Register on pmkisan.gov.in or at e-Mitra or a CSC. Use "Know Your Status" with the registration number and OTP. Fix e-KYC at e-Mitra or CSC.
 
-
-## 1. SCHEME OVERVIEW
-
-Provides income support to eligible landholding farmer families to supplement agricultural and household needs. Rajasthan residents apply under the national scheme; state authorities verify land and beneficiary records.
-
-Scheme benefit summary: The national scheme provides ₹6,000 per eligible farmer family per year in three equal instalments of ₹2,000, subject to scheme rules and successful verification. Payment is made through Direct Benefit Transfer to the validated bank account. Instalment release is subject to government processing; no particular payment date is guaranteed.
-
-
-## 2. DEPARTMENT AND IMPLEMENTATION
-
-Department of Agriculture and Farmers Welfare, Government of India; implemented in Rajasthan with state agriculture and revenue authorities.
-Implementation may involve district offices, local bodies, schools, Anganwadi/health workers, banks, hospitals or e-Mitra centres as applicable. The exact current authority must be confirmed from the operative guideline.
-
-
-## 3. ELIGIBILITY
-
-An eligible landholding farmer family is defined under central guidelines. Certain institutional landholders and categories of serving/retired government employees, income-tax payers and specified professionals are excluded, with detailed exceptions under the official guidelines. Land ownership records and the relevant cut-off date matter. Tenant farmers without qualifying land records may not qualify under the standard ownership-based criteria. Use the official exclusions list rather than a simplified summary.
-
-
-## 4. BENEFITS AND FINANCIAL ASSISTANCE
-
-The national scheme provides ₹6,000 per eligible farmer family per year in three equal instalments of ₹2,000, subject to scheme rules and successful verification. Payment is made through Direct Benefit Transfer to the validated bank account. Instalment release is subject to government processing; no particular payment date is guaranteed.
-
-
-
-## 5. REQUIRED DOCUMENTS
-
-Aadhaar, bank account details, mobile number, landholding/revenue records and state-specific identity/family records may be required. e-KYC is mandatory under current scheme operations. Applicants should use the official portal to see the exact data and document requirements for their record.
-
-Important: this section is a preparation list, not a guaranteed exhaustive mandatory checklist. The current portal/form and district authority determine mandatory documents.
-
-
-## 6. HOW TO APPLY
-
-1) Visit the official PM-KISAN portal or use the authorised assisted channel. 2) Complete New Farmer Registration if not already registered. 3) Enter Aadhaar and land/bank details exactly as in official records. 4) Complete e-KYC. 5) State revenue/agriculture authorities verify land and eligibility. 6) Track status using the beneficiary/status facility. 7) If rejected or pending, read the stated reason and correct the relevant record through the responsible authority.
-
-
-## 7. OFFICIAL PORTALS AND CONTACT
-
-Official portal: https://pmkisan.gov.in/ . Rajasthan Agriculture Department: https://agriculture.rajasthan.gov.in/ .
-
-Helpline/contact number: NOT CONFIRMED in this document. Do not invent a phone number. Use the department's official contact page or the current scheme notification.
-
-
-## 8. PAYMENT, APPROVAL AND TRACKING
-
-Approval and payment depend on eligibility verification, available budget, completeness of records and the scheme's current workflow. Where the scheme uses DBT, bank-account validation and any required Aadhaar/DBT seeding can affect payment. Do not assume that application submission equals approval. Current tracking steps and payment calendar: NOT CONFIRMED unless stated elsewhere in this document.
-
-
-## 9. REJECTION, DELAY AND GRIEVANCE HANDLING
-
-Common issues: e-KYC pending, Aadhaar name mismatch, bank account or IFSC error, Aadhaar-bank linkage/DBT failure, land record not seeded, mutation pending, ineligible family member, duplicate registration or exclusion category. The portal status and local revenue record should be checked before escalation.
-
-Recommended user guidance: obtain the application/reference number; save the rejection or pending status; identify the department or record that owns the error; correct the source record; submit a grievance through the official channel; retain acknowledgement. Do not promise a resolution time unless an official service standard is available.
-
-
-## 10. FREQUENTLY ASKED QUESTIONS
-
-Q: How much is paid annually? A: ₹6,000 in three ₹2,000 instalments for eligible farmer families.\nQ: Is the benefit per acre? A: No; it is per eligible farmer family under the scheme definition.\nQ: Is e-KYC required? A: Yes, current scheme operations require e-KYC.\nQ: Can tenant farmers automatically qualify? A: Not under the standard landholding-owner criteria unless covered by a specific applicable rule.\nQ: Does registration guarantee payment? A: No; eligibility and verification must be completed.
-
-
-## 11. SEARCH TERMS, ALIASES AND RETRIEVAL KEYWORDS
-
-Pradhan Mantri Kisan Samman Nidhi (PM-KISAN) – Rajasthan implementation; Rajasthan government scheme; Farmers; Rajasthan benefits; eligibility; application; documents; financial assistance; DBT; Jan Aadhaar; Rajasthan SSO; scheme status; beneficiary status; grievance; official notification.
-
-
-## 12. SOURCE AND VERIFICATION NOTES
-
-Official starting sources:
-https://pmkisan.gov.in/ ; https://agriculture.rajasthan.gov.in/
-
-Source-quality note: These are official government entry points, not proof that every detail above is current. The exact Government Order, scheme guideline, current portal form and notification should be retrieved before providing a definitive entitlement answer.
-
-Central scheme's headline annual benefit is established in official programme design. Always verify current operational notices, e-KYC requirements, exclusions, beneficiary status and instalment release on the official portal.
-
-Verification date: 2026-12-08 (document preparation date only; live verification was not available).
+Plain words: How much does PM-KISAN give? Rs 6,000 a year in three instalments of Rs 2,000.

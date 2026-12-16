@@ -1,90 +1,13 @@
-# Mukhyamantri Yuva Sambal Yojana
+Mukhyamantri Yuva Sambal Yojana (Unemployment Allowance) - Rajasthan
+Source note: compiled from newspaper reports and secondary sites. Not checked on the official portal. Confirm at the employment exchange portal.
 
+Benefit: Monthly unemployment allowance of Rs 4,000 for men and Rs 4,500 for women, transgender and disabled applicants, for up to 2 years. The rates rose by Rs 1,000 from 1 January 2022. About 1.9 lakh youth were reported to get it each month in 2026. Some sites say Rs 4,500 for everyone; this seems wrong.
+Work condition: Some sources say the youth work about 4 hours a day in a selected department while getting the allowance. NOT CONFIRMED.
 
-## DOCUMENT METADATA
+Eligibility: Rajasthan resident, registered as unemployed on the employment portal. Education: graduate or higher in some sources. NOT CONFIRMED: exact education rule. Age: sources conflict (21 to 35 in one, 30 to 35 maximum in another; one 2026 report says applicants under 21 are now barred). NOT CONFIRMED. Annual family income below Rs 2 lakh in some sources. NOT CONFIRMED. The department makes the final decision.
 
-State: Rajasthan, India
-Scheme: Mukhyamantri Yuva Sambal Yojana
-Category: Jobs and skills
-Department: Department of Skill, Employment and Entrepreneurship, Government of Rajasthan.
-Document type: RAG knowledge-base reference
-Language: English
-Verification status: DESK-RESEARCH DRAFT — NOT LIVE-VERIFIED
-Prepared on: 2026-12-08
+Documents: Aadhaar, Jan Aadhaar, bank passbook linked with Aadhaar, income certificate, education certificates, passport photo, mobile number.
 
+How to apply: Online. Log in with SSO Rajasthan (sso.rajasthan.gov.in) or the employment portal (employment.livelihoods.rajasthan.gov.in), register as a new applicant, choose Mukhyamantri Yuva Sambal / Unemployment Allowance, fill personal, education and bank details, upload documents and verify with Jan Aadhaar. Applications stay open through the year.
 
-## 1. SCHEME OVERVIEW
-
-Provides temporary unemployment allowance to eligible educated unemployed youth registered with the state employment system, subject to prescribed eligibility and participation conditions. It is an unemployment-support programme, not a guaranteed job placement or permanent income scheme.
-
-Scheme benefit summary: Monthly allowance has historically been described at different rates for eligible men and women/transgender applicants, with a limited benefit duration and annual beneficiary/financial rules. Current monthly rates, duration, gender/category treatment and any internship/skill-training condition must be confirmed from the latest order. Do not reuse older rates as current.
-
-
-## 2. DEPARTMENT AND IMPLEMENTATION
-
-Department of Skill, Employment and Entrepreneurship, Government of Rajasthan.
-Implementation may involve district offices, local bodies, schools, Anganwadi/health workers, banks, hospitals or e-Mitra centres as applicable. The exact current authority must be confirmed from the operative guideline.
-
-
-## 3. ELIGIBILITY
-
-Applicants generally need Rajasthan domicile, prescribed educational qualification, registration with the employment exchange/department, unemployment status, age within the notified range, and family-income limits. Other government employment, self-employment, regular study, prior allowance receipt and household employment may affect eligibility. Exact age, income ceiling, qualification and exclusions are NOT CONFIRMED here.
-
-
-## 4. BENEFITS AND FINANCIAL ASSISTANCE
-
-Monthly allowance has historically been described at different rates for eligible men and women/transgender applicants, with a limited benefit duration and annual beneficiary/financial rules. Current monthly rates, duration, gender/category treatment and any internship/skill-training condition must be confirmed from the latest order. Do not reuse older rates as current.
-
-
-
-## 5. REQUIRED DOCUMENTS
-
-Potential records include Jan Aadhaar, Aadhaar, domicile/residence proof, educational certificates, employment registration number, income certificate, bank account, photograph and any internship/attendance or skill-training records required by the current rules.
-
-Important: this section is a preparation list, not a guaranteed exhaustive mandatory checklist. The current portal/form and district authority determine mandatory documents.
-
-
-## 6. HOW TO APPLY
-
-1) Register with the Rajasthan employment system. 2) Read the current Yuva Sambal notification and verify age, education, income and unemployment conditions. 3) Apply through the authorised SSO/employment portal during the active window. 4) Complete document and eligibility verification. 5) If selected, comply with any internship, attendance, skill or reporting requirements. 6) Track monthly allowance and renewal/continuation conditions. Current application window and portal route must be confirmed.
-
-
-## 7. OFFICIAL PORTALS AND CONTACT
-
-Department of Skill, Employment and Entrepreneurship: https://employment.livelihoods.rajasthan.gov.in/ ; Rajasthan SSO: https://sso.rajasthan.gov.in/ ; state portal: https://rajasthan.gov.in/ . Verify the currently active application link from the department.
-
-Helpline/contact number: NOT CONFIRMED in this document. Do not invent a phone number. Use the department's official contact page or the current scheme notification.
-
-
-## 8. PAYMENT, APPROVAL AND TRACKING
-
-Approval and payment depend on eligibility verification, available budget, completeness of records and the scheme's current workflow. Where the scheme uses DBT, bank-account validation and any required Aadhaar/DBT seeding can affect payment. Do not assume that application submission equals approval. Current tracking steps and payment calendar: NOT CONFIRMED unless stated elsewhere in this document.
-
-
-## 9. REJECTION, DELAY AND GRIEVANCE HANDLING
-
-Common issues include expired employment registration, missing income proof, age/qualification mismatch, incorrect bank details, incomplete SSO profile, internship attendance not recorded, failure to meet reporting conditions and application outside the active window.
-
-Recommended user guidance: obtain the application/reference number; save the rejection or pending status; identify the department or record that owns the error; correct the source record; submit a grievance through the official channel; retain acknowledgement. Do not promise a resolution time unless an official service standard is available.
-
-
-## 10. FREQUENTLY ASKED QUESTIONS
-
-Q: Does this scheme guarantee a government job? A: No; it is an unemployment allowance programme.\nQ: Can a student receiving regular education apply? A: Study-status restrictions may apply; check the current rules.\nQ: Is internship mandatory? A: The scheme has operated with work/internship-related conditions in some versions; confirm current requirements.\nQ: Is the allowance paid indefinitely? A: No; duration and continuation are limited by the applicable rules.
-
-
-## 11. SEARCH TERMS, ALIASES AND RETRIEVAL KEYWORDS
-
-Mukhyamantri Yuva Sambal Yojana; Rajasthan government scheme; Jobs and skills; Rajasthan benefits; eligibility; application; documents; financial assistance; DBT; Jan Aadhaar; Rajasthan SSO; scheme status; beneficiary status; grievance; official notification.
-
-
-## 12. SOURCE AND VERIFICATION NOTES
-
-Official starting sources:
-https://employment.livelihoods.rajasthan.gov.in/ ; https://sso.rajasthan.gov.in/
-
-Source-quality note: These are official government entry points, not proof that every detail above is current. The exact Government Order, scheme guideline, current portal form and notification should be retrieved before providing a definitive entitlement answer.
-
-Current allowance rates, age range, income ceiling, benefit duration, internship requirements, application window and portal workflow require confirmation from the latest department order.
-
-Verification date: 2026-12-08 (document preparation date only; live verification was not available).
+Plain words: How much unemployment allowance does Rajasthan give? Rs 4,000 a month to men and Rs 4,500 to women, for up to 2 years.

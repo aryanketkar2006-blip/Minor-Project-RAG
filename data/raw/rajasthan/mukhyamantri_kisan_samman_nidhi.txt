@@ -1,90 +1,10 @@
-# Mukhyamantri Kisan Samman Nidhi Yojana, Rajasthan
+Mukhyamantri Kisan Samman Nidhi Yojana - Rajasthan
+Source note: compiled from newspaper reports and secondary sites. Not checked on the official portal. Confirm at e-Mitra or the Raj-Sahkar portal.
 
+Benefit: Rs 3,000 a year from the state on top of the Rs 6,000 from PM-KISAN, so Rs 9,000 in total. The state share comes in three instalments of Rs 1,000 and is credited separately from PM-KISAN, sometimes on a different date. The sixth state instalment went out on 16 August 2026 to about 66.74 lakh farmers. Older reports mention Rs 8,000 in total; that was the first announcement.
 
-## DOCUMENT METADATA
+Eligibility: Farmers who are registered and eligible under PM-KISAN. There is no separate application. The farmer needs Aadhaar-seeded bank account, e-KYC and land seeding done. A sixth instalment was once postponed because e-KYC and Aadhaar linking were pending. NOT CONFIRMED: other rules.
 
-State: Rajasthan, India
-Scheme: Mukhyamantri Kisan Samman Nidhi Yojana, Rajasthan
-Category: Farmers
-Department: Department of Agriculture / Government of Rajasthan; payment and beneficiary data may be coordinated with PM-KISAN and state financial systems.
-Document type: RAG knowledge-base reference
-Language: English
-Verification status: DESK-RESEARCH DRAFT — NOT LIVE-VERIFIED
-Prepared on: 2026-12-08
+How to check: Raj-Sahkar portal "Know Your Status" using Jan Aadhaar or mobile number. For problems, go to the nearest e-Mitra or CSC, the patwari for land records, or the district agriculture or cooperative office. Helpline of the Cooperative Department: 0141-2740045 (from one source).
 
-
-## 1. SCHEME OVERVIEW
-
-Provides additional state financial support to eligible farmer families who are beneficiaries under the central PM-KISAN framework, subject to Rajasthan's current scheme rules. It is intended to supplement income support, not replace PM-KISAN.
-
-Scheme benefit summary: The state scheme has been publicly described as additional annual assistance over and above PM-KISAN. The current annual amount, number of instalments, payment dates and any revisions must be verified against the latest Rajasthan budget/order. Do not add a historical state amount to PM-KISAN and present the sum as a guaranteed current payment.
-
-
-## 2. DEPARTMENT AND IMPLEMENTATION
-
-Department of Agriculture / Government of Rajasthan; payment and beneficiary data may be coordinated with PM-KISAN and state financial systems.
-Implementation may involve district offices, local bodies, schools, Anganwadi/health workers, banks, hospitals or e-Mitra centres as applicable. The exact current authority must be confirmed from the operative guideline.
-
-
-## 3. ELIGIBILITY
-
-Eligibility is linked to the state's notified farmer-beneficiary criteria and PM-KISAN status. PM-KISAN exclusions, land-record verification, Aadhaar/e-KYC, bank validation and state residence/land-record matching may affect eligibility. The exact cut-off date, landholding criteria, inheritance/mutation treatment and exclusion rules must be confirmed from current instructions.
-
-
-## 4. BENEFITS AND FINANCIAL ASSISTANCE
-
-The state scheme has been publicly described as additional annual assistance over and above PM-KISAN. The current annual amount, number of instalments, payment dates and any revisions must be verified against the latest Rajasthan budget/order. Do not add a historical state amount to PM-KISAN and present the sum as a guaranteed current payment.
-
-
-
-## 5. REQUIRED DOCUMENTS
-
-Commonly relevant records include Aadhaar, Jan Aadhaar, bank account details, land ownership/revenue records, PM-KISAN registration/beneficiary ID, mobile number and e-KYC completion. Additional documents may be needed to correct land-record or family-data discrepancies.
-
-Important: this section is a preparation list, not a guaranteed exhaustive mandatory checklist. The current portal/form and district authority determine mandatory documents.
-
-
-## 6. HOW TO APPLY
-
-1) First check PM-KISAN beneficiary status and complete e-KYC. 2) Ensure land records and farmer identity details are current in Rajasthan records. 3) Check whether the state top-up is automatically mapped or requires separate registration. 4) Correct rejected/withheld PM-KISAN records through the authorised agriculture/revenue channel. 5) Track the state payment separately from the central PM-KISAN instalment. The current state-specific application workflow is NOT CONFIRMED.
-
-
-## 7. OFFICIAL PORTALS AND CONTACT
-
-PM-KISAN: https://pmkisan.gov.in/ ; Rajasthan Agriculture Department: https://agriculture.rajasthan.gov.in/ ; state portal: https://rajasthan.gov.in/ .
-
-Helpline/contact number: NOT CONFIRMED in this document. Do not invent a phone number. Use the department's official contact page or the current scheme notification.
-
-
-## 8. PAYMENT, APPROVAL AND TRACKING
-
-Approval and payment depend on eligibility verification, available budget, completeness of records and the scheme's current workflow. Where the scheme uses DBT, bank-account validation and any required Aadhaar/DBT seeding can affect payment. Do not assume that application submission equals approval. Current tracking steps and payment calendar: NOT CONFIRMED unless stated elsewhere in this document.
-
-
-## 9. REJECTION, DELAY AND GRIEVANCE HANDLING
-
-Frequent causes of non-payment include incomplete e-KYC, Aadhaar-bank seeding issues, land-record mismatch, mutation not updated, PM-KISAN exclusion, duplicate or deceased beneficiary records and inactive bank accounts. Resolve the underlying PM-KISAN/state data issue rather than submitting duplicate registrations.
-
-Recommended user guidance: obtain the application/reference number; save the rejection or pending status; identify the department or record that owns the error; correct the source record; submit a grievance through the official channel; retain acknowledgement. Do not promise a resolution time unless an official service standard is available.
-
-
-## 10. FREQUENTLY ASKED QUESTIONS
-
-Q: Is this the same as PM-KISAN? A: No. It is a Rajasthan state support scheme linked to farmer eligibility; PM-KISAN is the central scheme.\nQ: Must a farmer apply twice? A: Whether state enrolment is automatic or separate must be confirmed in current instructions.\nQ: Does PM-KISAN rejection affect the state benefit? A: Because the state scheme is linked to PM-KISAN eligibility/status, it may affect entitlement; confirm the current rule.\nQ: Are payments on the same date? A: Do not assume that central and state payment schedules coincide.
-
-
-## 11. SEARCH TERMS, ALIASES AND RETRIEVAL KEYWORDS
-
-Mukhyamantri Kisan Samman Nidhi Yojana, Rajasthan; Rajasthan government scheme; Farmers; Rajasthan benefits; eligibility; application; documents; financial assistance; DBT; Jan Aadhaar; Rajasthan SSO; scheme status; beneficiary status; grievance; official notification.
-
-
-## 12. SOURCE AND VERIFICATION NOTES
-
-Official starting sources:
-https://agriculture.rajasthan.gov.in/ ; https://pmkisan.gov.in/
-
-Source-quality note: These are official government entry points, not proof that every detail above is current. The exact Government Order, scheme guideline, current portal form and notification should be retrieved before providing a definitive entitlement answer.
-
-Current state top-up amount, instalment schedule, exact PM-KISAN linkage, state registration requirement and payment status require confirmation from the latest Rajasthan Government Order.
-
-Verification date: 2026-12-08 (document preparation date only; live verification was not available).
+Plain words: How much extra money does Rajasthan give to PM-KISAN farmers? Rs 3,000 a year.
