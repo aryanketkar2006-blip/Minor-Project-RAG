@@ -1,50 +1,18 @@
-SCHEME: Mahtari Vandan Yojana
-STATE: Chhattisgarh
-SCHEME TYPE: Monthly cash assistance for women (Direct Benefit Transfer)
-NOTE STATUS: Core facts confirmed from a Government of India (PIB) press release. Other details are marked as reported by news sites or NOT CONFIRMED.
+Mahtari Vandan Yojana - Chhattisgarh
+Source note: compiled from the India.gov.in listing, myScheme, news reports and secondary sites. Not checked on the official portal (mahtarivandan.cgstate.gov.in). Confirm with your Anganwadi centre, gram panchayat or the helpline.
 
-1. WHAT IT IS
-Mahtari Vandan Yojana is a Chhattisgarh government scheme that gives monthly financial help to eligible married women of the state. It aims to improve women's economic independence and financial security. The Prime Minister launched it on 10 March 2024 and released the first instalment of about Rs 655 crore. The government expected about 70 lakh women to benefit.
+Benefit: Rs 1,000 per month (Rs 12,000 per year) for each eligible woman, paid by DBT into her Aadhaar-linked bank account. Women who already get less than Rs 1,000 a month from social assistance or pension schemes of the Social Welfare Department get a top-up to make it Rs 1,000 in total. The scheme started on 1 March 2024; the first instalment was released on 10 March 2024. The 34th instalment was released on 5 December 2026 to about 67.42 lakh women who have completed e-KYC. About Rs 632 crore is paid each month. NOT CONFIRMED: the exact credit date each month.
 
-2. BENEFIT (confirmed)
-- Rs 1,000 per month, paid by Direct Benefit Transfer (DBT) into the woman's bank account.
-- This is Rs 12,000 per year.
-- Payment depends on the woman staying eligible. It is not guaranteed for every applicant.
+Eligibility: A woman who is a permanent resident of Chhattisgarh. Married women, and in many sources also widows, divorced and abandoned women. Age: 21 years or more in most sources. Some sources say 21 to 60, one says 23 to 60. NOT CONFIRMED: the upper age limit. The woman must have an Aadhaar-linked bank account. The department makes the final decision.
+Not eligible (from one source): a family that owns a four-wheeler (tractors are excepted) or has a member getting a Central or State government pension above Rs 10,000 a month. For this rule "family" means husband, wife and unmarried children. NOT CONFIRMED: other exclusions, such as government employees or income-tax payers.
 
-3. WHO CAN GET IT (confirmed)
-- The woman must be a married woman of Chhattisgarh who is above 21 years of age as of 1 January 2024.
-- Widows, divorced women and deserted (abandoned) women are also eligible.
+Documents: Domicile certificate or a self-declaration of domicile, proof of age, Aadhaar card, bank passbook, passport photo and a self-declaration or affidavit where needed. The application form and self-declaration form can be downloaded from the portal. NOT CONFIRMED: the full list; check with the Anganwadi worker.
 
-4. OTHER ELIGIBILITY CONDITIONS (reported, NOT CONFIRMED on an official page)
-News sites disagree, so do not treat these as settled:
-- Some sites say the age range is 21 to 60 years. Others give only a minimum age of 21 and no upper limit. The upper age limit is NOT CONFIRMED.
-- One site says family income must not be above Rs 2.5 lakh a year. Other sites do not mention an income limit. NOT CONFIRMED.
-- Some sites say the bank account must be linked to Aadhaar.
-- Some sites list exclusions, for example families where a member is or has been the head or deputy head of a central or state government board or corporation. The full exclusion list is NOT CONFIRMED.
+How to apply: Online on the Mahtari Vandan portal (mahtarivandan.cgstate.gov.in), or offline at the Anganwadi centre or gram panchayat office. The Anganwadi worker can help fill the form. Payment is made only after e-KYC is done; in January 2026 about 69,000 women had e-KYC pending. NOT CONFIRMED: whether the registration portal is open for new applicants right now.
 
-5. DOCUMENTS (reported, NOT CONFIRMED on an official page)
-Commonly listed by news sites:
-- Aadhaar card of the applicant (some sites also list the husband's Aadhaar)
-- Proof of age
-- Proof of address in Chhattisgarh, such as ration card, voter ID or residence certificate
-- Bank account passbook details
-- Passport-size photograph
-- A signed self-declaration form (some sites say a self-declaration was part of the application)
-The official document list is NOT CONFIRMED. Check the official portal or the local Anganwadi or women and child development office before gathering documents.
+Helpline: 0771-2220006 (from one source).
+Department: Women and Child Development / Social Welfare Department, Chhattisgarh.
 
-6. HOW TO APPLY (NOT CONFIRMED)
-- Some sites say applications were taken through the web portal, a mobile app and offline forms in early 2024.
-- Whether new applications are open today, and where to submit them, is NOT CONFIRMED. Do not tell users that applications are open.
-- Official portal listed for the scheme: https://mahtarivandan.cgstate.gov.in/
-
-7. PAYMENT DATES AND STATUS
-- The first instalment was paid on 10 March 2024 (confirmed).
-- The current monthly payment date and how to check payment status are NOT CONFIRMED. Users can check status on the official portal or contact their district women and child development office.
-
-8. HELPLINE
-Helpline number: NOT CONFIRMED.
-
-9. SOURCES
-- PIB press release, 10 March 2024: https://pib.gov.in/PressReleasePage.aspx?PRID=2013167
-- Prime Minister's Office page: https://www.pmindia.gov.in/?p=16402682
-- Official scheme portal: https://mahtarivandan.cgstate.gov.in/
+Plain words: How much money does Mahtari Vandan give? Rs 1,000 every month to eligible women.
+Who can get Mahtari Vandan money? Women of Chhattisgarh aged 21 or above, mainly married women, subject to the rules above.
+How do I apply for Mahtari Vandan? Apply on the portal or at the Anganwadi centre or gram panchayat office with domicile proof, Aadhaar and bank details.
