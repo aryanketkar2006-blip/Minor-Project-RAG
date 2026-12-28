@@ -1,4 +1,4 @@
-from typing import Literal
+from typing import Any, Literal
 
 from pydantic import BaseModel, Field
 
@@ -38,3 +38,42 @@ class ChatResponse(BaseModel):
     answer: str
     sources: list[Source]
     grounded: bool  # False = no verified answer; show it differently in the UI
+
+
+class SchemeCard(BaseModel):
+    id: int
+    scheme_name: str
+    state: str
+    title: str
+    url: str
+    verified_on: str | None
+    benefit: str   # one short line for the card
+    summary: str   # two lines for the card
+
+
+class SchemeListResponse(BaseModel):
+    total: int
+    schemes: list[SchemeCard]
+
+
+class StateCount(BaseModel):
+    state: str
+    schemes: int
+
+
+class RecommendRequest(BaseModel):
+    # Any profile fields the form collects. All optional, e.g.
+    # {"state": "Haryana", "age": 35, "gender": "female", "annual_income": 90000,
+    #  "category": "SC", "occupation": "farmer", "disability": false, "bpl": true}
+    profile: dict[str, Any] = Field(default_factory=dict)
+    state: str | None = None  # overrides profile["state"]
+    top_k: int = Field(default=10, ge=1, le=50)
+
+
+class Recommendation(SchemeCard):
+    why: str  # short text from the scheme note that matched the profile
+    match: Literal["profile", "state"]  # "state" = no close match, showing the state's schemes
+
+
+class RecommendResponse(BaseModel):
+    recommendations: list[Recommendation]

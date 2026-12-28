@@ -4,9 +4,12 @@ import logging
 import psycopg
 from fastapi import Depends, FastAPI, Header, HTTPException
 
-from app import db, llm, rag, retrieval
+from app import catalog, db, llm, rag, retrieval
 from app.config import get_settings
-from app.schemas import ChatRequest, ChatResponse, SearchRequest, Source
+from app.schemas import (
+    ChatRequest, ChatResponse, RecommendRequest, RecommendResponse,
+    SchemeListResponse, SearchRequest, Source, StateCount,
+)
 
 logging.basicConfig(level=logging.INFO)
 log = logging.getLogger("rag")
@@ -54,3 +57,35 @@ def search(request: SearchRequest):
         log.exception("Database error")
         raise HTTPException(503, "Database unavailable")
     return [rag.to_source(i, c) for i, c in enumerate(chunks, start=1)]
+
+
+@app.get("/v1/states", response_model=list[StateCount], dependencies=[Depends(require_api_key)])
+def states():
+    """States that have schemes, with counts. Use this for the State filter dropdown."""
+    try:
+        return [StateCount(state=s, schemes=n) for s, n in catalog.list_states()]
+    except psycopg.Error:
+        log.exception("Database error")
+        raise HTTPException(503, "Database unavailable")
+
+
+@app.get("/v1/schemes", response_model=SchemeListResponse, dependencies=[Depends(require_api_key)])
+def schemes(state: str | None = None, q: str | None = None):
+    """Scheme cards for the Browse page. Optional ?state=Haryana and ?q=pension."""
+    try:
+        items = catalog.list_schemes(state, q)
+    except psycopg.Error:
+        log.exception("Database error")
+        raise HTTPException(503, "Database unavailable")
+    return SchemeListResponse(total=len(items), schemes=items)
+
+
+@app.post("/v1/recommend", response_model=RecommendResponse, dependencies=[Depends(require_api_key)])
+def recommend(request: RecommendRequest):
+    """Possible matches for a user profile. Not a final eligibility check."""
+    try:
+        recs = catalog.recommend(request.profile, request.state, request.top_k)
+    except psycopg.Error:
+        log.exception("Database error")
+        raise HTTPException(503, "Database unavailable")
+    return RecommendResponse(recommendations=recs)
