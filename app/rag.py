@@ -1,6 +1,6 @@
 import re
 
-from app import llm, prompts, retrieval
+from app import llm, prompts, retrieval, smalltalk
 from app.schemas import ChatRequest, ChatResponse, Source
 
 HISTORY_TURNS = 6
@@ -83,6 +83,9 @@ def _not_found(language: str = "en") -> ChatResponse:
 
 
 def answer(request: ChatRequest) -> ChatResponse:
+    canned = smalltalk.reply(request.question)
+    if canned:
+        return ChatResponse(answer=canned, sources=[], grounded=False)
     language = detect_language(request.question, request.language)
     query = retrieval_query(request.question, request.history)
     if NON_LATIN.search(query):
