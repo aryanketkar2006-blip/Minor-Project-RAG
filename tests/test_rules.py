@@ -96,3 +96,15 @@ def test_passes_filters():
     assert not rules.passes_filters(farm, employment="Student")
     assert rules.passes_filters(lado, employment="Student")  # "Any" schemes fit every employment
     assert rules.passes_filters(farm, gender="male", max_income=999999)  # no rules = never hidden
+
+
+def test_status_groups():
+    w = "raw/haryana/haryana_widow_pension.txt"
+    assert rules.statuses_needed(w) == {"widow"}
+    assert rules.status_verdict({"widow"}, {"gender": "female", "age": 30}) == "unknown"
+    assert rules.status_verdict({"widow"}, {"marital_status": "widow"}) == "ok"
+    assert rules.status_verdict({"widow"}, {"marital_status": "married"}) == "fail"
+    assert rules.statuses_needed("raw/haryana/haryana_bhavantar_bharpai.txt") == {"farmer"}
+    assert rules.status_verdict({"farmer"}, {"occupation": "Farmer"}) == "ok"
+    assert rules.status_verdict({"student"}, {}) == "unknown"
+    assert rules.statuses_needed("raw/haryana/haryana_lado_lakshmi.txt") == set()

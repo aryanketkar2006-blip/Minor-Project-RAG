@@ -227,7 +227,15 @@ def recommend(profile: dict, state: str | None, top_k: int) -> list[Recommendati
     with db.connect() as conn:
         keys = dict(conn.execute("SELECT id, doc_key FROM rag.documents WHERE embed_model = %s",
                                  (get_settings().embed_model,)).fetchall())
-    verdict = {k: rules.check(rules.rule_for(keys.get(c.id, "")), profile) for k, c in cards.items()}
+    verdict = {}
+    for k, c in cards.items():
+        dk = keys.get(c.id, "")
+        v = rules.check(rules.rule_for(dk), profile)
+        need = rules.statuses_needed(dk)
+        if v != "fail" and need:
+            sv = rules.status_verdict(need, profile)
+            v = "fail" if sv == "fail" else ("check" if sv == "unknown" else v)
+        verdict[k] = v
     chunks = retrieval.search(profile_to_query(profile), top_k=60, state=state)
     out: list[Recommendation] = []
     seen = set()

@@ -126,3 +126,52 @@ def passes_filters(doc_key: str, govt_type=None, category=None, employment=None,
         if inc is not None and rule["max_income"] is not None and inc > rule["max_income"]:
             return False
     return True
+
+
+# Schemes for a special group. The profile must say the person is in that group, or the scheme is only "check".
+_STATUS_FILES = {
+    "widow": ["delhi/delhi_widow_pension", "delhi/delhi_widow_daughter_marriage", "haryana/haryana_widow_pension",
+              "uttarakhand/uk_widow_pension", "uttar_pradesh/nirashrit_mahila_pension", "gujarat/ganga_swarupa"],
+    "disability": ["delhi/delhi_disability_pension", "haryana/haryana_divyang_pension",
+                   "uttarakhand/uk_divyang_pension"],
+}
+_EMP_STATUS = {"farmer": "farmer", "student": "student", "unemployed": "unemployed"}
+
+
+def statuses_needed(doc_key: str) -> set[str]:
+    key = (doc_key or "").replace("\\", "/").lower()
+    need = {s for s, files in _STATUS_FILES.items() if any(key == f"raw/{f}.txt" for f in files)}
+    emp = (tags_for(doc_key).get("employment") or "").lower()
+    if emp in _EMP_STATUS:
+        need.add(_EMP_STATUS[emp])
+    return need
+
+
+def _status_known(status: str, p: dict):
+    """True / False / None (unknown) for one group, from whatever the profile contains."""
+    occ = str(p.get("occupation") or "").strip().lower()
+    if status == "widow":
+        ms = str(p.get("marital_status") or "").strip().lower()
+        if p.get("widow") is not None:
+            return bool(p["widow"])
+        return ms.startswith("widow") if ms else None
+    if status == "disability":
+        if p.get("disability") is not None:
+            return bool(p["disability"])
+        pct = _to_float(p.get("disability_percent"))
+        return pct >= 40 if pct is not None else None
+    if p.get(status) is not None:
+        return bool(p[status])
+    return occ == status if occ else None
+
+
+def status_verdict(needed: set[str], profile: dict) -> str:
+    """"fail" if the profile clearly says no, "ok" if all confirmed, else "unknown"."""
+    out = "ok"
+    for s in needed:
+        v = _status_known(s, profile)
+        if v is False and (s in ("widow", "disability") or profile.get(s) is False):
+            return "fail"
+        if v is not True:
+            out = "unknown"
+    return out
