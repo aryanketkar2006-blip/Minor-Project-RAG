@@ -97,7 +97,7 @@ def answer(request: ChatRequest) -> ChatResponse:
 
     history = [m.model_dump() for m in request.history[-HISTORY_TURNS:]]
     raw = llm.complete(prompts.build_messages(request.question, history, chunks, language))
-    if "NOT_FOUND" in raw.upper().replace(" ", "_"):
+    if "NOT_FOUND" in raw or raw.strip(" .*`\"'").upper() in ("NOT_FOUND", "NOT FOUND"):
         return _not_found(language)
 
     text, sources = apply_citations(raw, chunks)
