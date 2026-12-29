@@ -1,0 +1,102 @@
+file,govt_type,category,employment
+raw/chhattisgarh/01_mahtari_vandan_yojana.txt,State,Women & Child,Any
+raw/chhattisgarh/02_mukhyamantri_kanya_vivah_yojana.txt,State,Marriage Assistance,Any
+raw/chhattisgarh/03_chhattisgarh_mahila_kosh_loan_scheme.txt,State,Business & Enterprise,Self-employed
+raw/chhattisgarh/04_post_matric_scholarship_sc_st_obc.txt,State,Education,Student
+raw/chhattisgarh/05_saraswati_cycle_yojana.txt,State,Education,Student
+raw/chhattisgarh/06_krishak_unnati_yojana.txt,State,Agriculture,Farmer
+raw/chhattisgarh/07_pm_kisan_chhattisgarh.txt,Central,Agriculture,Farmer
+raw/chhattisgarh/08_social_security_pension_chhattisgarh.txt,State,Pension & Social Security,Any
+raw/chhattisgarh/09_ayushman_bharat_chhattisgarh_health_cover.txt,State,Health,Any
+raw/chhattisgarh/10_chhattisgarh_unemployment_allowance_yojana.txt,State,Employment & Skills,Unemployed
+raw/delhi/delhi_ayushman_bharat.txt,Central,Health,Any
+raw/delhi/delhi_disability_pension.txt,State,Pension & Social Security,Any
+raw/delhi/delhi_free_lpg_cylinder.txt,State,Transport & Food,Any
+raw/delhi/delhi_jai_bhim_pratibha_vikas.txt,State,Education,Student
+raw/delhi/delhi_lakhpati_bitiya.txt,State,Women & Child,Any
+raw/delhi/delhi_lakshmi_yojana.txt,State,Women & Child,Any
+raw/delhi/delhi_old_age_pension.txt,State,Pension & Social Security,Any
+raw/delhi/delhi_saheli_pink_card.txt,State,Transport & Food,Any
+raw/delhi/delhi_widow_daughter_marriage.txt,State,Marriage Assistance,Any
+raw/delhi/delhi_widow_pension.txt,State,Pension & Social Security,Any
+raw/gaon_ki_beti.txt,State,Education,Student
+raw/gujarat/apprenticeship.txt,State,Employment & Skills,Unemployed
+raw/gujarat/ganga_swarupa.txt,State,Pension & Social Security,Any
+raw/gujarat/kisan_sahay.txt,State,Agriculture,Farmer
+raw/gujarat/kisan_suryodaya.txt,State,Agriculture,Farmer
+raw/gujarat/mysy.txt,State,Education,Student
+raw/gujarat/namo_lakshmi.txt,State,Education,Student
+raw/gujarat/namo_saraswati.txt,State,Education,Student
+raw/gujarat/niradhar_vrudh.txt,State,Pension & Social Security,Any
+raw/gujarat/pmjay_ma.txt,State,Health,Any
+raw/gujarat/vahali_dikri.txt,State,Women & Child,Any
+raw/haryana/haryana_bhavantar_bharpai.txt,State,Agriculture,Farmer
+raw/haryana/haryana_chirayu_ayushman.txt,State,Health,Any
+raw/haryana/haryana_divyang_pension.txt,State,Pension & Social Security,Any
+raw/haryana/haryana_happy_free_bus_travel.txt,State,Transport & Food,Any
+raw/haryana/haryana_har_ghar_har_grihini.txt,State,Women & Child,Any
+raw/haryana/haryana_ladli_social_security_pension.txt,State,Pension & Social Security,Any
+raw/haryana/haryana_lado_lakshmi.txt,State,Women & Child,Any
+raw/haryana/haryana_old_age_samman_allowance.txt,State,Pension & Social Security,Any
+raw/haryana/haryana_vivah_shagun.txt,State,Marriage Assistance,Any
+raw/haryana/haryana_widow_pension.txt,State,Pension & Social Security,Any
+raw/jharkhand/jharkhand_abua_awas.txt,State,Housing,Any
+raw/jharkhand/jharkhand_abua_swasthya_suraksha.txt,State,Health,Any
+raw/jharkhand/jharkhand_ayushman_bharat_mmjay.txt,State,Health,Any
+raw/jharkhand/jharkhand_fasal_rahat_yojana.txt,State,Agriculture,Farmer
+raw/jharkhand/jharkhand_gambhir_bimari_upchar.txt,State,Health,Any
+raw/jharkhand/jharkhand_krishi_ashirwad.txt,State,Agriculture,Farmer
+raw/jharkhand/jharkhand_maiyan_samman.txt,State,Women & Child,Any
+raw/jharkhand/jharkhand_marang_gomke_overseas_scholarship.txt,State,Education,Student
+raw/jharkhand/jharkhand_sarvajan_pension.txt,State,Pension & Social Security,Any
+raw/jharkhand/jharkhand_savitribai_phule_kishori_samriddhi.txt,State,Education,Student
+raw/ladli_behna.txt,State,Women & Child,Any
+raw/ladli_laxmi.txt,State,Women & Child,Any
+raw/maharashtra/agriculture_mechanization.txt,State,Agriculture,Farmer
+raw/maharashtra/ladki_bahin.txt,State,Women & Child,Any
+raw/maharashtra/lek_ladki.txt,State,Women & Child,Any
+raw/maharashtra/mjp_jay.txt,State,Health,Any
+raw/maharashtra/namo_shetkari.txt,State,Agriculture,Farmer
+raw/maharashtra/pmmvy.txt,Central,Women & Child,Any
+raw/maharashtra/post_matric_sc.txt,Central,Education,Student
+raw/maharashtra/rajarshi_shahu_fee_scholarship.txt,State,Education,Student
+raw/maharashtra/shravanbal_pension.txt,State,Pension & Social Security,Any
+raw/maharashtra/yuva_karya_prashikshan.txt,State,Employment & Skills,Unemployed
+raw/mmvy.txt,State,Education,Student
+raw/mp_ayushman_niramayam.txt,Central,Health,Any
+raw/mp_kanya_vivah.txt,State,Marriage Assistance,Any
+raw/mp_kisan_kalyan.txt,State,Agriculture,Farmer
+raw/mp_samajik_suraksha_pension.txt,State,Pension & Social Security,Any
+raw/mp_sambal_shramik_card.txt,State,Employment & Skills,Worker
+raw/post_matric.txt,State,Education,Student
+raw/rajasthan/devnarayan_scooty_incentive.txt,State,Education,Student
+raw/rajasthan/gargi_puraskar.txt,State,Education,Student
+raw/rajasthan/indira_gandhi_matritva_poshan.txt,State,Women & Child,Any
+raw/rajasthan/lado_protsahan_yojana.txt,State,Women & Child,Any
+raw/rajasthan/mukhyamantri_ayushman_arogya_yojana.txt,State,Health,Any
+raw/rajasthan/mukhyamantri_kisan_samman_nidhi.txt,State,Agriculture,Farmer
+raw/rajasthan/mukhyamantri_yuva_sambal_yojana.txt,State,Employment & Skills,Unemployed
+raw/rajasthan/nari_shakti_udyam_protsahan.txt,State,Business & Enterprise,Self-employed
+raw/rajasthan/pm_kisan_rajasthan.txt,Central,Agriculture,Farmer
+raw/rajasthan/rajasthan_social_security_pension.txt,State,Pension & Social Security,Any
+raw/seekho_kamao.txt,State,Employment & Skills,Unemployed
+raw/uttar_pradesh/agriculture_mechanization.txt,Central,Agriculture,Farmer
+raw/uttar_pradesh/ayushman_bharat_up.txt,Central,Health,Any
+raw/uttar_pradesh/kanya_sumangala.txt,State,Women & Child,Any
+raw/uttar_pradesh/krishak_durghatna.txt,State,Agriculture,Farmer
+raw/uttar_pradesh/nirashrit_mahila_pension.txt,State,Pension & Social Security,Any
+raw/uttar_pradesh/old_age_pension.txt,Central,Pension & Social Security,Any
+raw/uttar_pradesh/post_matric_obc.txt,State,Education,Student
+raw/uttar_pradesh/post_matric_sc.txt,State,Education,Student
+raw/uttar_pradesh/samuhik_vivah.txt,State,Marriage Assistance,Any
+raw/uttar_pradesh/yuva_udyami_vikas.txt,State,Business & Enterprise,Self-employed
+raw/uttarakhand/uk_atal_ayushman.txt,State,Health,Any
+raw/uttarakhand/uk_divyang_pension.txt,State,Pension & Social Security,Any
+raw/uttarakhand/uk_homestay_vikas_yojana.txt,State,Business & Enterprise,Self-employed
+raw/uttarakhand/uk_marriage_grant_sc_st_girls.txt,State,Marriage Assistance,Any
+raw/uttarakhand/uk_mukhyamantri_swarojgar_yojana.txt,State,Business & Enterprise,Self-employed
+raw/uttarakhand/uk_nanda_gaura.txt,State,Women & Child,Any
+raw/uttarakhand/uk_old_age_pension.txt,State,Pension & Social Security,Any
+raw/uttarakhand/uk_saur_swarojgar.txt,State,Business & Enterprise,Self-employed
+raw/uttarakhand/uk_veer_udhyami.txt,State,Business & Enterprise,Self-employed
+raw/uttarakhand/uk_widow_pension.txt,State,Pension & Social Security,Any

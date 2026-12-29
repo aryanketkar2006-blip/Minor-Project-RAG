@@ -8,7 +8,7 @@ from app import catalog, db, llm, rag, retrieval
 from app.config import get_settings
 from app.schemas import (
     ChatRequest, ChatResponse, RecommendRequest, RecommendResponse,
-    SchemeListResponse, SearchRequest, Source, StateCount,
+    FilterOptions, SchemeDetail, SchemeListResponse, SearchRequest, Source, StateCount,
 )
 
 logging.basicConfig(level=logging.INFO)
@@ -70,10 +70,12 @@ def states():
 
 
 @app.get("/v1/schemes", response_model=SchemeListResponse, dependencies=[Depends(require_api_key)])
-def schemes(state: str | None = None, q: str | None = None):
+def schemes(state: str | None = None, q: str | None = None, govt_type: str | None = None,
+            category: str | None = None, employment: str | None = None,
+            gender: str | None = None, max_income: float | None = None):
     """Scheme cards for the Browse page. Optional ?state=Haryana and ?q=pension."""
     try:
-        items = catalog.list_schemes(state, q)
+        items = catalog.list_schemes(state, q, govt_type, category, employment, gender, max_income)
     except psycopg.Error:
         log.exception("Database error")
         raise HTTPException(503, "Database unavailable")
@@ -89,3 +91,26 @@ def recommend(request: RecommendRequest):
         log.exception("Database error")
         raise HTTPException(503, "Database unavailable")
     return RecommendResponse(recommendations=recs)
+
+
+@app.get("/v1/schemes/{scheme_id}", response_model=SchemeDetail, dependencies=[Depends(require_api_key)])
+def scheme_detail(scheme_id: int):
+    """Full scheme for the detail page: card fields + sections + full text."""
+    try:
+        item = catalog.get_scheme(scheme_id)
+    except psycopg.Error:
+        log.exception("Database error")
+        raise HTTPException(503, "Database unavailable")
+    if item is None:
+        raise HTTPException(404, "Scheme not found")
+    return item
+
+
+@app.get("/v1/filters", response_model=FilterOptions, dependencies=[Depends(require_api_key)])
+def filters():
+    """Values for the Browse page dropdowns: states (with counts), categories, government types, employment."""
+    try:
+        return catalog.list_filters()
+    except psycopg.Error:
+        log.exception("Database error")
+        raise HTTPException(503, "Database unavailable")

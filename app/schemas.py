@@ -49,6 +49,9 @@ class SchemeCard(BaseModel):
     verified_on: str | None
     benefit: str   # one short line for the card
     summary: str   # two lines for the card
+    govt_type: str | None = None    # "Central" or "State"
+    category: str | None = None     # e.g. Agriculture, Education, Health, Women & Child ...
+    employment: str | None = None   # Farmer, Student, Unemployed, Worker, Self-employed or Any
 
 
 class SchemeListResponse(BaseModel):
@@ -73,7 +76,21 @@ class RecommendRequest(BaseModel):
 class Recommendation(SchemeCard):
     why: str  # short text from the scheme note that matched the profile
     match: Literal["profile", "state"]  # "state" = no close match, showing the state's schemes
+    # "likely" = every known rule passed; "check" = some rule is unknown or the profile lacks that field
+    eligibility: Literal["likely", "check"] = "check"
 
 
 class RecommendResponse(BaseModel):
     recommendations: list[Recommendation]
+
+
+class SchemeDetail(SchemeCard):
+    sections: dict[str, str]  # about, benefit, eligibility, documents, how_to_apply, related, faq (only those present)
+    full_text: str
+
+
+class FilterOptions(BaseModel):
+    states: list[StateCount]
+    categories: list[str]
+    govt_types: list[str]
+    employments: list[str]
