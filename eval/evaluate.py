@@ -16,7 +16,7 @@ def main() -> None:
     cases = [json.loads(line) for line in path.read_text().splitlines() if line.strip()]
     passed = 0
     for case in cases:
-        hits = retrieval.search(case["question"])
+        hits = retrieval.search(case["question"], state=case.get("state"))
         expected = case["expected_scheme"]
         ok = not hits if expected is None else any(h.scheme_name == expected for h in hits)
         passed += ok
