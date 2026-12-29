@@ -34,15 +34,29 @@ def shorten(text: str, n: int) -> str:
     return text[:n].rsplit(" ", 1)[0].rstrip(",;:") + "..."
 
 
+_SKIP_LINE = re.compile(
+    r"^\s*(source note|these are english notes|not an official|scheme\s*:|state\s*:|scheme type\s*:|"
+    r"implementing (department|agency)\s*:|last research checked|official )", re.IGNORECASE)
+
+
 def _summary(content: str) -> str:
-    for line in (content or "").splitlines():
-        line = line.strip()
-        if line and not line.lower().startswith(("source note", "benefit")):
+    secs = split_sections(content or "")
+    if secs.get("about"):
+        return shorten(secs["about"], 220)
+    lines = [ln.strip() for ln in (content or "").splitlines() if ln.strip()]
+    for i, line in enumerate(lines):
+        if not _SKIP_LINE.match(line) and not line.lower().startswith("benefit"):
+            # the first line of a note is only the title: prefer who the scheme is for
+            if i == 0 and secs.get("eligibility"):
+                return shorten("Who can get it: " + secs["eligibility"], 220)
             return shorten(line, 220)
     return shorten(content, 220)
 
 
 def _benefit(content: str) -> str:
+    sec = split_sections(content or "").get("benefit")
+    if sec:
+        return shorten(sec, 160)
     m = _BENEFIT.search(content or "")
     return shorten(m.group(1) if m else content, 160)
 
