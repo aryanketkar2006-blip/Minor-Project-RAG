@@ -77,7 +77,7 @@ def test_split_sections_other_layouts():
 
 def test_tags_cover_every_rule_file():
     tags = rules.load_tags()
-    assert len(tags) == 101
+    assert len(tags) == 111
     for k in rules.load_rules():
         assert k in tags
     assert rules.tags_for("raw/rajasthan/pm_kisan_rajasthan.txt")["govt_type"] == "Central"
