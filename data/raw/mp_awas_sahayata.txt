@@ -1,10 +1,42 @@
-SC/ST Awas Sahayata Yojana, Madhya Pradesh
-English notes compiled in December 2026. Not an official translation; confirm on the official portal.
+Awas Sahayata (Housing / Rent Allowance for Students) - Madhya Pradesh
 
-Who it is for: SC and ST students who study away from home, live in rented rooms and do not get a hostel.
+About
+Madhya Pradesh gives a monthly housing allowance to poor SC and ST college students who live in a rented room away from home. There are two versions, so check which one fits you:
+1. Aaws Bhatta Sahayata Yojana, of the Higher Education Department, for SC and ST college students in rented rooms.
+2. Aawaas Sahayata, of the Tribal Affairs Department (launched 2016), for ST students who study outside their hometown and do not get a government hostel seat.
+There is also a separate Awas Sahayata for 100% hearing and visually impaired ITI students under the Social Justice department.
 
-Benefit: A housing allowance of about Rs 1,000 to 2,000 per month, depending on the city (NOT CONFIRMED for the current year).
+Benefit
+- Aaws Bhatta Sahayata (Higher Education): Rs 1,000 to Rs 2,000 per month depending on the city, paid by DBT.
+- Aawaas Sahayata (Tribal Affairs): Rs 2,000 per month at a divisional headquarters, Rs 1,250 at a district headquarters and Rs 1,000 at a tehsil or block headquarters, as reported.
+- These amounts come from scheme information sites and are NOT CONFIRMED against an official order.
 
-Documents: Caste certificate, rent agreement or proof, admission details, bank details.
+Who can get it
+- A native of Madhya Pradesh belonging to SC or ST (for the ST scheme, ST only).
+- A regular college student living in rented accommodation away from the permanent home, and not in a government hostel.
+- Family income limit: under Rs 6 lakh is reported for the Higher Education scheme. The Tribal scheme follows the post matric scholarship income limit. NOT CONFIRMED.
 
-How to apply: apply online on MPTAAS or the portal named by your department.
+Who is not eligible
+- Students staying in a government hostel.
+- Students not in a regular course, or who live in their own home town.
+
+Documents
+- Samagra ID and Aadhaar card
+- Caste certificate and income certificate
+- Admission proof and college certificate
+- Rent agreement or rent-related papers
+- Bank passbook
+
+How to apply
+1. Apply online on the State Scholarship Portal 2.0 (hescholarship.mp.gov.in) for the Higher Education scheme, or on the MPTAAS portal of the Tribal Affairs Department for the ST scheme. The old scholarshipportal.mp.nic.in address no longer works.
+2. Choose Housing Assistance / Awas Sahayata, fill the college and room details and upload the documents.
+3. After checking, the money is paid to your bank account.
+
+Common questions in plain words
+Q: I am an ST student and stay in rent. Which scheme do I use?
+A: Check both with your college. The two have different departments and amounts.
+Q: Is there an offline form?
+A: No, application is fully online.
+
+Note
+English notes compiled in December 2026 from myScheme and scheme information sites. Not an official translation. Please confirm on the official portal.

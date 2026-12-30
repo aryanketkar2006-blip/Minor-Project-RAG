@@ -1,10 +1,43 @@
-Mukhyamantri Jan Kalyan Shiksha Protsahan Yojana, Madhya Pradesh
-English notes compiled in December 2026. Not an official translation; confirm on the official portal.
+Mukhyamantri Jan Kalyan (Shiksha Protsahan) Yojana - Madhya Pradesh
 
-Who it is for: Children of registered unorganised workers (Sambal) admitted to eligible higher education courses.
+About
+This scheme pays the higher education fees of children whose mother or father is registered as an unorganised worker (a Sambal card holder) with the Madhya Pradesh Labour Department. It has been implemented since the academic session 2018-19 by the Technical Education, Skill Development and Employment Department. It is also called MMJKY.
 
-Benefit: The government pays the approved course fees. Course and admission conditions apply.
+Benefit
+The state pays the approved tuition and admission fee of the student for eligible courses. Mess charges and caution money are not covered.
+Courses mentioned include engineering, medical, law and ITI, and others as listed.
+Rs 1 lakh or more of total support is mentioned on one site, but the exact limit depends on the course. NOT CONFIRMED.
+Renewal is needed every year.
 
-Documents: Sambal registration, Samagra ID, admission and fee details, marksheets.
+Who can get it
+- A student of a recognised institution in Madhya Pradesh in an eligible course.
+- The student's mother or father must be registered as an unorganised worker with the Labour Department.
+- One site says there is no minimum Class 12 percentage for this scheme. NOT CONFIRMED.
 
-How to apply: apply on the scholarship portal after admission.
+Who is not eligible
+- Students whose parents are not registered with the Labour Department.
+- Students in courses that are not on the approved list.
+
+Documents
+- Sambal card or worker registration number of the parent
+- Samagra ID and Aadhaar card
+- Class 12 or last exam marksheet
+- Admission proof and fee receipt
+- Bank passbook
+
+How to apply
+1. Register on the Medhavi Kalyan portal of the state, as given in current guidance. The old scholarshipportal.mp.nic.in links no longer work.
+2. Log in, choose Mukhyamantri Jan Kalyan (Shiksha Protsahan) Yojana, enter the parent's Sambal registration number and fill the course details.
+3. The institute and the department verify the form. Renew every year.
+Help desk number on a public scheme site: 0755-2660063. Please confirm before calling.
+
+Common questions in plain words
+Q: Is this the same as Mukhyamantri Medhavi Vidyarthi Yojana?
+A: No. Medhavi Vidyarthi is for meritorious students by marks. This one is for children of registered unorganised workers.
+Q: Does it cover hostel fees?
+A: No. Mess charges and caution money are outside this scheme.
+Q: What is the last date?
+A: NOT CONFIRMED. One site shows 30 November 2026. Check the portal.
+
+Note
+English notes compiled in December 2026 from myScheme, Buddy4Study and public sources. Not an official translation. Please confirm on the official portal.
