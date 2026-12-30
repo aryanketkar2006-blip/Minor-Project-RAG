@@ -1,10 +1,48 @@
-Kalyani (Widow) Pension Yojana, Madhya Pradesh
-English notes compiled in December 2026. Not an official translation; confirm on the official portal.
+Mukhyamantri Kalyani Pension Yojana (Samajik Suraksha Kalyani Pension) - Madhya Pradesh
 
-Who it is for: Widowed women (Kalyani) of Madhya Pradesh who do not receive a family pension. Other conditions apply.
+About
+In this scheme "Kalyani" means a widow. Madhya Pradesh gives a monthly pension to widowed women living in the state. It started in 2018 and is run by the Social Justice and Disabilities Welfare Department. Applications are open all year through the social security portal and local offices.
 
-Benefit: Rs 600 per month.
+Benefit
+Rs 600 per month, paid by direct bank transfer (DBT) into the woman's bank account.
+The pension amount was reported unchanged in 2026.
 
-Documents: Husband's death certificate, age proof, Samagra ID, bank account.
+Who can get it
+- A widow who is a native of Madhya Pradesh.
+- Age 18 years or above. There is no upper age limit.
+- The applicant should not be an income tax payer.
+- She must have a Samagra ID.
+- Whether the family must be BPL for this particular scheme is NOT CONFIRMED. Sources for this scheme list age, widowhood and residence as the main conditions.
 
-How to apply: apply at the Gram Panchayat or urban local body.
+Who is not eligible
+- A woman who is not a widow.
+- A woman who does not live in Madhya Pradesh.
+- Whether a government employee can take this pension is NOT CONFIRMED.
+
+Documents
+- Death certificate of the husband
+- Aadhaar card
+- Samagra ID (9 digit)
+- Bank passbook with account number and IFSC code
+- Photograph
+- Mobile number
+
+How to apply
+1. Go to socialsecurity.mp.gov.in, choose Mukhyamantri Kalyani Pension Yojana and apply with the Samagra ID. Or go to the Gram Panchayat, ward office or Nagar Palika.
+2. Fill the bank details and upload the documents.
+3. A decision is reported to take about 15 working days. After approval the pension comes monthly.
+
+Common questions in plain words
+Q: Who is a Kalyani?
+A: A widowed woman of Madhya Pradesh.
+Q: How much do I get?
+A: Rs 600 per month.
+Q: Do I need to be BPL?
+A: NOT CONFIRMED for this scheme. Ask at your Gram Panchayat or Nagar Palika. The central widow pension (IGNWPS) is for BPL widows aged 40 to 79 and is a different scheme.
+Q: Can I get Kalyani pension and another pension together?
+A: NOT CONFIRMED. MP has three widow pension schemes. Ask the district Social Justice office which one you qualify for.
+Q: I want to remarry. Is there any help?
+A: Yes, see the Mukhyamantri Kalyani Vivah Sahayata Yojana, which gives Rs 2 lakh once.
+
+Note
+English notes compiled in December 2026 from myScheme and public scheme portals. Not an official translation. Please confirm on socialsecurity.mp.gov.in.

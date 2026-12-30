@@ -1,10 +1,45 @@
-Disability Pension (Divyang Pension), Madhya Pradesh
-English notes compiled in December 2026. Not an official translation; confirm on the official portal.
+Disability Pension (Divyang / Nishakt Pension) - Madhya Pradesh
 
-Who it is for: Persons with disabilities who meet the disability, age and income conditions.
+About
+Madhya Pradesh gives a monthly pension to persons with disabilities through the Social Justice and Disabilities Welfare Department. It is paid together with the central Indira Gandhi National Disability Pension Scheme (IGNDPS), which started on 1 April 2009. Applications run on the state social security portal with the Samagra ID.
 
-Benefit: Rs 600 per month.
+Benefit
+Rs 600 per month by direct bank transfer (DBT). Reports describe it as Rs 300 from the central government plus Rs 300 from the state.
+It is often paid every three months (Rs 1,800 per quarter).
+For people aged 80 and above, one site says Rs 800 per month. NOT CONFIRMED.
 
-Documents: Disability certificate, Samagra ID, bank account.
+Who can get it
+- A resident of Madhya Pradesh aged 18 years or above with a disability.
+- Disability level: NOT CONFIRMED. The state scheme is described as 40% or more disability. The central IGNDPS rule is 80% or more. Many sites say 40% or more is enough for MP. Ask the district office which rule applies to you.
+- BPL family: the central scheme needs it. One website says BPL is required for MP also. NOT CONFIRMED.
+- All disability categories under the RPwD Act 2016 are covered, as listed on one site.
+- Samagra ID is needed.
 
-How to apply: apply at the Gram Panchayat or urban local body.
+Who is not eligible
+- A person with a lower percentage of disability than the scheme asks for.
+- A person who is not a resident of Madhya Pradesh.
+
+Documents
+- Disability certificate (or UDID card from swavlambancard.gov.in)
+- Aadhaar card
+- Samagra ID (9 digit)
+- BPL card, if asked
+- Bank passbook
+- Age proof and photograph
+
+How to apply
+1. Go to socialsecurity.mp.gov.in, choose the disability pension and apply with your Samagra ID. Or go to your Gram Panchayat or Nagar Palika office.
+2. Fill the personal and disability details and upload the documents.
+3. After checking, the pension is credited to the bank account.
+The department helpline given on a public site is 0755-2556916. Please confirm before calling.
+
+Common questions in plain words
+Q: How much disability do I need?
+A: Often stated as 40% or more for MP. The central rule says 80% or more. NOT CONFIRMED, ask the district office.
+Q: How much is the pension?
+A: Rs 600 per month.
+Q: Is there a separate help for disabled couples who marry?
+A: Yes, see the Divyang Vivah Protsahan Yojana.
+
+Note
+English notes compiled in December 2026 from myScheme and public information sites. Not an official translation. Please confirm on the official portal.

@@ -1,10 +1,46 @@
-Old Age Pension (Vridhavastha Pension), Madhya Pradesh
-English notes compiled in December 2026. Not an official translation; confirm on the official portal.
+Samagra Samajik Suraksha Old Age Pension (Vridhavastha Pension) - Madhya Pradesh
 
-Who it is for: Senior citizens of 60 years and above from below-poverty-line families. National pension rules were revised in October 2026; confirm the current conditions.
+About
+This is the old age pension of the Madhya Pradesh Social Justice and Disabilities Welfare Department. It gives a monthly pension to poor elderly people. In MP it is given together with the central Indira Gandhi National Old Age Pension Scheme (IGNOAPS). Applications and payments run through the state social security portal and the Samagra ID.
 
-Benefit: Rs 600 per month.
+Benefit
+Rs 600 per month is the amount reported for 2026, paid by direct bank transfer (DBT). It is often paid every three months (Rs 1,800 per quarter).
+How the Rs 600 is made up (central share plus state top-up) is not stated clearly in sources. One website says the state pays Rs 300. NOT CONFIRMED.
+For people aged 80 and above: NOT CONFIRMED. One site says Rs 800 per month. Another says the amount is the same Rs 600.
+Residents of old age homes recognised by the department also get Rs 600 per month under a separate scheme.
 
-Documents: Age proof, BPL proof, Samagra ID, bank account.
+Who can get it
+- A resident of Madhya Pradesh aged 60 years or above.
+- The family must be below the poverty line (BPL).
+- The person must have a Samagra ID, with e-KYC done.
 
-How to apply: apply at the Gram Panchayat or urban local body.
+Who is not eligible
+- Anyone below 60.
+- A person whose family is not BPL.
+- A person who does not live in Madhya Pradesh.
+
+Documents
+- Aadhaar card
+- BPL card
+- Samagra ID (9 digit)
+- Age proof
+- Bank passbook
+- Photograph
+
+How to apply
+1. Apply online at socialsecurity.mp.gov.in using your Samagra ID, or go to your Gram Panchayat, ward office or Nagar Palika and ask them to submit the form.
+2. Upload the documents. The case is checked by the local body and the department. A decision is reported to take about 15 working days.
+3. After approval the pension comes to your bank account.
+
+Common questions in plain words
+Q: At what age can I get the pension?
+A: From 60 years.
+Q: I am 62 but not BPL. Can I get it?
+A: Not under this scheme. It needs a BPL family.
+Q: How much per month?
+A: Rs 600 per month is reported for 2026.
+Q: My pension stopped. What should I do?
+A: Check that Samagra e-KYC and Aadhaar-bank linking are done. Then give a complaint at socialsecurity.mp.gov.in or at the district Social Justice office.
+
+Note
+English notes compiled in December 2026 from myScheme and MP social security portal information. Not an official translation. Please confirm the amount on the official portal.
