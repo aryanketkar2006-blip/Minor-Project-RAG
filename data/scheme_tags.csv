@@ -100,3 +100,13 @@ raw/uttarakhand/uk_old_age_pension.txt,State,Pension & Social Security,Any
 raw/uttarakhand/uk_saur_swarojgar.txt,State,Business & Enterprise,Self-employed
 raw/uttarakhand/uk_veer_udhyami.txt,State,Business & Enterprise,Self-employed
 raw/uttarakhand/uk_widow_pension.txt,State,Pension & Social Security,Any
+raw/pm_kisan.txt,Central,Agriculture,Farmer
+raw/pm_fasal_bima.txt,Central,Agriculture,Farmer
+raw/mp_kisan_credit_card.txt,Central,Agriculture,Farmer
+raw/mp_krishak_mitra_solar_pump.txt,State,Agriculture,Farmer
+raw/mp_krishi_yantra_anudan.txt,State,Agriculture,Farmer
+raw/mp_bhavantar_soybean.txt,State,Agriculture,Farmer
+raw/mp_shri_anna_protsahan.txt,State,Agriculture,Farmer
+raw/mp_soil_health_card.txt,Central,Agriculture,Farmer
+raw/mp_pmay_gramin.txt,Central,Housing,Any
+raw/mp_pm_ujjwala.txt,Central,Women & Child,Any
