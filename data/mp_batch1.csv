@@ -1,6 +1,4 @@
 file,scheme_name,title,source_url,verified_on
-raw/pm_kisan.txt,PM-KISAN,PM-KISAN (Madhya Pradesh),https://pmkisan.gov.in/,
-raw/pm_fasal_bima.txt,PM Fasal Bima Yojana,PM Fasal Bima Yojana (Madhya Pradesh),https://pmfby.gov.in/,
 raw/mp_kisan_credit_card.txt,Kisan Credit Card,Kisan Credit Card (Madhya Pradesh),https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2238004,
 raw/mp_krishak_mitra_solar_pump.txt,PM Krishak Mitra Surya Yojana (PM-KUSUM solar pump),PM Krishak Mitra Surya Yojana (PM-KUSUM solar pump) (Madhya Pradesh),https://cmsolarpump.mp.gov.in/,
 raw/mp_krishi_yantra_anudan.txt,e-Krishi Yantra Anudan Yojana,e-Krishi Yantra Anudan Yojana (Madhya Pradesh),https://farmer.mpdage.org/,
