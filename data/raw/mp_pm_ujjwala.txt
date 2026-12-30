@@ -1,10 +1,41 @@
-PM Ujjwala Yojana, Madhya Pradesh
-English notes compiled in December 2026. Not an official translation; confirm on the official portal.
+Pradhan Mantri Ujjwala Yojana (PMUY) - Madhya Pradesh
 
-Who it is for: an adult woman from a poor household that has no LPG connection.
+About
+PMUY gives a free LPG gas connection to adult women from poor households so they can cook on clean fuel instead of wood or coal. It was launched in May 2016 and is run by the Ministry of Petroleum with the gas companies (Indane, Bharat Gas, HP Gas). It works the same in Madhya Pradesh.
 
-Benefit: Deposit-free LPG connection with free first refill and stove. Refill subsidy rules have changed, so check the current amount and yearly limit.
+Benefit
+- A deposit-free LPG connection in the name of an adult woman, with no installation charge. It includes the cylinder, regulator, safety hose and gas booklet.
+- The first refill and a stove (hotplate) are free under Ujjwala 2.0.
+- Government assistance for the connection is reported as Rs 1,600 on most pages and Rs 2,050 on one state page. NOT CONFIRMED which is current.
+- Subsidy of Rs 300 per 14.2 kg cylinder by bank transfer. It was for 9 refills a year in 2025-26. A Business Today report of June 2026 says the number of subsidised refills was cut from 9 to 4. NOT CONFIRMED, check with your distributor.
 
-Documents: KYC form, identity and address proof, bank details and deprivation declaration.
+Who can get it
+- An adult woman (18 years or above) from a poor household.
+- The household must not already have an LPG connection.
+- The family should be identified through SECC 2011 or another eligible category such as ration card holders of listed groups.
 
-How to apply: apply at an LPG distributor or on pmuy.gov.in.
+Who is not eligible
+- A household that already has a regular LPG connection. A regular non-PMUY connection does not get the PMUY subsidy.
+- Families where a member earns more than Rs 10,000 per month, owns 5 acres or more of irrigated land for two or more seasons, or pays income tax, under a 2023 standard procedure for new connections. Please confirm the current list.
+
+Documents
+- Application (KYC) form with a deprivation declaration
+- Aadhaar card
+- Ration card, BPL proof or SECC details
+- Bank account details for the subsidy
+- Passport size photo
+- Self-declaration for migrant families
+
+How to apply
+1. Take the KYC form from your nearest LPG distributor or download it from pmuy.gov.in.
+2. Fill it, attach the documents and submit it to the distributor.
+3. After verification, the connection is issued in the woman's name.
+
+Common questions in plain words
+Q: Is the connection really free?
+A: Yes, the connection, first refill and stove are free for eligible women. Later refills are paid by you, with a Rs 300 subsidy credited to your bank account.
+Q: Can a man get it?
+A: No. The connection is in the name of an adult woman.
+
+Note
+English notes compiled in December 2026 from PMUY, PIB and news sources. Not an official translation. Please confirm with your LPG distributor.

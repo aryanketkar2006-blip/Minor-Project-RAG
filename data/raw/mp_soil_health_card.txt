@@ -1,10 +1,39 @@
-Soil Health Card Scheme, Madhya Pradesh
-English notes compiled in December 2026. Not an official translation; confirm on the official portal.
+Soil Health Card Scheme - Madhya Pradesh
 
-Who it is for: farmers with cultivable land.
+About
+The Soil Health Card is a government report on the nutrients in your field's soil, with advice on how much fertiliser to use. It started in 2015 and is free. It works in Madhya Pradesh through the agriculture department. The card helps a farmer avoid too much or too little fertiliser and save money.
 
-Benefit: Free soil testing and a card with nutrient status and fertiliser advice.
+Benefit
+- A free soil test for your field and a card with the test results and fertiliser advice.
+- The card shows 12 parameters, such as nitrogen, phosphorus, potassium, sulphur, zinc, iron, copper, boron and others.
+- Soil sample collection and testing under the scheme is free. A private lab may charge its own fee.
+- You can download the card at soilhealth.dac.gov.in with your mobile number or the sample number.
 
-Documents: farmer identity and land details.
+Who can get it
+- Any farmer in India, including farmers of Madhya Pradesh. The scheme covers all farmers.
+- The field should be mapped. Samples are collected and the land is geo-tagged.
 
-How to apply: contact the local or district agriculture office for soil sampling.
+Who is not eligible
+- There is no real restriction. Fields without a land record or farmers who are not cultivating may be skipped.
+
+Documents
+- Aadhaar card
+- Land record (khasra / khatauni / patta)
+- Mobile number
+
+How to apply
+1. Contact your village agriculture extension officer or the nearest agriculture office.
+2. Give your land details and mobile number. Staff collect the soil sample from your field.
+3. After the test, you get the card. You can also search and download it online.
+Tip: give the sample about two months before sowing.
+
+Common questions in plain words
+Q: Is it free?
+A: Yes, the card and the sample testing are free under the scheme.
+Q: How often will my field be tested?
+A: NOT CONFIRMED. Newer pages say every two years. An older Government of India factsheet says once in three years.
+Q: I cannot find my card online.
+A: Ask the person who took the sample for the mobile number used in the app.
+
+Note
+English notes compiled in December 2026 from PIB, myScheme and news sources. Not an official translation. Please confirm with your agriculture office.

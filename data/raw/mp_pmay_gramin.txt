@@ -1,10 +1,43 @@
-PM Awas Yojana - Gramin, Madhya Pradesh
-English notes compiled in December 2026. Not an official translation; confirm on the official portal.
+Pradhan Mantri Awas Yojana - Gramin (PMAY-G) - Madhya Pradesh
 
-Who it is for: eligible rural households without a proper house, identified by survey lists and checked by the Gram Sabha. Exclusion rules apply.
+About
+PMAY-G helps poor rural families build a pucca house. It replaced the older Indira Awas Yojana in 2016. In Madhya Pradesh it works through the Gram Panchayat and the rural development department. Families are not chosen by their own application. They are chosen from a list.
 
-Benefit: Rs 1.20 lakh in plain areas to build a house, plus Rs 12,000 for a toilet through Swachh Bharat Mission.
+Benefit
+- Rs 1.20 lakh for a house in plain areas such as Madhya Pradesh.
+- Rs 12,000 extra for a toilet under the Swachh Bharat Mission (Gramin).
+- 90 days of MGNREGA wages for the labour on the house.
+- Money comes in instalments by bank transfer as the work reaches set stages.
+- The scheme was extended to 2028-29 with a national target of 4.95 crore rural homes, as reported.
 
-Documents: Aadhaar, bank details and household details.
+Who can get it
+- A rural family without a pucca house, such as one living in a kutcha house.
+- The family must be on the PMAY-G list: the SECC 2011 data or the Awaas+ survey, checked by the Gram Sabha.
+- Priority goes to SC/ST families, freed bonded labourers, families with a disabled member, minorities and widows.
 
-How to apply: contact the Gram Panchayat; selection is from the survey list, not by direct application.
+Who is not eligible
+- A family that already owns a pucca house. The detailed exclusion list is set by the Rural Development ministry, so confirm with the Gram Panchayat.
+- A family that is not on the list and not added through the Awaas+ survey.
+
+Documents
+- Aadhaar card of family members
+- Aadhaar-linked bank passbook
+- SECC or Awaas+ reference
+- MGNREGA job card
+- Caste certificate for SC/ST
+
+How to apply
+1. Check if your name is on the list at pmayg.nic.in or rhreporting.nic.in by state, district, block and Gram Panchayat.
+2. If your name is missing, ask your Gram Panchayat or Janpad Panchayat about the Awaas+ self-survey, which was made to add left-out families.
+3. If you are on the list, the Gram Sabha confirms you, the house is sanctioned and the money comes in instalments.
+
+Common questions in plain words
+Q: How much money will I get?
+A: Rs 1.20 lakh in Madhya Pradesh, plus Rs 12,000 for a toilet.
+Q: Can I apply directly?
+A: Mostly no. Selection is from the list. Ask about Awaas+ if you were missed.
+Q: Does the state add to the Rs 1.20 lakh?
+A: NOT CONFIRMED. The Centre and State share the cost 60:40 in plain areas.
+
+Note
+English notes compiled in December 2026 from PIB and news sources. Not an official translation. Please confirm with your Gram Panchayat.

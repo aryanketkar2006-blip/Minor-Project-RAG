@@ -1,10 +1,43 @@
-e-Krishi Yantra Anudan Yojana, Madhya Pradesh
-English notes compiled in December 2026. Not an official translation; confirm on the official portal.
+Krishi Yantra Anudan Yojana (Farm Machinery Subsidy) - Madhya Pradesh
 
-Who it is for: Madhya Pradesh farmers buying listed farm implements. Some implements need a tractor registration.
+About
+The Madhya Pradesh agriculture department gives a subsidy on farm machines such as tractors, rotavators, seed drills, power weeders, balers, mulchers and happy seeders. It was earlier known as the Kisan Anudan Yojana. Farmers apply online in short application windows and winners are picked by lottery.
 
-Benefit: Subsidy on farm implements. The rate depends on the implement and farmer category (NOT CONFIRMED here).
+Benefit
+- 40% subsidy (up to Rs 1.5 lakh) for general farmers, and 50% subsidy (up to Rs 2 lakh) for SC/ST, women and small and marginal farmers, as reported on scheme information sites. NOT CONFIRMED against an official order.
+- Power weeder: up to Rs 60,000 subsidy was reported.
+- The subsidy comes by direct bank transfer (DBT) after the machine purchase is checked.
 
-Documents: Farmer ID, Aadhaar, bank passbook, land record (B-1), demand draft for the security deposit, caste certificate for SC/ST.
+Who can get it
+- A farmer of Madhya Pradesh with a valid Farmer ID.
+- Farmers who are registered on the portal. If you are not registered, register first at an MP Online kiosk or a CSC.
+- For tractor-driven machines a tractor registration card is needed.
+- One site says a farmer should not have taken a tractor subsidy in the past 5 years. NOT CONFIRMED.
 
-How to apply: apply on the MP e-Krishi Yantra portal within the announced window; selection may be by lottery.
+Who is not eligible
+- A farmer without a Farmer ID. The application cannot be submitted without it.
+- Anyone who buys from a dealer not on the approved list.
+
+Documents
+- Aadhaar card and Samagra ID
+- Farmer ID
+- Land record
+- Bank passbook
+- Caste certificate for SC/ST claim
+- Tractor registration card for tractor-driven equipment
+- Dealer invoice and receipt to upload after purchase
+
+How to apply
+1. Apply on the e-Krishi Yantra Anudan portal when a window opens. Windows in 2026 were reported for 29 July to 4 August and 3 to 13 October. The portal web address appears as farmer.mpdage.mp.gov.in on one site and dbt.mpdage.org on another. NOT CONFIRMED, check which one is live.
+2. Choose the machine and category. A lottery picks the farmers.
+3. If you are selected, buy the machine from an approved dealer and upload the receipt on the portal.
+4. After checking, the subsidy goes to your bank account.
+
+Common questions in plain words
+Q: Is the application open now?
+A: NOT CONFIRMED. The portal opens only for short periods. Check the portal or your agriculture office.
+Q: Does everyone who applies get the subsidy?
+A: No. Selection is by lottery.
+
+Note
+English notes compiled in December 2026 from news and scheme information sites. Not an official translation. Please confirm amounts and dates on the official portal.

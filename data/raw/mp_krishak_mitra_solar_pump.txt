@@ -1,10 +1,41 @@
-PM Krishak Mitra Surya Yojana (PM-KUSUM solar pump), Madhya Pradesh
-English notes compiled in December 2026. Not an official translation; confirm on the official portal.
+PM Krishak Mitra Surya Yojana (Solar Pump) - Madhya Pradesh
 
-Who it is for: Madhya Pradesh farmers; priority to those with no electricity connection or a temporary pump connection.
+About
+This Madhya Pradesh scheme gives solar irrigation pumps to farmers with a big subsidy. It was earlier called the Mukhyamantri Solar Pump Yojana and was renamed PM Krishak Mitra Surya Yojana after a cabinet decision. It runs on the lines of the central PM-KUSUM scheme (Component B).
 
-Benefit: Subsidy on a solar irrigation pump, reported as up to 90%. The exact share depends on pump size and current rules (NOT CONFIRMED on an official page).
+Benefit
+- Up to 90% subsidy on a solar pump. On a 7.5 HP pump the farmer pays only about 10% and the rest is subsidy, as reported.
+- A November 2025 cabinet change gave the 90% subsidy to farmers with temporary electricity pump connections. They can also upgrade from 3 HP to 5 HP or from 5 HP to 7.5 HP.
+- The solar pump saves electricity and diesel cost and allows daytime irrigation.
+- Exact farmer payment in rupees: NOT CONFIRMED. One report says a 7.5 HP pump at about Rs 41,000, but this was not found on an official page.
+- Split between the Centre, the State and the farmer: NOT CONFIRMED. The central PM-KUSUM pattern is 60% subsidy (Centre and State together), 30% loan and 10% farmer. Another report for MP says 50% Centre, 40% State and 10% farmer.
 
-Documents: Aadhaar, land record, bank details and mobile number.
+Who can get it
+- A farmer of Madhya Pradesh who owns agricultural land.
+- In the first phase, farmers with no electricity connection or a temporary connection (3 HP or 5 HP). Later phases may include farmers with permanent connections. NOT CONFIRMED.
+- The farmer should not be a defaulter of a bank loan (a PM-KUSUM condition).
 
-How to apply: apply on cmsolarpump.mp.gov.in when registration is open.
+Who is not eligible
+- Farmers who do not have land in their name or a valid right to farm it.
+- Farmers who are outside the phase that is currently open.
+
+Documents
+- Aadhaar card and Samagra ID
+- Land record (khasra / B1)
+- Bank passbook
+- Electricity connection details, if any
+- Photograph and mobile number
+
+How to apply
+1. Apply online at cmsolarpump.mp.gov.in. A registration amount of Rs 5,000 is reported on one site. NOT CONFIRMED.
+2. After you are selected, deposit the rest of your share within 20 days (by DD or online) in the name of Madhya Pradesh Urja Vikas Nigam.
+3. The pump is installed within about 120 days after payment, as reported.
+
+Common questions in plain words
+Q: Is this the same as Mukhyamantri Krishak Mitra Yojana?
+A: No. That is a separate scheme for a permanent electricity connection for a farm pump. This note is about solar pumps.
+Q: Is there a last date?
+A: Not found. Ask the Madhya Pradesh Urja Vikas Nigam or your discom office.
+
+Note
+English notes compiled in December 2026 from news and scheme information sites. Not an official translation. Please confirm on cmsolarpump.mp.gov.in.

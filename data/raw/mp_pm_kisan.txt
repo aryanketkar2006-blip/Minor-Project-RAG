@@ -1,0 +1,44 @@
+PM-KISAN (Pradhan Mantri Kisan Samman Nidhi) - Madhya Pradesh farmers
+
+About
+PM-KISAN is a central government scheme that gives income support to farmer families who own cultivable land. It started on 24 February 2019 and is paid by the Ministry of Agriculture. Farmers of Madhya Pradesh get it in the same way as farmers of other states. Madhya Pradesh also has its own separate farmer scheme, the Mukhyamantri Kisan Kalyan Yojana (see its own note).
+
+Benefit
+Rs 6,000 per year per eligible farmer family, paid in three instalments of Rs 2,000 each, one every four months (April to July, August to November, December to March). The money goes by direct bank transfer (DBT) to an Aadhaar-linked bank account.
+Reports say the 22nd instalment was released on 13 March 2026 and the 23rd on 20 June 2026.
+
+Who can get it
+- A farmer family that holds cultivable land in its name. For this scheme a family means husband, wife and minor children.
+- Land records are the main proof.
+- The farmer must complete eKYC.
+
+Who is not eligible
+- Institutional land holders.
+- Families with higher-income members, such as income tax payers, serving or retired government officers (except the lowest grades), and holders of constitutional posts.
+- Professionals such as registered doctors, engineers, lawyers, chartered accountants and architects.
+The exact exclusion list is on the PM-KISAN portal. Please check it there.
+
+Documents
+- Aadhaar card
+- Bank passbook with an Aadhaar-linked account
+- Land record (khasra / khatauni / B1)
+- Mobile number linked with Aadhaar
+- Farmer ID, if your state asks for it (a Farmer ID requirement was reported in 2026)
+
+How to apply
+1. New farmers register on pmkisan.gov.in (Farmers Corner) or at a Common Service Centre (CSC), or through the state agriculture department. The state government verifies the land records.
+2. Complete eKYC. OTP-based eKYC works on the PM-KISAN portal or app. Biometric eKYC is done at a CSC.
+3. Check your status on the portal with your registration number or Aadhaar.
+
+Common questions in plain words
+Q: Why did my instalment stop?
+A: The usual reasons are eKYC not done, bank account not linked with Aadhaar, or land record problems. Fix these and ask your Patwari or agriculture office.
+Q: Is eKYC compulsory?
+A: Yes. The portal says eKYC is mandatory for registered farmers.
+Q: Can both husband and wife each get Rs 6,000?
+A: No. The benefit is for the family, not each person.
+Q: Is the CSC fee a government charge?
+A: NOT CONFIRMED. One website says CSCs may charge a small fee for biometric eKYC. Ask at the CSC.
+
+Note
+English notes compiled in December 2026 from the PM-KISAN portal and news reports. Not an official translation. Please confirm on pmkisan.gov.in.

@@ -1,10 +1,39 @@
-Bhavantar Bhugtan Yojana (Soybean), Madhya Pradesh
-English notes compiled in December 2026. Not an official translation; confirm on the official portal.
+Bhavantar Bhugtan Yojana (Soybean Price Deficit Payment) - Madhya Pradesh
 
-Who it is for: Madhya Pradesh soybean farmers who registered on the e-Uparjan portal and sell in notified mandis.
+About
+Bhavantar Bhugtan Yojana pays a farmer the gap between the Minimum Support Price (MSP) and the market price when soybean sells below MSP. The state does not buy the crop. It pays the difference by bank transfer. It was first started in 2017, was dropped, and was brought back in 2025. The Kharif 2026 season was approved by the cabinet on 15 October 2026 under the central PM-AASHA Price Deficiency Payment Scheme.
 
-Benefit: For Kharif 2026, pays the price difference linked to the support price of Rs 5,708 per quintal and a model rate. Registration closed on 24 October 2026. The sale period is 22 October 2026 to 15 January 2027.
+Benefit
+- The difference between the MSP and the model or market rate, paid by direct bank transfer (DBT).
+- MSP: Rs 5,328 per quintal was reported for the 2025 soybean season. One report said Rs 5,238. The MSP for Kharif 2026 is NOT CONFIRMED here, check the notification.
+- For the 2025 season, Rs 810 crore was paid to about 3.77 lakh soybean farmers on 28 December, as reported by PTI.
 
-Documents: Aadhaar, bank details and land record.
+Who can get it
+- A farmer of Madhya Pradesh who grew soybean and registered on the e-Uparjan portal in time.
+- The crop must be sold in an eligible mandi during the notified sale period.
 
-How to apply: registration for this season is closed; watch the portal for the next season.
+Who is not eligible
+- Farmers who did not register before the closing date.
+- Farmers who sell outside the notified period or at an unlisted place.
+
+Documents
+- Aadhaar card or Samagra ID
+- Land record (khasra / B1) and sowing details
+- Bank account number and IFSC code (needed at registration)
+- Mobile number
+
+How to apply
+1. Register on the e-Uparjan portal. For Kharif 2026, registration ran from 3 to 17 October 2026. A kiosk, CSC or cyber cafe can charge up to Rs 50 per registration.
+2. Sell soybean in the mandi in the eligible period.
+3. After the model price is set, the price difference is sent to your registered bank account.
+
+Common questions in plain words
+Q: Can I still register for Kharif 2026?
+A: The announced window closed on 17 October 2026. Whether it was reopened is NOT CONFIRMED. Ask your Mandi or agriculture office.
+Q: Is paddy covered?
+A: The Chief Minister announced on 2 July 2026 that paddy will be brought under Bhavantar. Details are NOT CONFIRMED.
+Q: Why did payments feel slow in the past?
+A: Earlier versions of the scheme had delays and registration problems, as news reports said.
+
+Note
+English notes compiled in December 2026 from news reports and cabinet releases. Not an official translation. Please confirm on the e-Uparjan portal.
