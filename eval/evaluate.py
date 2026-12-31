@@ -13,7 +13,7 @@ from app import retrieval
 
 def main() -> None:
     path = Path(sys.argv[1] if len(sys.argv) > 1 else "eval/questions.jsonl")
-    cases = [json.loads(line) for line in path.read_text().splitlines() if line.strip()]
+    cases = [json.loads(line) for line in path.read_text(encoding='utf-8').splitlines() if line.strip()]
     passed = 0
     for case in cases:
         hits = retrieval.search(case["question"], state=case.get("state"))
