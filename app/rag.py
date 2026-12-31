@@ -80,7 +80,7 @@ def apply_citations(answer: str, chunks: list) -> tuple[str, list[Source]]:
 def clean_answer(text: str) -> str:
     """Plain text for the website: no markdown signs, no [n] markers (sources are listed separately)."""
     text = re.sub(r"(?im)^[ \t]*\**answer language\**:?[ \t]*\**[A-Za-z]+\**[ \t]*", "", text)  # leaked prompt line
-    text = re.sub(r"(?m)^[ \t]*\*\*([^*\n]+?)\*\*[ \t]*:?[ \t]*$", lambda m: m.group(1).rstrip(" :") + ":", text)  # bold-only line -> "Title:"
+    text = re.sub(r"(?m)^[ \t]*\*\*([^*\n]+?)\*\*[ \t]*:?[ \t]*$", lambda m: (lambda sentence_end: sentence_end if sentence_end.endswith((".", "\u0964", "?", "!")) else sentence_end + ":")(m.group(1).rstrip(" :")), text)  # bold-only line -> "Title:"
     text = re.sub(r"\*\*(.+?)\*\*|__(.+?)__", lambda m: m.group(1) or m.group(2), text, flags=re.S)
     text = text.replace("`", "")
     text = re.sub(r"(?m)^[ \t]*#{1,6}[ \t]*", "", text)  # "## Heading" -> "Heading"
