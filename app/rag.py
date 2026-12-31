@@ -77,6 +77,20 @@ def apply_citations(answer: str, chunks: list) -> tuple[str, list[Source]]:
     return text, [to_source(i, chunks[n - 1]) for i, n in enumerate(order, start=1)]
 
 
+def clean_answer(text: str) -> str:
+    """Plain text for the website: no markdown signs, no [n] markers (sources are listed separately)."""
+    text = re.sub(r"(?m)^[ \t]*\*\*([^*\n]+?)\*\*[ \t]*:?[ \t]*$", r"\1:", text)  # bold-only line -> "Title:"
+    text = re.sub(r"\*\*(.+?)\*\*|__(.+?)__", lambda m: m.group(1) or m.group(2), text, flags=re.S)
+    text = text.replace("`", "")
+    text = re.sub(r"(?m)^[ \t]*#{1,6}[ \t]*", "", text)  # "## Heading" -> "Heading"
+    text = re.sub(r"(?m)^([ \t]*)[*\u2022][ \t]+", r"\1- ", text)  # "* item" -> "- item"
+    text = CITATION.sub("", text)
+    text = re.sub(r"[ \t]+([.,;:])", r"\1", text)
+    text = re.sub(r"[ \t]{2,}", " ", text)
+    text = re.sub(r"\n{3,}", "\n\n", text)
+    return text.strip()
+
+
 def _not_found(language: str = "en") -> ChatResponse:
     text = prompts.NOT_FOUND_BY_LANGUAGE.get(language, prompts.NOT_FOUND)
     return ChatResponse(answer=text, sources=[], grounded=False)
@@ -107,4 +121,4 @@ def answer(request: ChatRequest) -> ChatResponse:
     # An answer with no valid citation cannot be trusted as sourced.
     if not sources:
         return _not_found(language)
-    return ChatResponse(answer=text, sources=sources, grounded=True)
+    return ChatResponse(answer=clean_answer(text), sources=sources, grounded=True)
