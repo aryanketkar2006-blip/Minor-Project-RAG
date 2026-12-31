@@ -155,4 +155,10 @@ def answer(request: ChatRequest) -> ChatResponse:
     # An answer with no valid citation cannot be trusted as sourced.
     if not sources:
         return _not_found(language)
-    return ChatResponse(answer=clean_answer(text), sources=sources, grounded=True)
+    seen_cards, unique = set(), []
+    for s in sources:  # the [n] markers are gone from the answer, so chunks of one scheme can share a card
+        key = (s.scheme_name, s.state)
+        if key not in seen_cards:
+            seen_cards.add(key)
+            unique.append(s.model_copy(update={"id": len(unique) + 1}))
+    return ChatResponse(answer=clean_answer(text), sources=unique, grounded=True)
