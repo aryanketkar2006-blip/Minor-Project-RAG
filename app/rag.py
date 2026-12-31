@@ -26,7 +26,7 @@ NON_LATIN = re.compile(r"[^\x00-\u024F\u2000-\u206F\u20A0-\u20CF]")
 
 
 def detect_language(text: str, requested: str) -> str:
-    if requested != "auto":
+    if requested not in ("auto", "en"):  # "en" is the website default, so the question's script decides
         return requested
     for code, pattern in SCRIPTS.items():
         if pattern.search(text):
