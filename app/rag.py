@@ -85,6 +85,7 @@ def clean_answer(text: str) -> str:
     text = text.replace("`", "")
     text = re.sub(r"(?m)^[ \t]*#{1,6}[ \t]*", "", text)  # "## Heading" -> "Heading"
     text = re.sub(r"(?m)^([ \t]*)[*\u2022][ \t]+", r"\1- ", text)  # "* item" -> "- item"
+    text = re.sub(r"(?<![\w*])\*(?=\S)([^*\n]+?)(?<=\S)\*(?![\w*])", r"\1", text)  # *italic* -> italic
     text = CITATION.sub("", text)
     text = re.sub(r"[ \t]+([.,;:])", r"\1", text)
     text = re.sub(r"[ \t]{2,}", " ", text)
